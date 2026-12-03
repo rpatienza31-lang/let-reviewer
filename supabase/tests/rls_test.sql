@@ -1,0 +1,157 @@
+-- RLS + validation tests. Run with: npm run test:db
+-- Runs inside a transaction that is rolled back. Any failed assertion aborts with an error.
+\set ON_ERROR_STOP 1
+\o /dev/null
+begin;
+
+-- ── helpers ──
+create function pg_temp.act_as(p_user uuid) returns void language plpgsql as $$
+begin
+  if p_user is null then
+    perform set_config('request.jwt.claim.sub', '', true);
+    execute 'set local role anon';
+  else
+    perform set_config('request.jwt.claim.sub', p_user::text, true);
+    execute 'set local role authenticated';
+  end if;
+end $$;
+create function pg_temp.check(cond boolean, label text) returns void language plpgsql as $$
+begin
+  if cond is not true then raise exception 'FAIL: %', label; end if;
+  raise notice 'ok - %', label;
+end $$;
+create function pg_temp.must_fail(sql text, label text) returns void language plpgsql as $$
+begin
+  begin
+    execute sql;
+  exception when others then
+    raise notice 'ok - % (blocked: %)', label, sqlerrm;
+    return;
+  end;
+  raise exception 'FAIL: % — statement was allowed', label;
+end $$;
+grant execute on all functions in schema pg_temp to anon, authenticated;
+
+-- ── fixtures (as superuser) ──
+insert into auth.users (id, email, raw_user_meta_data) values
+  ('00000000-0000-0000-0000-00000000000a', 'admin@test',  '{}'),
+  ('00000000-0000-0000-0000-00000000000e', 'editor@test', '{}'),
+  ('00000000-0000-0000-0000-000000000001', 'beed@test',   '{"privacy_consent":"true"}'),
+  ('00000000-0000-0000-0000-000000000002', 'bsedeng@test','{"privacy_consent":"true"}'),
+  ('00000000-0000-0000-0000-000000000003', 'addon@test',  '{}'),
+  ('00000000-0000-0000-0000-000000000004', 'expired@test','{}'),
+  ('00000000-0000-0000-0000-000000000005', 'free@test',   '{}');
+update public.profiles set role = 'admin'  where email = 'admin@test';
+update public.profiles set role = 'editor' where email = 'editor@test';
+
+select pg_temp.check((select privacy_consent_at is not null from public.profiles where email='beed@test'),
+  'sign-up trigger creates profile and records consent');
+select pg_temp.check((select privacy_consent_at is null from public.profiles where email='addon@test'),
+  'no consent recorded when not given');
+
+insert into public.items (id, area_id, question, choices, answer_index, why_correct, why_wrong, tip, status, is_free_sample) values
+  ('10000000-0000-0000-0000-000000000001','gened','Free Q?',  '{a,b,c,d}',0,'r','{NULL,w,w,w}','t','published',true),
+  ('10000000-0000-0000-0000-000000000002','gened','Paid GE?', '{a,b,c,d}',1,'r','{w,NULL,w,w}','t','published',false),
+  ('10000000-0000-0000-0000-000000000003','major-english','Eng?','{a,b,c,d}',2,'r','{w,w,NULL,w}','t','published',false),
+  ('10000000-0000-0000-0000-000000000004','major-math','Math?','{a,b,c,d}',3,'r','{w,w,w,NULL}','t','published',false),
+  ('10000000-0000-0000-0000-000000000005','profed','Draft?', '{a,b,c,d}',0,'r','{NULL,w,w,w}','t','draft',false),
+  ('10000000-0000-0000-0000-000000000006','profed','Retired?','{a,b,c,d}',0,'r','{NULL,w,w,w}','t','retired',false);
+
+insert into public.entitlements (user_id, plan_id, exam_id, majors, ends_at, source, reason, revoked_at, starts_at) values
+  ('00000000-0000-0000-0000-000000000001','beed-full','beed','{}',        now()+interval '30 days','manual','test',null, now()-interval '1 day'),
+  ('00000000-0000-0000-0000-000000000002','bsed-full','bsed','{english}', now()+interval '30 days','manual','test',null, now()-interval '1 day'),
+  ('00000000-0000-0000-0000-000000000003','extra-major','bsed','{english}',now()+interval '30 days','manual','test',null, now()-interval '1 day'),
+  ('00000000-0000-0000-0000-000000000004','bsed-full','bsed','{math}',    now()-interval '1 day',  'manual','test',null, now()-interval '60 days'),
+  ('00000000-0000-0000-0000-000000000004','beed-full','beed','{}',        now()+interval '30 days','manual','test',now(), now()-interval '1 day');
+
+-- ── content visibility ──
+select pg_temp.act_as(null);
+select pg_temp.check((select array_agg(question order by question) from public.items where id::text like '10000000-%') = '{Free Q?}', 'visitor sees only the free sample');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-000000000005');
+select pg_temp.check((select array_agg(question order by question) from public.items where id::text like '10000000-%') = '{Free Q?}', 'member without a plan sees only the free sample');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-000000000001');
+select pg_temp.check((select array_agg(question order by question) from public.items where id::text like '10000000-%') = '{Free Q?,Paid GE?}', 'BEEd plan: Gen Ed + free, no majors, no drafts');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-000000000002');
+select pg_temp.check((select array_agg(question order by question) from public.items where id::text like '10000000-%') = '{Eng?,Free Q?,Paid GE?}', 'BSEd English: Gen Ed + English, not Math');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-000000000003');
+select pg_temp.check((select array_agg(question order by question) from public.items where id::text like '10000000-%') = '{Eng?,Free Q?}', 'extra-major add-on alone does not unlock Gen Ed/Prof Ed');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-000000000004');
+select pg_temp.check((select array_agg(question order by question) from public.items where id::text like '10000000-%') = '{Free Q?}', 'expired and revoked entitlements give no access');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000e');
+select pg_temp.check((select count(*) from public.items where id::text like '10000000-%') = 6, 'editor sees every item, including drafts and retired');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+-- ── editor workflow ──
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000e');
+select pg_temp.must_fail($$insert into public.items (area_id, question, choices, answer_index, why_correct, why_wrong, tip, status)
+  values ('gened','E1?','{a,b,c,d}',0,'r','{NULL,w,w,w}','t','published')$$, 'editor cannot publish');
+insert into public.items (id, area_id, question, choices, answer_index, why_correct, why_wrong, tip, status)
+  values ('10000000-0000-0000-0000-0000000000e1','gened','E2?','{a,b,c,d}',0,'r','{NULL,w,w,w}','t','draft');
+select pg_temp.check((select author_id from public.items where question='E2?') = '00000000-0000-0000-0000-00000000000e', 'editor draft is stamped with the editor as author');
+update public.items set status = 'in_review' where question = 'E2?';
+select pg_temp.check((select status from public.items where question='E2?') = 'in_review', 'editor can submit own draft for review');
+select pg_temp.must_fail($$update public.items set is_free_sample = true where question = 'E2?'$$, 'editor cannot set free-sample flag');
+select pg_temp.must_fail($$update public.items set status = 'published' where question = 'E2?'$$, 'editor cannot publish own item');
+update public.items set tip = 'hacked' where question = 'Paid GE?';
+select pg_temp.check((select tip from public.items where question='Paid GE?') = 't', 'editor cannot edit published items by others (0 rows)');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000a');
+update public.items set status = 'published', reviewer_id = auth.uid() where question = 'E2?';
+select pg_temp.check((select status from public.items where question='E2?') = 'published', 'admin can approve and publish');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+-- ── profiles & roles ──
+select pg_temp.act_as('00000000-0000-0000-0000-000000000005');
+select pg_temp.must_fail($$update public.profiles set role = 'admin' where id = auth.uid()$$, 'member cannot promote self');
+update public.profiles set exam_id = 'bsed', major_id = 'english' where id = auth.uid();
+select pg_temp.check((select major_id from public.profiles where id = auth.uid()) = 'english', 'member can choose exam and major');
+select pg_temp.must_fail($$update public.profiles set exam_id = 'beed' where id = auth.uid()$$, 'major must be cleared when switching to BEEd');
+select pg_temp.check((select count(*) from public.profiles) = 1, 'member sees only own profile');
+select pg_temp.must_fail($$insert into public.entitlements (user_id, plan_id, majors, ends_at, source)
+  values (auth.uid(), 'bsed-full', '{english}', now()+interval '1 year', 'payment')$$, 'member cannot grant self an entitlement');
+select pg_temp.check((select count(*) from public.entitlements) = 0, 'member cannot see other users'' entitlements');
+select pg_temp.must_fail($$insert into public.progress (user_id, item_id, correct)
+  values (auth.uid(), '10000000-0000-0000-0000-000000000002', true)$$, 'cannot record progress on an item you cannot see');
+insert into public.progress (user_id, item_id, correct, last_answer) values (auth.uid(), '10000000-0000-0000-0000-000000000001', true, 0);
+select pg_temp.must_fail($$insert into public.progress (user_id, item_id, correct)
+  values ('00000000-0000-0000-0000-000000000001', '10000000-0000-0000-0000-000000000001', true)$$, 'cannot write progress for another user');
+insert into public.item_reports (item_id, user_id, message) values ('10000000-0000-0000-0000-000000000001', auth.uid(), 'Typo in B');
+-- An UPDATE blocked by RLS silently affects 0 rows, so check the value afterwards.
+update public.app_settings set mock_seconds_per_item = 1;
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.check((select mock_seconds_per_item from public.app_settings) = 60, 'member cannot change app settings');
+
+-- ── validation triggers ──
+select pg_temp.must_fail($$insert into public.items (area_id, question, choices, answer_index, why_correct, why_wrong, tip)
+  values ('gened','V1?','{a,b,c,d}',0,'r','{NULL,w,NULL,w}','t')$$, 'missing why_wrong for a wrong choice is rejected');
+select pg_temp.must_fail($$insert into public.items (area_id, question, choices, answer_index, why_correct, why_wrong, tip)
+  values ('gened','V2?','{a,b,c,d}',0,'r','{w,w,w,w}','t')$$, 'why_wrong at the answer must be null');
+select pg_temp.must_fail($$insert into public.items (area_id, question, choices, answer_index, why_correct, why_wrong, tip)
+  values ('gened','V3?','{a,b,c}',0,'r','{NULL,w,w,w}','t')$$, 'three choices is rejected');
+select pg_temp.must_fail($$insert into public.items (area_id, question, choices, answer_index, why_correct, why_wrong, tip)
+  values ('gened','  paid   ge? ','{a,b,c,d}',0,'r','{NULL,w,w,w}','t')$$, 'duplicate question in same area is rejected');
+insert into public.items (area_id, question, choices, answer_index, why_correct, why_wrong, tip)
+  values ('profed','Paid GE?','{a,b,c,d}',0,'r','{NULL,w,w,w}','t');
+select pg_temp.check(true, 'same question allowed in a different area');
+
+-- ── version history ──
+update public.items set why_correct = 'r2' where question = 'Free Q?';
+select pg_temp.check((select version from public.items where question='Free Q?') = 2, 'content edit bumps version');
+select pg_temp.check((select snapshot->>'why_correct' from public.item_versions v join public.items i on i.id=v.item_id where i.question='Free Q?') = 'r', 'previous version is kept');
+
+rollback;
+\o
+\echo 'All RLS tests passed.'

@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LET Reviewer 2027
 
-## Getting Started
+Installable web app (PWA) for BEEd/BSEd examinees reviewing for the March 2027 LET.
+Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · Supabase (Postgres, Auth, RLS).
 
-First, run the development server:
+The app name lives in one place: `src/config/app.ts`.
+
+## Status
+
+**Milestone 1 — Foundation: done.** Schema + RLS, auth (email/password + Google), onboarding
+(consent → exam → major), seed importer, item validator. Milestones 2–8 follow the spec.
+
+## Run it locally
+
+Needs Node 20+, Docker (for the local Supabase stack).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run db:start            # local Supabase: applies supabase/migrations + supabase/seed.sql
+npx supabase status -o env  # copy API_URL, ANON_KEY, SERVICE_ROLE_KEY into .env.local (see .env.example)
+npm run import:seed         # load content/seed/*.json as published content
+npm run dev                 # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Make yourself an admin (Supabase SQL editor, or `psql` on the local DB):
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```sql
+update public.profiles set role = 'admin' where email = 'you@example.com';
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+| Command | What it does |
+|---|---|
+| `npm test` | Unit tests (validator, seed mapping) |
+| `npm run test:rls` | RLS + validation tests against the local Supabase DB (or `$DATABASE_URL`) |
+| `npm run test:db` | Same tests on a throwaway plain-Postgres DB (no Docker; see `scripts/local-db-reset.sh`) |
+| `npm run validate:items` | Validate seed JSON files; `-- --db` validates every item in Supabase |
+| `npm run import:seed` | Import seed files. `-- --dry-run` checks only; `-- --sql > out.sql` emits SQL for the Supabase SQL editor |
+| `npm run e2e:smoke` | Browser smoke test of sign-up → onboarding → sign-in (app must be running) |
 
-To learn more about Next.js, take a look at the following resources:
+## Deploying the database to a hosted Supabase project
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx supabase link --project-ref YOUR-REF
+npx supabase db push          # applies supabase/migrations
+# then run supabase/seed.sql once in the SQL editor, and `npm run import:seed` with that project's keys in .env.local
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+In the Supabase dashboard: Auth → URL configuration: add `https://YOUR-DOMAIN/auth/callback`;
+Auth → Providers → Google: add the Google OAuth client.
 
-## Deploy on Vercel
+## Where things are
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `supabase/migrations/` — schema (`…_schema.sql`) and Row Level Security (`…_rls.sql`)
+- `supabase/tests/rls_test.sql` — 32 checks of who can see/do what
+- `src/lib/content/validate.ts` — item rules (§7.3); the DB enforces the same rules with a trigger
+- `src/lib/content/seed-format.ts` — maps the prototype JSON to tables
+- `src/proxy.ts` — session refresh + sign-in redirects (Next 16 renamed `middleware` to `proxy`)
+- `content/seed/` — prototype content (91 items, 11 lessons, 47 flashcards)

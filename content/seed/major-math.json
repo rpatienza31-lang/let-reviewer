@@ -1,0 +1,26 @@
+{
+"area":"major-math",
+"lessons":[
+{"id":"L-ma1","t":"Formulas you must memorize","pts":[
+"Sum of interior angles of a polygon with n sides: n minus 2, times 180 degrees.",
+"Distance between two points: the square root of x2 minus x1 squared, plus y2 minus y1 squared.",
+"Slope of a line in the form A x plus B y equals C: negative A over B.",
+"The nth term of an arithmetic sequence: a1 plus n minus 1, times d.",
+"Permutations of n different objects: n factorial.",
+"Exam tip: Write the formula first, then plug in. Most mistakes come from rushing the substitution."
+]}
+],
+"cards":[["Interior angle sum","(n − 2) × 180°"],["d/dx of xⁿ","n·xⁿ⁻¹"],["Arithmetic nth term","a₁ + (n − 1)d"],["sin 30°","1/2"],["Area of a circle","πr²"]],
+"items":[
+{"id":"ma001","t":"Calculus","q":"What is the derivative of x³?","c":["x²","3x²","3x","x⁴/4"],"a":1,"r":"Power rule: d/dx of xⁿ = n·xⁿ⁻¹, so x³ becomes 3x².","w":["The coefficient 3 is missing.",null,"The exponent should drop by one, to 2, not to 1.","x⁴/4 is the integral, not the derivative."],"tip":"Bring the exponent down, then subtract one."},
+{"id":"ma002","t":"Geometry","q":"What is the sum of the interior angles of a hexagon?","c":["540°","720°","900°","1080°"],"a":1,"r":"(n − 2) × 180° = (6 − 2) × 180° = 720°.","w":["540° is for a pentagon.",null,"900° is for a heptagon.","1080° is for an octagon."],"tip":"(n − 2) × 180°"},
+{"id":"ma003","t":"Algebra","q":"Solve x² − 5x + 6 = 0.","c":["x = 2 or x = 3","x = −2 or x = −3","x = 1 or x = 6","x = −1 or x = 6"],"a":0,"r":"Factor: (x − 2)(x − 3) = 0, so x = 2 or 3.","w":[null,"These signs are wrong; (−2)² − 5(−2) + 6 = 20, not 0.","1 and 6 multiply to 6 but add to 7, not 5.","These give x² − 5x − 6, not +6."],"tip":"Find two numbers that multiply to c and add to −b."},
+{"id":"ma004","t":"Logarithms","q":"log₂ 32 = ?","c":["4","5","6","16"],"a":1,"r":"2⁵ = 32, so log₂ 32 = 5.","w":["2⁴ = 16, not 32.",null,"2⁶ = 64.","16 is 32 ÷ 2, not the logarithm."],"tip":"A log asks: what power?"},
+{"id":"ma005","t":"Sequences","q":"What is the 20th term of the arithmetic sequence 4, 9, 14, …?","c":["99","100","104","95"],"a":0,"r":"a₁ = 4, d = 5. a₂₀ = 4 + 19(5) = 99.","w":[null,"100 is not in this sequence at all; every term ends in 4 or 9.","104 comes from using n instead of (n − 1): 4 + 20(5). It is the 21st term.","95 is not in this sequence either; every term ends in 4 or 9."],"tip":"Use (n − 1), not n."},
+{"id":"ma006","t":"Analytic geometry","q":"What is the distance between (1, 2) and (4, 6)?","c":["5","7","25","√7"],"a":0,"r":"√[(4 − 1)² + (6 − 2)²] = √(9 + 16) = √25 = 5.","w":[null,"7 is 3 + 4; the differences must be squared first.","25 is the distance squared; take the square root.","√7 comes from adding 3 + 4 under the root."],"tip":"A 3-4-5 triangle hides in many distance problems."},
+{"id":"ma007","t":"Analytic geometry","q":"What is the slope of the line 2x + 3y = 6?","c":["2/3","−2/3","3/2","−3/2"],"a":1,"r":"Solve for y: y = −(2/3)x + 2. The slope is −2/3.","w":["The sign is wrong; moving 2x across makes it negative.",null,"This is the reciprocal, with the wrong sign too.","This is the negative reciprocal, the slope of a perpendicular line."],"tip":"For Ax + By = C, slope = −A/B."},
+{"id":"ma008","t":"Counting","q":"In how many ways can the letters of MATH be arranged?","c":["12","16","24","4"],"a":2,"r":"Four different letters: 4! = 4 × 3 × 2 × 1 = 24.","w":["12 is 4 × 3, which stops too early.","16 is 4 × 4, which allows repeats.",null,"4 counts the letters, not the arrangements."],"tip":"All different objects in a row = n!"},
+{"id":"ma009","t":"Trigonometry","q":"sin 30° = ?","c":["1/2","√3/2","1","√2/2"],"a":0,"r":"In a 30-60-90 triangle, the side opposite 30° is half the hypotenuse, so sin 30° = 1/2.","w":[null,"√3/2 is sin 60° or cos 30°.","1 is sin 90°.","√2/2 is sin 45°."],"tip":"sin 30, 45, 60 = 1/2, √2/2, √3/2."},
+{"id":"ma010","t":"Geometry","q":"What is the area of a circle with radius 7 cm? (Use π = 22/7.)","c":["44 cm²","154 cm²","144 cm²","49 cm²"],"a":1,"r":"A = πr² = (22/7)(49) = 154 cm².","w":["44 cm is the circumference, 2πr.",null,"144 has no basis in the formula.","49 is r² without π."],"tip":"Area uses r²; circumference uses 2r."}
+]
+}
