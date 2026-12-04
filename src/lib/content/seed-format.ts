@@ -36,6 +36,7 @@ export type MappedItem = ItemForValidation & {
   difficulty: "easy" | "average" | "hard";
   lang: Lang;
   status: "published";
+  is_free_sample: boolean;
 };
 export type MappedLesson = {
   legacy_id: string;
@@ -47,6 +48,7 @@ export type MappedLesson = {
   lang: Lang;
   sort_order: number;
   status: "published";
+  is_free_sample: boolean;
 };
 export type MappedCard = {
   legacy_id: string;
@@ -102,7 +104,12 @@ function slug(s: string): string {
     .slice(0, 60);
 }
 
-export function mapSeedFile(file: SeedFile, areaOverride?: string): MappedSeed {
+/** Legacy ids of seed content that belongs to the free sample (content/free-sample.json). */
+export type FreeSample = { items?: string[]; lessons?: string[] };
+
+export function mapSeedFile(file: SeedFile, areaOverride?: string, free: FreeSample = {}): MappedSeed {
+  const freeItems = new Set(free.items ?? []);
+  const freeLessons = new Set(free.lessons ?? []);
   const area_id = areaOverride ?? file.area;
   if (!area_id) throw new Error("Seed file has no 'area' and none was given.");
   const warnings: string[] = [];
@@ -121,6 +128,7 @@ export function mapSeedFile(file: SeedFile, areaOverride?: string): MappedSeed {
     why_wrong: s.w,
     tip: s.tip,
     status: "published",
+    is_free_sample: freeItems.has(s.id),
   }));
 
   const topics = [...new Set(items.map((i) => i.topic))];
@@ -142,6 +150,7 @@ export function mapSeedFile(file: SeedFile, areaOverride?: string): MappedSeed {
       lang: detectLang(area_id, topic ?? l.t),
       sort_order: idx + 1,
       status: "published",
+      is_free_sample: freeLessons.has(l.id),
     };
   });
 

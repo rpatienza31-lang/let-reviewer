@@ -7,8 +7,16 @@ The app name lives in one place: `src/config/app.ts`.
 
 ## Status
 
-**Milestone 1 — Foundation: done.** Schema + RLS, auth (email/password + Google), onboarding
-(consent → exam → major), seed importer, item validator. Milestones 2–8 follow the spec.
+- **Milestone 1 — Foundation: done.** Schema + RLS, auth (email/password + Google), onboarding
+  (consent → exam → major), seed importer, item validator.
+- **Milestone 2 — Core study app: done.** Home (progress per area, weak items, continue), Learn,
+  Practice (why-wrong / correct / tip, filters, report a problem), Flashcards, My weak items.
+  Visitors can try the free sample without an account.
+
+Milestones 3–8 follow the spec. No exam date is set (the home countdown is left out).
+
+**Free sample:** `content/free-sample.json` lists the seed items/lessons that are free
+(first 20 Prof Ed questions + first 2 Prof Ed lessons). `npm run import:seed` applies it.
 
 ## Run it locally
 
@@ -38,6 +46,7 @@ update public.profiles set role = 'admin' where email = 'you@example.com';
 | `npm run validate:items` | Validate seed JSON files; `-- --db` validates every item in Supabase |
 | `npm run import:seed` | Import seed files. `-- --dry-run` checks only; `-- --sql > out.sql` emits SQL for the Supabase SQL editor |
 | `npm run e2e:smoke` | Browser smoke test of sign-up → onboarding → sign-in (app must be running) |
+| `npm run e2e:study` | Browser test of the study app as visitor, free member and paid member (app + local Supabase running) |
 
 ## Deploying the database to a hosted Supabase project
 
@@ -53,7 +62,8 @@ Auth → Providers → Google: add the Google OAuth client.
 ## Where things are
 
 - `supabase/migrations/` — schema (`…_schema.sql`) and Row Level Security (`…_rls.sql`)
-- `supabase/tests/rls_test.sql` — 32 checks of who can see/do what
+- `supabase/tests/rls_test.sql` — 45 checks of who can see/do what
+- `src/components/study/` — Practice, Flashcards and study-page pieces; `src/lib/study.ts` — data reads
 - `src/lib/content/validate.ts` — item rules (§7.3); the DB enforces the same rules with a trigger
 - `src/lib/content/seed-format.ts` — maps the prototype JSON to tables
 - `src/proxy.ts` — session refresh + sign-in redirects (Next 16 renamed `middleware` to `proxy`)

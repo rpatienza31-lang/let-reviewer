@@ -30,9 +30,9 @@ if (issues.length) {
   process.exit(1);
 }
 
-log("\nArea            items  topics  lessons  cards");
+log("\nArea            items  topics  lessons  cards  free items/lessons");
 for (const s of seeds) {
-  log(`${s.area_id.padEnd(15)} ${String(s.items.length).padStart(5)}  ${String(s.topics.length).padStart(6)}  ${String(s.lessons.length).padStart(7)}  ${String(s.cards.length).padStart(5)}`);
+  log(`${s.area_id.padEnd(15)} ${String(s.items.length).padStart(5)}  ${String(s.topics.length).padStart(6)}  ${String(s.lessons.length).padStart(7)}  ${String(s.cards.length).padStart(5)}  ${s.items.filter((i) => i.is_free_sample).length}/${s.lessons.filter((l) => l.is_free_sample).length}`);
 }
 
 if (dryRun) {
@@ -64,17 +64,17 @@ function toSql(all: MappedSeed[]): string {
     );
     for (const it of s.items) {
       out.push(
-        `insert into public.items (legacy_id, area_id, topic_id, difficulty, lang, question, choices, answer_index, why_correct, why_wrong, tip, status) values (` +
+        `insert into public.items (legacy_id, area_id, topic_id, difficulty, lang, question, choices, answer_index, why_correct, why_wrong, tip, status, is_free_sample) values (` +
           [lit(it.legacy_id), lit(it.area_id), topicRef(it.area_id, it.topic), lit(it.difficulty), lit(it.lang), lit(it.question),
-           arr(it.choices), String(it.answer_index), lit(it.why_correct), arr(it.why_wrong), lit(it.tip), lit(it.status)].join(", ") +
-          `) on conflict (legacy_id) do update set area_id = excluded.area_id, topic_id = excluded.topic_id, difficulty = excluded.difficulty, lang = excluded.lang, question = excluded.question, choices = excluded.choices, answer_index = excluded.answer_index, why_correct = excluded.why_correct, why_wrong = excluded.why_wrong, tip = excluded.tip;`,
+           arr(it.choices), String(it.answer_index), lit(it.why_correct), arr(it.why_wrong), lit(it.tip), lit(it.status), String(it.is_free_sample)].join(", ") +
+          `) on conflict (legacy_id) do update set area_id = excluded.area_id, topic_id = excluded.topic_id, difficulty = excluded.difficulty, lang = excluded.lang, question = excluded.question, choices = excluded.choices, answer_index = excluded.answer_index, why_correct = excluded.why_correct, why_wrong = excluded.why_wrong, tip = excluded.tip, is_free_sample = excluded.is_free_sample;`,
       );
     }
     for (const l of s.lessons) {
       out.push(
-        `insert into public.lessons (legacy_id, area_id, topic_id, title, points, exam_tip, lang, sort_order, status) values (` +
-          [lit(l.legacy_id), lit(l.area_id), topicRef(l.area_id, l.topic), lit(l.title), arr(l.points), lit(l.exam_tip), lit(l.lang), String(l.sort_order), lit(l.status)].join(", ") +
-          `) on conflict (legacy_id) do update set topic_id = excluded.topic_id, title = excluded.title, points = excluded.points, exam_tip = excluded.exam_tip, lang = excluded.lang, sort_order = excluded.sort_order;`,
+        `insert into public.lessons (legacy_id, area_id, topic_id, title, points, exam_tip, lang, sort_order, status, is_free_sample) values (` +
+          [lit(l.legacy_id), lit(l.area_id), topicRef(l.area_id, l.topic), lit(l.title), arr(l.points), lit(l.exam_tip), lit(l.lang), String(l.sort_order), lit(l.status), String(l.is_free_sample)].join(", ") +
+          `) on conflict (legacy_id) do update set topic_id = excluded.topic_id, title = excluded.title, points = excluded.points, exam_tip = excluded.exam_tip, lang = excluded.lang, sort_order = excluded.sort_order, is_free_sample = excluded.is_free_sample;`,
       );
     }
     for (const c of s.cards) {

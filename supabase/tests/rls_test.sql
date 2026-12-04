@@ -152,6 +152,30 @@ update public.items set why_correct = 'r2' where question = 'Free Q?';
 select pg_temp.check((select version from public.items where question='Free Q?') = 2, 'content edit bumps version');
 select pg_temp.check((select snapshot->>'why_correct' from public.item_versions v join public.items i on i.id=v.item_id where i.question='Free Q?') = 'r', 'previous version is kept');
 
+-- ── Practice answers, weak items, progress (Milestone 2) ──
+select pg_temp.act_as('00000000-0000-0000-0000-000000000001');  -- BEEd member
+select pg_temp.check(public.record_answer('10000000-0000-0000-0000-000000000002', 0::smallint) = false, 'wrong answer is scored wrong on the server');
+select pg_temp.check((select is_weak and attempts = 1 from public.progress where user_id = auth.uid() and item_id = '10000000-0000-0000-0000-000000000002'), 'wrong answer goes to weak items');
+select pg_temp.check(public.record_answer('10000000-0000-0000-0000-000000000002', 1::smallint) = true, 'right answer is scored right');
+select pg_temp.check((select not is_weak and correct and attempts = 2 and last_answer = 1 from public.progress where user_id = auth.uid() and item_id = '10000000-0000-0000-0000-000000000002'), 'right answer removes it from weak items and counts the attempt');
+select public.record_answer('10000000-0000-0000-0000-000000000001', 3::smallint);
+select pg_temp.check((select answered = 2 and correct = 1 and weak = 1 from public.my_area_progress() where area_id = 'gened'), 'my_area_progress counts answered / correct / weak');
+select pg_temp.must_fail($$select public.record_answer('10000000-0000-0000-0000-000000000003', 0::smallint)$$, 'cannot answer an item outside your plan');
+select pg_temp.must_fail($$select public.record_answer('10000000-0000-0000-0000-000000000005', 0::smallint)$$, 'cannot answer a draft item');
+select pg_temp.must_fail($$select public.record_answer('10000000-0000-0000-0000-000000000002', 7::smallint)$$, 'choice must be 0-3');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-000000000005');  -- no plan
+select pg_temp.check((select sum(answered) from public.my_area_progress()) = 1, 'progress is per user (sees only own 1 answer)');
+select pg_temp.check((select items >= 2 and free_items >= 1 from public.area_content_counts() where area_id = 'gened'), 'content counts are visible without a plan');
+select pg_temp.must_fail($$select public.has_area_access('gened', '00000000-0000-0000-0000-000000000001'::uuid)$$, 'cannot ask about another user''s access');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as(null);
+select pg_temp.must_fail($$select public.record_answer('10000000-0000-0000-0000-000000000001', 0::smallint)$$, 'visitors cannot save answers');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.check((select exam_date is null from public.app_settings), 'no exam date set');
+
 rollback;
 \o
 \echo 'All RLS tests passed.'

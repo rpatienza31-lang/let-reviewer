@@ -41,3 +41,17 @@ export async function requireOnboardedProfile(): Promise<Profile> {
   if (!isOnboarded(profile)) redirect("/onboarding");
   return profile;
 }
+
+/** Signed-in user's profile, or null for visitors (free sample pages). */
+export async function getOptionalProfile(): Promise<Profile | null> {
+  const supabase = await createClient();
+  const { data: claims } = await supabase.auth.getClaims();
+  const uid = claims?.claims?.sub;
+  if (!uid) return null;
+  const { data } = await supabase
+    .from("profiles")
+    .select("id, email, display_name, role, exam_id, major_id, privacy_consent_at")
+    .eq("id", uid)
+    .maybeSingle<Profile>();
+  return data ?? null;
+}

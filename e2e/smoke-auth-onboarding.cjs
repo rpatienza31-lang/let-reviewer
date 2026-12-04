@@ -14,7 +14,7 @@ const OUT = process.env.SHOTS_DIR || require('os').tmpdir();
 
   await page.goto(BASE + '/');
   await page.screenshot({ path: `${OUT}/1-landing.png`, fullPage: true });
-  await page.getByRole('link', { name: 'Start free' }).click();
+  await page.getByRole('link', { name: 'Create free account' }).click();
   await page.waitForURL('**/signup');
   // consent is required
   await page.getByLabel('Email').fill(email);

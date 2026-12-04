@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ButtonLink } from "@/components/ui";
 import { SiteFooter } from "@/components/site-footer";
 import { APP } from "@/config/app";
@@ -17,9 +18,12 @@ export default function Landing() {
           <h1 className="text-3xl font-bold leading-tight">{APP.name}</h1>
           <p className="text-lg text-muted">{APP.tagline}</p>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="/signup">Start free</ButtonLink>
-            <ButtonLink href="/login" variant="secondary">Sign in</ButtonLink>
+            <ButtonLink href="/study/profed/practice">Try 20 free questions</ButtonLink>
+            <ButtonLink href="/signup" variant="secondary">Create free account</ButtonLink>
           </div>
+          <p className="text-sm">
+            Already have an account? <Link href="/login" className="font-semibold text-brand underline">Sign in</Link>
+          </p>
         </header>
         <ul className="flex flex-col gap-4">
           {features.map((f) => (

@@ -14,7 +14,8 @@
     "import:seed": "tsx scripts/import-seed.ts",
     "test:rls": "psql \"${DATABASE_URL:-postgresql://postgres:postgres@127.0.0.1:54322/postgres}\" -v ON_ERROR_STOP=1 -q -f supabase/tests/rls_test.sql",
     "db:start": "supabase start -x studio,imgproxy,vector,logflare,realtime,storage-api,edge-runtime,supavisor,postgres-meta",
-    "e2e:smoke": "node e2e/smoke-auth-onboarding.cjs"
+    "e2e:smoke": "node e2e/smoke-auth-onboarding.cjs",
+    "e2e:study": "node e2e/smoke-study.cjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

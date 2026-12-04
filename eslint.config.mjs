@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Plain Node browser scripts (CommonJS), not app code.
+    "e2e/**/*.cjs",
   ]),
 ]);
 
