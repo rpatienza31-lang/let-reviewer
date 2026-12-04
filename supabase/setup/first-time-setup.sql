@@ -1,7 +1,8 @@
 -- LET Reviewer 2027: first-time database setup for a NEW, EMPTY Supabase project.
--- Supabase dashboard → SQL Editor → New query → paste this whole file → Run. Run it once only.
+-- Supabase dashboard → SQL Editor → New query → paste this whole file → Run ("Run without RLS":
+-- every table's Row Level Security is turned on inside this file). Run it once only.
 -- Contents: every migration in supabase/migrations (in order), supabase/seed.sql, and the reviewer content.
--- Generated 2026-12-04 from commit c8be2b3. Do not edit by hand.
+-- Built by scripts/build-setup-sql.sh. Do not edit by hand.
 begin;
 
 -- ═══ 20261203000001_schema.sql ═══
@@ -1392,6 +1393,17 @@ grant execute on function public.forget_device(text) to authenticated;
 -- Devices are changed only through the functions above (the M1 "own revoke" policy let members
 -- un-revoke a device by direct update).
 drop policy if exists "own revoke" on public.devices;
+
+-- ═══ 20261208000001_explicit_grants.sql ═══
+-- Supabase projects created after May 30, 2026 no longer grant table access to the API roles
+-- automatically ("tables not exposed to the Data API by default"). Grant it explicitly.
+-- Row Level Security (on for every table) still decides which rows each person can see or change.
+grant usage on schema public to anon, authenticated, service_role;
+grant select, insert, update, delete on all tables in schema public to anon, authenticated, service_role;
+grant usage, select on all sequences in schema public to anon, authenticated, service_role;
+-- Tables and sequences added by later migrations get the same access.
+alter default privileges in schema public grant select, insert, update, delete on tables to anon, authenticated, service_role;
+alter default privileges in schema public grant usage, select on sequences to anon, authenticated, service_role;
 
 -- ═══ seed.sql ═══
 -- Catalog data. Safe to run more than once.

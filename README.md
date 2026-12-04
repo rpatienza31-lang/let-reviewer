@@ -75,7 +75,8 @@ update public.profiles set role = 'admin' where email = 'you@example.com';
 
 **Easiest (new, empty project):** Supabase dashboard → SQL Editor → New query → paste all of
 `supabase/setup/first-time-setup.sql` → Run. It holds every migration, the seed (₱299 plans) and the
-reviewer content, in one transaction. Later migrations are run the same way, one file at a time.
+reviewer content, in one transaction (choose "Run without RLS": every table's RLS is turned on inside the
+file). Rebuild it with `./scripts/build-setup-sql.sh`. Later migrations are run the same way, one file at a time.
 
 Or with the Supabase CLI:
 
