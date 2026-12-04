@@ -42,7 +42,7 @@ const choice = (page, n) => page.getByRole("group", { name: "Answer choices" }).
   // ── 1. Visitor: free sample ──
   let page = await newPage();
   await page.goto(BASE + "/");
-  await page.getByRole("link", { name: "Try 20 free questions" }).click();
+  await page.getByRole("link", { name: "Try free questions" }).click();
   await page.waitForURL("**/study/profed/practice");
   await page.getByText("Question 1 of 20").waitFor();
   await page.getByText("31 more items").waitFor();
@@ -68,14 +68,17 @@ const choice = (page, n) => page.getByRole("group", { name: "Answer choices" }).
   ok("topic filter narrows the set");
 
   await page.goto(BASE + "/study/gened/practice");
+  await page.getByText("Question 1 of 20").waitFor();
+  await page.goto(BASE + "/study/major-english/practice");
   await page.getByText("Practice items in this area come with full access.").waitFor();
+  await page.getByRole("link", { name: "General Education" }).waitFor();
   await page.goto(BASE + "/study/profed/learn");
   await page.getByText("5 more lessons").waitFor();
   expect((await page.getByRole("link", { name: /points$/ }).count()) === 2, "expected 2 free lessons");
   await page.getByRole("link", { name: /Piaget/ }).click();
   await page.getByRole("complementary", { name: "Exam tip" }).waitFor();
   await page.screenshot({ path: `${process.env.SHOTS_DIR || "/tmp"}/m2-lesson.png`, fullPage: true });
-  ok("visitor: Gen Ed locked; 2 free lessons with exam tip, 5 locked");
+  ok("visitor: Gen Ed free sample (20); English major locked; 2 free Prof Ed lessons with exam tip, 5 locked");
 
   await page.goto(BASE + "/study/weak");
   await page.waitForURL("**/login?next=%2Fstudy%2Fweak");

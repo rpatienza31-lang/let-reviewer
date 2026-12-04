@@ -18,7 +18,7 @@ export default function Landing() {
           <h1 className="text-3xl font-bold leading-tight">{APP.name}</h1>
           <p className="text-lg text-muted">{APP.tagline}</p>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="/study/profed/practice">Try 20 free questions</ButtonLink>
+            <ButtonLink href="/study/profed/practice">Try free questions</ButtonLink>
             <ButtonLink href="/signup" variant="secondary">Create free account</ButtonLink>
           </div>
           <p className="text-sm">
