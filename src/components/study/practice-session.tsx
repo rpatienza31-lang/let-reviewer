@@ -5,6 +5,8 @@ import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { recordAnswer, reportItem } from "@/app/study/actions";
 import { LETTERS, type ItemProgress, type StudyItem, type Topic } from "@/lib/study-types";
 import { Box, Chip, Choice } from "./item-parts";
+import { ReadAloudButton } from "@/components/audio/read-aloud";
+import { itemTrack } from "@/lib/audio/script";
 
 type Props = {
   items: StudyItem[];
@@ -262,6 +264,7 @@ function Explanation({ item, chosen, signedIn }: { item: StudyItem; chosen: numb
       )}
       <Box tone="right" title={`Correct answer: ${LETTERS[item.answer_index]}. ${item.choices[item.answer_index]}`}>{item.why_correct}</Box>
       <Box tone="tip" title="How to get it right next time">{item.tip}</Box>
+      <ReadAloudButton build={() => [itemTrack(item, { chosen })]} className="self-start" />
       <ReportProblem itemId={item.id} signedIn={signedIn} />
     </div>
   );

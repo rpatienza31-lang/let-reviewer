@@ -17,9 +17,7 @@ export default function HomePage() {
         <div className="flex items-center gap-1">
           <OfflineBadge />
           <Link href="/stats" className="flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-brand">Stats</Link>
-          <form action="/auth/signout" method="post">
-            <button className="min-h-11 rounded-xl px-3 text-sm font-medium text-muted hover:text-text">Sign out</button>
-          </form>
+          <Link href="/settings" className="flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-brand">Settings</Link>
         </div>
       </header>
       <Suspense fallback={<Skeleton lines={4} />}>

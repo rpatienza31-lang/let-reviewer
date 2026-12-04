@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Dark mode follows the system for now; a manual toggle (Settings) will add .dark/.light on <html>. */
+/* Dark mode follows the system unless Settings adds .dark / .light on <html>. */
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
@@ -76,3 +76,7 @@ body {
   outline-offset: 2px;
   border-radius: 6px;
 }
+
+/* Text size (Settings). Everything is sized in rem, so this scales the whole app. */
+html.text-large { font-size: 112.5%; }
+html.text-xlarge { font-size: 125%; }

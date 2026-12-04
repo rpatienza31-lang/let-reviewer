@@ -10,8 +10,13 @@ export function StudyTimer() {
   useEffect(() => {
     let pending = 0;
     let lastActive = Date.now();
-    const markActive = () => (lastActive = Date.now());
-    const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
+    let lastAudio = 0;
+    const markActive = (e: Event) => {
+      lastActive = Date.now();
+      if (e.type === "let:study-active") lastAudio = lastActive;
+    };
+    // "let:study-active" is sent every 15 s while audio plays (hands-free listening counts too).
+    const events = ["pointerdown", "keydown", "scroll", "touchstart", "let:study-active"] as const;
     events.forEach((e) => window.addEventListener(e, markActive, { passive: true }));
 
     const send = (useBeacon: boolean) => {
@@ -25,7 +30,7 @@ export function StudyTimer() {
       }
     };
     const tick = setInterval(() => {
-      if (document.visibilityState === "visible" && Date.now() - lastActive < IDLE_MS) pending += TICK_MS / 1000;
+      if (Date.now() - lastActive < IDLE_MS && (document.visibilityState === "visible" || Date.now() - lastAudio < 20_000)) pending += TICK_MS / 1000;
       if (pending >= FLUSH_SECONDS) send(false);
     }, TICK_MS);
     const onHide = () => document.visibilityState === "hidden" && send(true);

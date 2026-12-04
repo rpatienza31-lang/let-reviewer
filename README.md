@@ -17,8 +17,15 @@ The app name lives in one place: `src/config/app.ts`.
   results with score by topic and an answer review (wrong / blank / flagged). Stats page: streak,
   study time, accuracy by subject and topic, mock score trend. Wrong mock answers go to My weak items
   (Practice accuracy counts Practice answers only). Default access ends April 30, 2027.
+- **Milestone 4 — Audio: done.** Listen tab (lessons + Q&A playlist grouped by topic: question → A–D →
+  thinking pause → answer → explanation → tip; play/pause/prev/next, speed, thinking time, auto-play,
+  sleep timer, weak items only, on-screen text with the current part highlighted), Listen on lessons,
+  Read aloud in Practice and Flashcards, and a Settings page (voice speed, thinking time, voices,
+  theme, text size, sign out). Web Speech API with en-PH / Filipino voice choice; lessons with
+  `audio_urls` play the MP3 instead (audio v2). Code: `src/lib/audio/` (pure, unit-tested) and
+  `src/components/audio/`.
 
-Milestones 4–8 follow the spec. No exam date is set (the home countdown is left out).
+Milestones 5–8 follow the spec. No exam date is set (the home countdown is left out).
 
 **Free sample:** `content/free-sample.json` lists the seed items/lessons that are free
 (first 20 Prof Ed questions + first 2 Prof Ed lessons). `npm run import:seed` applies it.
@@ -45,13 +52,14 @@ update public.profiles set role = 'admin' where email = 'you@example.com';
 
 | Command | What it does |
 |---|---|
-| `npm test` | Unit tests (validator, seed mapping, score formatting) |
+| `npm test` | Unit tests (validator, seed mapping, score formatting, audio scripts / voices / player) |
 | `npm run test:rls` | RLS + validation tests against the local Supabase DB (or `$DATABASE_URL`) |
 | `npm run test:db` | Same tests on a throwaway plain-Postgres DB (no Docker; see `scripts/local-db-reset.sh`) |
 | `npm run validate:items` | Validate seed JSON files; `-- --db` validates every item in Supabase |
 | `npm run import:seed` | Import seed files. `-- --dry-run` checks only; `-- --sql > out.sql` emits SQL for the Supabase SQL editor |
 | `npm run e2e:smoke` | Browser smoke test of sign-up → onboarding → sign-in (app must be running) |
 | `npm run e2e:study` | Browser test of the study app as visitor, free member and paid member (app + local Supabase running) |
+| `npm run e2e:audio` | Browser test of Listen mode, read-aloud and Settings (uses a fake speech engine) |
 | `npm run e2e:mock` | Browser test of the mock exam (resume, submit, review, time-up) and the stats page |
 
 ## Deploying the database to a hosted Supabase project

@@ -120,7 +120,7 @@ export async function getLessons(areaId: string): Promise<Lesson[]> {
   const supabase = await createClient();
   const { data, error } = await supabase
     .from("lessons")
-    .select("id, area_id, topic_id, title, points, exam_tip, lang, sort_order, is_free_sample")
+    .select("id, area_id, topic_id, title, points, exam_tip, audio_urls, lang, sort_order, is_free_sample")
     .eq("area_id", areaId)
     .eq("status", "published")
     .order("sort_order");

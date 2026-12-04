@@ -32,6 +32,8 @@ export type Lesson = {
   lang: Lang;
   sort_order: number;
   is_free_sample: boolean;
+  /** Optional recorded audio per point (audio v2); played instead of the device voice. */
+  audio_urls?: (string | null)[] | null;
 };
 
 export type Flashcard = { id: string; area_id: string; topic_id: string | null; front: string; back: string; lang: Lang };

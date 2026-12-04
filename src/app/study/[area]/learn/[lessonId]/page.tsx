@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Skeleton } from "@/components/skeleton";
 import { TrackLastVisit } from "@/components/last-visit";
+import { LessonReader } from "@/components/audio/lesson-reader";
 import { getArea, getLessons, shortAreaName } from "@/lib/study";
 
 export const metadata = { title: "Lesson" };
@@ -32,22 +33,7 @@ async function LessonView({ params }: { params: PageProps<"/study/[area]/learn/[
         All lessons
       </Link>
       <h1 className="text-2xl font-bold leading-tight">{lesson.title}</h1>
-      <ol className="flex flex-col gap-3">
-        {lesson.points.map((p, i) => (
-          <li key={i} className="flex gap-3 rounded-2xl border border-border bg-surface p-4 leading-relaxed">
-            <span aria-hidden="true" className="grid size-7 shrink-0 place-items-center rounded-full bg-brand-soft text-sm font-bold text-brand">
-              {i + 1}
-            </span>
-            <p>{p}</p>
-          </li>
-        ))}
-      </ol>
-      {lesson.exam_tip && (
-        <aside aria-label="Exam tip" className="rounded-2xl border-2 border-sun bg-sun/15 p-4">
-          <p className="font-bold">Exam tip</p>
-          <p className="mt-1 leading-relaxed">{lesson.exam_tip}</p>
-        </aside>
-      )}
+      <LessonReader lesson={lesson} />
       <nav aria-label="Lessons" className="mt-2 grid grid-cols-2 gap-3">
         {prev ? (
           <Link href={`/study/${areaId}/learn/${prev.id}`} className="flex min-h-14 flex-col justify-center rounded-xl border border-border bg-surface px-3 py-2 text-sm">

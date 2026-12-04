@@ -16,7 +16,8 @@
     "db:start": "supabase start -x studio,imgproxy,vector,logflare,realtime,storage-api,edge-runtime,supavisor,postgres-meta",
     "e2e:smoke": "node e2e/smoke-auth-onboarding.cjs",
     "e2e:study": "node e2e/smoke-study.cjs",
-    "e2e:mock": "node e2e/smoke-mock.cjs"
+    "e2e:mock": "node e2e/smoke-mock.cjs",
+    "e2e:audio": "node e2e/smoke-audio.cjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

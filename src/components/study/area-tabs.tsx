@@ -3,9 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-// Listen (Milestone 4) joins these tabs later.
 const TABS = [
   { slug: "learn", label: "Learn" },
+  { slug: "listen", label: "Listen" },
   { slug: "practice", label: "Practice" },
   { slug: "mock", label: "Mock" },
   { slug: "flashcards", label: "Cards" },
@@ -17,7 +17,7 @@ export function AreaTabs() {
   if (!area || area === "weak") return null;
   return (
     <nav aria-label="Study modes" className="sticky top-0 z-10 -mx-5 border-b border-border bg-bg/95 px-5 backdrop-blur">
-      <ul className="flex gap-1">
+      <ul className="flex">
         {TABS.map((t) => {
           const active = current === t.slug;
           return (
@@ -25,7 +25,7 @@ export function AreaTabs() {
               <Link
                 href={`/study/${area}/${t.slug}`}
                 aria-current={active ? "page" : undefined}
-                className={`flex min-h-12 items-center justify-center border-b-[3px] px-2 text-sm font-semibold ${
+                className={`flex min-h-12 items-center justify-center whitespace-nowrap border-b-[3px] px-1 text-sm font-semibold ${
                   active ? "border-brand text-brand" : "border-transparent text-muted hover:text-text"
                 }`}
               >

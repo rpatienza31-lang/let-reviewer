@@ -54,6 +54,8 @@ const OUT = process.env.SHOTS_DIR || require('os').tmpdir();
   console.log('  areas:', (await page.locator('li').allInnerTexts()).map(a => a.split('\n')[0]));
   step('change exam to BEEd (major cleared)');
 
+  await page.getByRole('link', { name: 'Settings' }).click();
+  await page.waitForURL('**/settings');
   await page.getByRole('button', { name: 'Sign out' }).click();
   await page.waitForURL(BASE + '/');
   await page.goto(BASE + '/home');

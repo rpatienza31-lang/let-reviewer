@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useStoredString } from "@/lib/browser-store";
 import type { Flashcard } from "@/lib/study-types";
+import { ReadAloudButton } from "@/components/audio/read-aloud";
+import { cardTrack } from "@/lib/audio/script";
 
 /** Flashcards: tap to flip, shuffle, mark "I know this" (remembered on this device). */
 export function FlashcardDeck({ cards, storageKey }: { cards: Flashcard[]; storageKey: string }) {
@@ -112,7 +114,10 @@ export function FlashcardDeck({ cards, storageKey }: { cards: Flashcard[]; stora
             <span className="absolute bottom-3 text-xs text-muted">Tap to flip</span>
             {known.has(card.id) && <span className="absolute right-3 top-3 rounded-full bg-right/15 px-2 py-0.5 text-xs font-semibold text-right">Known</span>}
           </button>
-          <p className="text-center text-sm text-muted" aria-live="polite">Card {i + 1} of {deck.length}</p>
+          <div className="flex items-center justify-between gap-3">
+            <p className="text-sm text-muted" aria-live="polite">Card {i + 1} of {deck.length}</p>
+            <ReadAloudButton key={card.id} build={() => [cardTrack(card)]} />
+          </div>
           <div className="grid grid-cols-3 gap-3">
             <button type="button" onClick={() => move(-1)} disabled={i === 0} className="min-h-12 rounded-xl border border-border bg-surface font-semibold disabled:opacity-50">
               ← Prev
