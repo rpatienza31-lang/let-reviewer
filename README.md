@@ -73,6 +73,12 @@ update public.profiles set role = 'admin' where email = 'you@example.com';
 
 ## Deploying the database to a hosted Supabase project
 
+**Easiest (new, empty project):** Supabase dashboard → SQL Editor → New query → paste all of
+`supabase/setup/first-time-setup.sql` → Run. It holds every migration, the seed (₱299 plans) and the
+reviewer content, in one transaction. Later migrations are run the same way, one file at a time.
+
+Or with the Supabase CLI:
+
 ```bash
 npx supabase link --project-ref YOUR-REF
 npx supabase db push          # applies supabase/migrations
