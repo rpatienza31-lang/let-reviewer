@@ -34,10 +34,12 @@ export function SignInForm() {
   const [state, action, pending] = useActionState<AuthState, FormData>(signIn, undefined);
   const next = useNext();
   const redirectError = useSearchParam("error");
+  const signedOut = useSearchParam("signedout");
   return (
     <form action={action} className="flex flex-col gap-4">
       <input type="hidden" name="next" value={next} />
       {redirectError && !state && <FormMessage message="Sign-in didn't go through. Please try again." />}
+      {signedOut === "device" && !state && <FormMessage tone="info" message="You were signed out here from another device. Sign in again to keep studying." />}
       <Field label="Email" name="email" type="email" autoComplete="email" required defaultValue={state?.email} key={state?.email} />
       <Field label="Password" name="password" type="password" autoComplete="current-password" required />
       <FormMessage message={state?.error} />

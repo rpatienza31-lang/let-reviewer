@@ -42,7 +42,7 @@ async function LessonView({ params }: { params: PageProps<"/study/[area]/learn/[
           </Link>
         ) : <span />}
         {next ? (
-          <Link href={`/study/${areaId}/learn/${next.id}`} className="flex min-h-14 flex-col justify-center rounded-xl bg-brand px-3 py-2 text-right text-sm text-brand-ink">
+          <Link href={`/study/${areaId}/learn/${next.id}`} className="flex min-h-14 flex-col justify-center rounded-xl bg-brand px-3 py-2 text-end text-sm text-brand-ink">
             <span className="opacity-90">Next →</span>
             <span className="line-clamp-1 font-semibold">{next.title}</span>
           </Link>

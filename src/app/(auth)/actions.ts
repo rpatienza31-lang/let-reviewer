@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { safeNext } from "@/lib/auth";
 import { siteUrl } from "@/lib/site-url";
+import { registerThisDevice } from "@/lib/devices/register";
 
 // `email` is echoed back so the field keeps its value after React resets the form.
 export type AuthState = { error?: string; info?: string; email?: string } | undefined;
@@ -22,8 +23,9 @@ export async function signIn(_: AuthState, form: FormData): Promise<AuthState> {
   if (!email || !password) return { error: "Enter your email and password.", email };
 
   const supabase = await createClient();
-  const { error } = await supabase.auth.signInWithPassword({ email, password });
+  const { data, error } = await supabase.auth.signInWithPassword({ email, password });
   if (error) return { error: friendly(error.message), email };
+  if ((await registerThisDevice(supabase, data.user.id)) === "limit") redirect("/devices");
   redirect(safeNext(String(form.get("next") ?? "")));
 }
 
@@ -46,7 +48,10 @@ export async function signUp(_: AuthState, form: FormData): Promise<AuthState> {
     },
   });
   if (error) return { error: friendly(error.message), email };
-  if (data.session) redirect("/onboarding"); // email confirmation disabled in Supabase
+  if (data.session) {
+    await registerThisDevice(supabase, data.session.user.id);
+    redirect("/onboarding");
+  } // email confirmation disabled in Supabase
   return { info: "Almost there! We sent a confirmation link to your email. Open it on this device to continue." };
 }
 

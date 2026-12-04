@@ -25,7 +25,15 @@ The app name lives in one place: `src/config/app.ts`.
   `audio_urls` play the MP3 instead (audio v2). Code: `src/lib/audio/` (pure, unit-tested) and
   `src/components/audio/`.
 
-Milestones 5–8 follow the spec. No exam date is set (the home countdown is left out).
+- **Milestone 5 — Payments: done.** Plans page (prices from the `plans` table; "Price coming soon"
+  while a price is empty), promo codes (percent/fixed, expiry, max uses, per-plan), PayMongo hosted
+  checkout (GCash, Maya, card, QR Ph) with a signed webhook that grants access, success page that
+  waits for the webhook, receipts (numbered `LR-YYYY-NNNNNN`, in-app printable page + email via
+  Resend), 100%-off promo unlocks without PayMongo, refund handling, and a 2-device limit (Settings →
+  Signed-in devices; a 3rd device is asked to sign one out). Prices are checked in the database, never
+  trusted from the browser. Notes on the PayMongo API: `docs/paymongo-notes.md`.
+
+Milestones 6–8 follow the spec. No exam date is set (the home countdown is left out).
 
 **Free sample:** `content/free-sample.json` lists the seed items/lessons that are free
 (first 20 Prof Ed questions + first 2 Prof Ed lessons). `npm run import:seed` applies it.
@@ -60,6 +68,7 @@ update public.profiles set role = 'admin' where email = 'you@example.com';
 | `npm run e2e:smoke` | Browser smoke test of sign-up → onboarding → sign-in (app must be running) |
 | `npm run e2e:study` | Browser test of the study app as visitor, free member and paid member (app + local Supabase running) |
 | `npm run e2e:audio` | Browser test of Listen mode, read-aloud and Settings (uses a fake speech engine) |
+| `npm run e2e:payments` | Browser test of buying: promo codes, checkout + webhook (via `e2e/mock-paymongo.cjs`, never the real PayMongo), receipts, 100% promo, device limit |
 | `npm run e2e:mock` | Browser test of the mock exam (resume, submit, review, time-up) and the stats page |
 
 ## Deploying the database to a hosted Supabase project
@@ -73,12 +82,25 @@ npx supabase db push          # applies supabase/migrations
 In the Supabase dashboard: Auth → URL configuration: add `https://YOUR-DOMAIN/auth/callback`;
 Auth → Providers → Google: add the Google OAuth client.
 
+### Payments setup
+
+1. Set prices (in centavos): `update plans set price_centavos = 49900 where id = 'beed-full';` (and `bsed-full`, `extra-major`).
+2. PayMongo dashboard → Developers: copy the secret key into `PAYMONGO_SECRET_KEY` (start with `sk_test_…`).
+3. Developers → Webhooks: add `https://YOUR-DOMAIN/api/webhooks/paymongo` for the events
+   `checkout_session.payment.paid` and `payment.refund.updated`; put its secret in `PAYMONGO_WEBHOOK_SECRET`.
+4. Optional receipt emails: `RESEND_API_KEY` and `RECEIPT_FROM_EMAIL` (a verified domain in Resend).
+5. Test with PayMongo's test cards / test GCash, then switch to `sk_live_…` and a live-mode webhook.
+
+Promo codes and manual grants/refunds are SQL for now (`promo_codes` table; `grant_access()`,
+`refund_payment()`); the admin screens come in Milestone 7.
+
 ## Where things are
 
 - `supabase/migrations/` — schema (`…_schema.sql`) and Row Level Security (`…_rls.sql`)
-- `supabase/tests/rls_test.sql` — 45 checks of who can see/do what
+- `supabase/tests/rls_test.sql` — 118 checks of who can see/do what (incl. payments and devices)
 - `src/components/study/` — Practice, Flashcards and study-page pieces; `src/lib/study.ts` — data reads
 - `src/lib/content/validate.ts` — item rules (§7.3); the DB enforces the same rules with a trigger
 - `src/lib/content/seed-format.ts` — maps the prototype JSON to tables
-- `src/proxy.ts` — session refresh + sign-in redirects (Next 16 renamed `middleware` to `proxy`)
+- `src/lib/payments/` — webhook signature/parsing, PayMongo client, receipts; `src/app/api/webhooks/paymongo/`
+- `src/proxy.ts` — session refresh, sign-in redirects, device limit (Next 16 renamed `middleware` to `proxy`)
 - `content/seed/` — prototype content (91 items, 11 lessons, 47 flashcards)

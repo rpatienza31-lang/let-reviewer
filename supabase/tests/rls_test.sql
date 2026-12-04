@@ -228,6 +228,118 @@ select pg_temp.act_as(null);
 select pg_temp.must_fail($$select public.submit_mock('profed', array['10000000-0000-0000-0000-000000000001']::uuid[], array[0]::smallint[], null, now(), 60)$$, 'visitors cannot save mock exams');
 reset role; select set_config('request.jwt.claim.sub', '', true);
 
+-- ── Payments, promo codes, refunds, grants, devices (Milestone 5) ──
+reset role; select set_config('request.jwt.claim.sub', '', true);
+insert into auth.users (id, email) values
+  ('00000000-0000-0000-0000-0000000000b1', 'buyer@test'),
+  ('00000000-0000-0000-0000-0000000000b2', 'beedbuyer@test');
+update public.profiles set exam_id = 'bsed', major_id = 'english' where email = 'buyer@test';
+update public.profiles set exam_id = 'beed' where email = 'beedbuyer@test';
+update public.plans set price_centavos = case id when 'beed-full' then 49900 when 'bsed-full' then 59900 else 19900 end;
+update public.app_settings set default_access_end = '2027-04-30';
+insert into public.promo_codes (code, discount_type, discount_value, plan_ids, expires_at, max_uses) values
+  (' save10 ', 'percent', 10, null, null, null),
+  ('FIXED100', 'fixed', 10000, '{bsed-full}', null, null),
+  ('OLD', 'percent', 50, null, now() - interval '1 day', null),
+  ('ONCE', 'percent', 20, null, null, 1),
+  ('FREE', 'percent', 100, '{beed-full}', null, null);
+select pg_temp.check(exists (select 1 from public.promo_codes where code = 'SAVE10'), 'promo codes are stored trimmed and upper-case');
+
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000b1');  -- BSEd English, nothing bought
+select pg_temp.check((select total = 53910 and discount = 5990 and list_price = 59900 from public.quote_plan('bsed-full', 'save10')), 'percent promo, code is case-insensitive');
+select pg_temp.check((select total = 49900 from public.quote_plan('bsed-full', 'FIXED100')), 'fixed-amount promo');
+select pg_temp.must_fail($$select * from public.quote_plan('beed-full', 'FIXED100')$$, 'promo limited to some plans');
+select pg_temp.must_fail($$select * from public.quote_plan('bsed-full', 'OLD')$$, 'expired promo');
+select pg_temp.must_fail($$select * from public.quote_plan('bsed-full', 'NOPE')$$, 'unknown promo');
+select pg_temp.must_fail($$select * from public.start_purchase('beed-full')$$, 'cannot buy a plan for another exam');
+select pg_temp.must_fail($$select * from public.start_purchase('extra-major', 'filipino')$$, 'extra major needs the base plan');
+select pg_temp.check((select status = 'pending' and total = 53910 from public.start_purchase('bsed-full', null, 'SAVE10')), 'start purchase: pending payment, priced on the server');
+select pg_temp.check((select majors = '{english}' and list_price_centavos = 59900 and discount_centavos = 5990 and amount_centavos = 53910 and status = 'pending'
+  from public.payments where user_id = auth.uid()), 'payment records plan major and price breakdown');
+select public.attach_checkout((select id from public.payments where user_id = auth.uid()), 'cs_test_1', 'https://checkout.example/cs_test_1');
+select pg_temp.must_fail($$insert into public.payments (user_id, plan_id, amount_centavos) values (auth.uid(), 'bsed-full', 1)$$, 'members cannot create payments directly');
+update public.payments set status = 'paid' where user_id = auth.uid();
+select pg_temp.check((select status = 'pending' from public.payments where user_id = auth.uid()), 'members cannot mark a payment paid');
+select pg_temp.must_fail($$select public.apply_paid_checkout('evt_x', 't', '{}', (select id from public.payments where user_id = auth.uid()), 'cs_test_1', 'pay_x', 53910, 'gcash')$$, 'members cannot call the webhook function');
+select pg_temp.check(not public.has_area_access('profed'), 'no access before the webhook');
+
+reset role; select set_config('request.jwt.claim.sub', '', true);
+set local role service_role;
+select pg_temp.check(public.apply_paid_checkout('evt_1', 'checkout_session.payment.paid', '{}', (select id from public.payments where provider_checkout_id = 'cs_test_1'), 'cs_other', 'pay_1', 53910, 'gcash') = 'checkout_mismatch', 'webhook: session must match the payment');
+select pg_temp.check(public.apply_paid_checkout('evt_2', 'checkout_session.payment.paid', '{}', (select id from public.payments where provider_checkout_id = 'cs_test_1'), 'cs_test_1', 'pay_1', 100, 'gcash') = 'amount_mismatch', 'webhook: paid amount must cover the price');
+select pg_temp.check(public.apply_paid_checkout('evt_3', 'checkout_session.payment.paid', '{"x":1}', (select id from public.payments where provider_checkout_id = 'cs_test_1'), 'cs_test_1', 'pay_1', 53910, 'gcash') = 'granted', 'webhook: verified payment grants access');
+select pg_temp.check(public.apply_paid_checkout('evt_3', 'checkout_session.payment.paid', '{"x":1}', (select id from public.payments where provider_checkout_id = 'cs_test_1'), 'cs_test_1', 'pay_1', 53910, 'gcash') = 'duplicate', 'webhook: same event twice is ignored');
+select pg_temp.check(public.apply_paid_checkout('evt_4', 'checkout_session.payment.paid', '{}', (select id from public.payments where provider_checkout_id = 'cs_test_1'), 'cs_test_1', 'pay_1', 53910, 'gcash') = 'already_paid', 'webhook: a paid payment is not granted twice');
+reset role;
+select pg_temp.check((select count(*) = 1 from public.entitlements where user_id = '00000000-0000-0000-0000-0000000000b1'), 'exactly one entitlement after repeated webhooks');
+select pg_temp.check((select majors = '{english}' and source = 'payment' and ends_at = (timestamp '2027-05-01 00:00' at time zone 'Asia/Manila')
+  from public.entitlements where user_id = '00000000-0000-0000-0000-0000000000b1'), 'entitlement: plan major, ends after April 30, 2027 (PH time)');
+select pg_temp.check((select status = 'paid' and method = 'gcash' and receipt_no ~ '^LR-\d{4}-\d{6}$' and provider_payment_id = 'pay_1'
+  from public.payments where provider_checkout_id = 'cs_test_1'), 'payment marked paid with a receipt number');
+select pg_temp.check((select used_count = 1 from public.promo_codes where code = 'SAVE10'), 'promo use counted once, on payment');
+
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000b1');
+select pg_temp.check(public.has_area_access('profed') and public.has_area_access('major-english') and not public.has_area_access('major-math'), 'paid: Gen Ed/Prof Ed + own major only');
+select pg_temp.must_fail($$select * from public.start_purchase('bsed-full')$$, 'cannot buy the same plan twice');
+select pg_temp.must_fail($$select * from public.start_purchase('extra-major', 'english')$$, 'cannot buy an extra major you already have');
+select pg_temp.check((select status = 'pending' and total = 19900 from public.start_purchase('extra-major', 'math')), 'extra major can be bought once the base plan is active');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000b2');  -- BEEd
+select pg_temp.check((select status = 'granted' and total = 0 from public.start_purchase('beed-full', null, 'free')), '100% promo grants access at once (no PayMongo)');
+select pg_temp.check(public.has_area_access('gened') and (select source = 'promo' from public.entitlements where user_id = auth.uid()), 'promo entitlement works');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+update public.promo_codes set used_count = 1 where code = 'ONCE';
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000b1');
+select pg_temp.must_fail($$select * from public.quote_plan('extra-major', 'ONCE')$$, 'promo with no uses left is refused');
+
+-- refunds
+select pg_temp.must_fail($$select public.refund_payment((select id from public.payments where provider_checkout_id = 'cs_test_1'), 'please')$$, 'members cannot refund');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000a');
+select pg_temp.must_fail($$select public.refund_payment((select id from public.payments where provider_checkout_id = 'cs_test_1'), ' ')$$, 'refund needs a reason');
+select public.refund_payment((select id from public.payments where provider_checkout_id = 'cs_test_1'), 'Customer request');
+select pg_temp.check((select status = 'refunded' and refund_reason = 'Customer request' from public.payments where provider_checkout_id = 'cs_test_1'), 'admin marks payment refunded');
+select pg_temp.must_fail($$select public.refund_payment((select id from public.payments where provider_checkout_id = 'cs_test_1'), 'again')$$, 'cannot refund twice');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000b1');
+select pg_temp.check(not public.has_area_access('profed'), 'refund revokes access');
+select pg_temp.must_fail($$select public.grant_access(auth.uid(), 'bsed-full', '{english}', 'self')$$, 'members cannot grant themselves access');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000a');
+select pg_temp.must_fail($$select public.grant_access('00000000-0000-0000-0000-0000000000b1', 'bsed-full', '{english}', '')$$, 'manual grant needs a reason');
+select public.grant_access('00000000-0000-0000-0000-0000000000b1', 'bsed-full', '{english}', 'Chat sale, paid by bank transfer');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.check((select granted_by = '00000000-0000-0000-0000-00000000000a' and source = 'manual' from public.entitlements where user_id = '00000000-0000-0000-0000-0000000000b1' and revoked_at is null), 'manual grant logged with admin and reason');
+set local role service_role;
+select pg_temp.check(public.apply_refund_event('evt_r1', '{}', 'pay_none', 100, 'processing') = 'ignored', 'refund event: only succeeded refunds count');
+select pg_temp.check(public.apply_refund_event('evt_r1', '{}', 'pay_none', 100, 'succeeded') = 'duplicate', 'refund event: duplicates ignored');
+select pg_temp.check(public.apply_refund_event('evt_r2', '{}', 'pay_none', 100, 'succeeded') = 'unknown_payment', 'refund event: unknown payment ignored');
+reset role;
+
+-- devices: limit 2, staff exempt, revoke / forget
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000b1');
+select pg_temp.check(public.register_device('device-key-1-aaaaaaaa', 'Chrome on Android') = 'ok', 'first device ok');
+select pg_temp.check(public.register_device('device-key-1-aaaaaaaa', 'Chrome on Android') = 'ok', 'same device again ok');
+select pg_temp.check(public.register_device('device-key-2-aaaaaaaa', 'Safari on iPhone') = 'ok', 'second device ok');
+select pg_temp.check(public.register_device('device-key-3-aaaaaaaa', 'Chrome on Windows') = 'limit', 'third device hits the limit');
+select pg_temp.must_fail($$insert into public.devices (user_id, device_key) values (auth.uid(), 'sneaky-device-key-123')$$, 'devices cannot be added directly');
+select public.revoke_device((select id from public.devices where device_key = 'device-key-1-aaaaaaaa'));
+update public.devices set revoked_at = null where device_key = 'device-key-1-aaaaaaaa';
+select pg_temp.check(public.register_device('device-key-1-aaaaaaaa', 'x') = 'revoked', 'a signed-out device is told so (and cannot un-revoke itself)');
+select pg_temp.check(public.register_device('device-key-3-aaaaaaaa', 'Chrome on Windows') = 'ok', 'freed slot can be used');
+select public.forget_device('device-key-1-aaaaaaaa');
+select pg_temp.check(public.register_device('device-key-1-aaaaaaaa', 'x') = 'limit', 'forgotten device must register again');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000b2');
+select public.revoke_device((select id from public.devices where device_key = 'device-key-2-aaaaaaaa'));
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.check((select revoked_at is null from public.devices where device_key = 'device-key-2-aaaaaaaa'), 'cannot sign out someone else''s device');
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000e');
+select pg_temp.check(public.register_device('staff-key-1-aaaaaaaaa', 'a') = 'ok' and public.register_device('staff-key-2-aaaaaaaaa', 'b') = 'ok'
+  and public.register_device('staff-key-3-aaaaaaaaa', 'c') = 'ok', 'staff are not limited');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
 rollback;
 \o
 \echo 'All RLS tests passed.'
