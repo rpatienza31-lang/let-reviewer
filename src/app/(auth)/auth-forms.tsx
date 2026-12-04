@@ -12,6 +12,22 @@ function useNext(explicit?: string) {
   return explicit ?? fromUrl ?? "";
 }
 
+/** Google sign-in is shown only once it's set up in Supabase (Auth → Providers → Google). */
+export const GOOGLE_ENABLED = process.env.NEXT_PUBLIC_ENABLE_GOOGLE_SIGNIN === "true";
+
+/** "Continue with Google" + an "or" divider, or nothing while Google sign-in is off. */
+export function GoogleOption({ next }: { next?: string }) {
+  if (!GOOGLE_ENABLED) return null;
+  return (
+    <>
+      <GoogleButton next={next} />
+      <div className="flex items-center gap-3 text-sm text-muted" aria-hidden="true">
+        <span className="h-px flex-1 bg-border" /> or <span className="h-px flex-1 bg-border" />
+      </div>
+    </>
+  );
+}
+
 export function GoogleButton({ next: explicit }: { next?: string }) {
   const next = useNext(explicit);
   return (
