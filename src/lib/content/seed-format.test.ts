@@ -69,3 +69,19 @@ describe("detectLang", () => {
     expect(detectLang("gened", "Filipino", "en")).toBe("en");
   });
 });
+
+describe("free sample: first N per area", () => {
+  const file = {
+    area: "major-test",
+    items: Array.from({ length: 4 }, (_, i) => ({ id: `t00${i + 1}`, t: "Topic", q: `Question ${i + 1}?`, c: ["a", "b", "c", "d"], a: 0, r: "r", w: [null, "w", "w", "w"] })),
+    lessons: [1, 2, 3].map((n) => ({ id: `L-t${n}`, t: `Topic ${n}`, pts: ["p", "Exam tip: x"] })),
+  };
+  it("marks the first N items and lessons, plus listed ids", () => {
+    const m = mapSeedFile(file as never, undefined, { firstPerArea: { items: 2, lessons: 1 }, items: ["t004"] });
+    expect(m.items.filter((i) => i.is_free_sample).map((i) => i.legacy_id)).toEqual(["t001", "t002", "t004"]);
+    expect(m.lessons.filter((l) => l.is_free_sample).map((l) => l.legacy_id)).toEqual(["L-t1"]);
+  });
+  it("frees nothing without a rule", () => {
+    expect(mapSeedFile(file as never).items.some((i) => i.is_free_sample)).toBe(false);
+  });
+});

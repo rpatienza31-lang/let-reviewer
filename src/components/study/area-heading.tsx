@@ -26,7 +26,7 @@ export function LockedNotice({ what }: { what: string }) {
       <p className="font-semibold">{what} in this area come with full access.</p>
       <Link href="/unlock" className="mx-auto min-h-11 rounded-xl bg-brand px-5 py-2.5 font-semibold text-brand-ink">See plans</Link>
       <p className="text-sm text-muted">
-        Not sure yet? Try the free sample: 20 questions and 2 lessons each in{" "}
+        Not sure yet? Every subject has a free sample, for example{" "}
         <Link href="/study/gened/practice" className="font-semibold text-brand underline">General Education</Link>
         {" "}and{" "}
         <Link href="/study/profed/practice" className="font-semibold text-brand underline">Professional Education</Link>.

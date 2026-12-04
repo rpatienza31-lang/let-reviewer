@@ -70,15 +70,14 @@ const choice = (page, n) => page.getByRole("group", { name: "Answer choices" }).
   await page.goto(BASE + "/study/gened/practice");
   await page.getByText("Question 1 of 20").waitFor();
   await page.goto(BASE + "/study/major-english/practice");
-  await page.getByText("Practice items in this area come with full access.").waitFor();
-  await page.getByRole("link", { name: "General Education" }).waitFor();
+  await page.getByText("Question 1 of 10").waitFor(); // first 20 of every area are free; English has 10 so far
   await page.goto(BASE + "/study/profed/learn");
   await page.getByText("5 more lessons").waitFor();
   expect((await page.getByRole("link", { name: /points$/ }).count()) === 2, "expected 2 free lessons");
   await page.getByRole("link", { name: /Piaget/ }).click();
   await page.getByRole("complementary", { name: "Exam tip" }).waitFor();
   await page.screenshot({ path: `${process.env.SHOTS_DIR || "/tmp"}/m2-lesson.png`, fullPage: true });
-  ok("visitor: Gen Ed free sample (20); English major locked; 2 free Prof Ed lessons with exam tip, 5 locked");
+  ok("visitor: free sample in Gen Ed (20) and English (10); 2 free Prof Ed lessons with exam tip, 5 locked");
 
   await page.goto(BASE + "/study/weak");
   await page.waitForURL("**/login?next=%2Fstudy%2Fweak");

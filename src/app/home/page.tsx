@@ -56,7 +56,7 @@ async function HomeContent() {
         <Link href="/unlock" className="flex items-center justify-between gap-3 rounded-2xl border-2 border-sun bg-sun/15 px-5 py-4">
           <span>
             <span className="block font-semibold">You’re on the free sample</span>
-            <span className="block text-sm text-muted">20 questions and 2 lessons each in Gen Ed and Prof Ed. Unlock everything for your exam.</span>
+            <span className="block text-sm text-muted">20 questions and 2 lessons in every subject. Unlock everything for your exam.</span>
           </span>
           <span aria-hidden="true" className="text-2xl">→</span>
         </Link>

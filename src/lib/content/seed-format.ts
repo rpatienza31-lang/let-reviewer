@@ -104,12 +104,15 @@ function slug(s: string): string {
     .slice(0, 60);
 }
 
-/** Legacy ids of seed content that belongs to the free sample (content/free-sample.json). */
-export type FreeSample = { items?: string[]; lessons?: string[] };
+/**
+ * The free sample (content/free-sample.json): the first N questions and lessons of every area, in file
+ * order, plus any extra legacy ids listed.
+ */
+export type FreeSample = { firstPerArea?: { items?: number; lessons?: number }; items?: string[]; lessons?: string[] };
 
 export function mapSeedFile(file: SeedFile, areaOverride?: string, free: FreeSample = {}): MappedSeed {
-  const freeItems = new Set(free.items ?? []);
-  const freeLessons = new Set(free.lessons ?? []);
+  const freeItems = new Set([...(free.items ?? []), ...(file.items ?? []).slice(0, free.firstPerArea?.items ?? 0).map((s) => s.id)]);
+  const freeLessons = new Set([...(free.lessons ?? []), ...(file.lessons ?? []).slice(0, free.firstPerArea?.lessons ?? 0).map((l) => l.id)]);
   const area_id = areaOverride ?? file.area;
   if (!area_id) throw new Error("Seed file has no 'area' and none was given.");
   const warnings: string[] = [];

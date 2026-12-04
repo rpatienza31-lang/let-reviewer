@@ -1,51 +1,9 @@
 {
-  "_note": "Free sample for visitors and unpaid members: first 20 questions + first 2 lessons of General Education AND of Professional Education. Applied by `npm run import:seed` (legacy ids). Re-running the importer resets these flags on seed content.",
-  "items": [
-    "ge001",
-    "ge002",
-    "ge003",
-    "ge004",
-    "ge005",
-    "ge006",
-    "ge007",
-    "ge008",
-    "ge009",
-    "ge010",
-    "ge011",
-    "ge012",
-    "ge013",
-    "ge014",
-    "ge015",
-    "ge016",
-    "ge017",
-    "ge018",
-    "ge019",
-    "ge020",
-    "pe001",
-    "pe002",
-    "pe003",
-    "pe004",
-    "pe005",
-    "pe006",
-    "pe007",
-    "pe008",
-    "pe009",
-    "pe010",
-    "pe011",
-    "pe012",
-    "pe013",
-    "pe014",
-    "pe015",
-    "pe016",
-    "pe017",
-    "pe018",
-    "pe019",
-    "pe020"
-  ],
-  "lessons": [
-    "L-ge1",
-    "L-ge2",
-    "L-pe1",
-    "L-pe2"
-  ]
+  "_note": "Free sample for visitors and unpaid members: the first 20 questions and first 2 lessons of EVERY area (Gen Ed, Prof Ed and each major), in the order of the seed file. Extra legacy ids can be listed in items/lessons. Applied by `npm run import:seed`; re-running the importer resets these flags on seed content. Owner decision 2026-12-04.",
+  "firstPerArea": {
+    "items": 20,
+    "lessons": 2
+  },
+  "items": [],
+  "lessons": []
 }
