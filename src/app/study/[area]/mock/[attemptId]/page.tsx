@@ -97,6 +97,12 @@ async function Results({ params, searchParams }: PageProps<"/study/[area]/mock/[
         <Link href={`/study/${areaId}/mock`} className="flex min-h-12 items-center justify-center rounded-xl bg-brand px-4 font-semibold text-brand-ink">Take another</Link>
         <Link href={`/study/${areaId}/practice`} className="flex min-h-12 items-center justify-center rounded-xl border border-border bg-surface px-4 font-semibold">Practice</Link>
       </div>
+      {counts.wrong > 0 && (
+        <p className="text-sm text-muted">
+          {counts.wrong === 1 ? "The 1 item you got wrong was" : `The ${counts.wrong} items you got wrong were`} added to{" "}
+          <Link href="/study/weak" className="font-semibold text-brand underline underline-offset-2">My weak items</Link>.
+        </p>
+      )}
 
       <section aria-labelledby="topic-h" className="flex flex-col gap-3 rounded-2xl border border-border bg-surface p-5">
         <h2 id="topic-h" className="font-semibold">Score by topic <span className="font-normal text-muted">(weakest first)</span></h2>

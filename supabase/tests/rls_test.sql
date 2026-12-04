@@ -175,6 +175,7 @@ select pg_temp.act_as(null);
 select pg_temp.must_fail($$select public.record_answer('10000000-0000-0000-0000-000000000001', 0::smallint)$$, 'visitors cannot save answers');
 reset role; select set_config('request.jwt.claim.sub', '', true);
 select pg_temp.check((select exam_date is null from public.app_settings), 'no exam date set');
+select pg_temp.check((select default_access_end = '2027-04-30' from public.app_settings), 'default access ends 2027-04-30');
 
 -- ── Mock exams and stats (Milestone 3) ──
 select pg_temp.act_as('00000000-0000-0000-0000-000000000001');  -- BEEd member
@@ -184,6 +185,20 @@ select public.submit_mock('gened',
   array[false, true], now() - interval '90 seconds', 120);
 select pg_temp.check((select score = 1 and total = 2 and flagged = '{f,t}' from public.mock_attempts where user_id = auth.uid()), 'mock exam is scored on the server (1 of 2)');
 select pg_temp.check((select duration_sec between 85 and 100 from public.mock_attempts where user_id = auth.uid() order by submitted_at desc limit 1), 'mock duration recorded');
+select pg_temp.check((select is_weak and correct and attempts = 2 from public.progress where user_id = auth.uid() and item_id = '10000000-0000-0000-0000-000000000002'), 'wrong mock answer adds the item to weak items (practice record kept)');
+select pg_temp.check((select is_weak from public.progress where user_id = auth.uid() and item_id = '10000000-0000-0000-0000-000000000001'), 'right mock answer leaves weak items as they are');
+select pg_temp.check((select answered = 2 and correct = 1 and weak = 2 from public.my_area_progress() where area_id = 'gened'), 'mock answers do not change practice accuracy; weak count includes mock misses');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-000000000002');  -- BSEd English, nothing practiced
+select public.submit_mock('major-english', array['10000000-0000-0000-0000-000000000003']::uuid[], array[0]::smallint[], null, now(), 60);
+select pg_temp.check((select is_weak and attempts = 0 from public.progress where user_id = auth.uid() and item_id = '10000000-0000-0000-0000-000000000003'), 'item missed only in a mock is weak with 0 practice attempts');
+select pg_temp.check((select answered = 0 and weak = 1 from public.my_area_progress() where area_id = 'major-english'), 'mock-only miss is not counted as practiced');
+select pg_temp.check(not exists (select 1 from public.my_topic_progress() where area_id = 'major-english'), 'mock-only miss is not in topic accuracy');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-000000000002');
+select public.submit_mock('major-english', array['10000000-0000-0000-0000-000000000003']::uuid[], array[-1]::smallint[], null, now(), 60);
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-000000000001');
 select pg_temp.must_fail($$select public.submit_mock('major-english', array['10000000-0000-0000-0000-000000000003']::uuid[], array[2]::smallint[], null, now(), 60)$$, 'mock cannot include items outside your plan');
 select pg_temp.must_fail($$select public.submit_mock('profed', array['10000000-0000-0000-0000-000000000005']::uuid[], array[0]::smallint[], null, now(), 60)$$, 'mock cannot include drafts');
 select pg_temp.must_fail($$select public.submit_mock('profed', array['10000000-0000-0000-0000-000000000001']::uuid[], array[0]::smallint[], null, now(), 60)$$, 'mock items must belong to the chosen area');

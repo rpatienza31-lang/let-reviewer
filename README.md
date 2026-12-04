@@ -15,7 +15,8 @@ The app name lives in one place: `src/config/app.ts`.
 - **Milestone 3 — Mock exam + stats: done.** Timed mock exams (20/50/100/150/full, ~1 min per item,
   question navigator, flag for review, resume after refresh, auto-submit at 0), scored on the server;
   results with score by topic and an answer review (wrong / blank / flagged). Stats page: streak,
-  study time, accuracy by subject and topic, mock score trend. Mock answers do not feed weak items.
+  study time, accuracy by subject and topic, mock score trend. Wrong mock answers go to My weak items
+  (Practice accuracy counts Practice answers only). Default access ends April 30, 2027.
 
 Milestones 4–8 follow the spec. No exam date is set (the home countdown is left out).
 

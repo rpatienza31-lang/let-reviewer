@@ -96,6 +96,9 @@ const answerFor = (question) => Number(sql(`select answer_index from items where
   expect(sql(`select score || '/' || total from mock_attempts m join auth.users u on u.id = m.user_id where u.email = '${email}'`) === "1/20", "server score should be 1/20");
   await page.screenshot({ path: `${SHOTS}/m3-results.png`, fullPage: true });
   ok("submit: scored 1/20 (5%) on the server, below 75% shown");
+  await page.getByText("The 1 item you got wrong was added to").waitFor();
+  expect(sql(`select count(*) from progress p join auth.users u on u.id = p.user_id where u.email = '${email}' and p.is_weak and p.attempts = 0`) === "1", "wrong mock answer should be a weak item");
+  ok("wrong mock answer added to weak items (blanks not added)");
 
   await page.getByRole("link", { name: "Wrong (1)" }).click();
   await page.waitForURL("**?show=wrong");
