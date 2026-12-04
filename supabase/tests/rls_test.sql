@@ -176,6 +176,43 @@ select pg_temp.must_fail($$select public.record_answer('10000000-0000-0000-0000-
 reset role; select set_config('request.jwt.claim.sub', '', true);
 select pg_temp.check((select exam_date is null from public.app_settings), 'no exam date set');
 
+-- ── Mock exams and stats (Milestone 3) ──
+select pg_temp.act_as('00000000-0000-0000-0000-000000000001');  -- BEEd member
+-- items 001 (answer A=0) and 002 (answer B=1) are Gen Ed
+select public.submit_mock('gened',
+  array['10000000-0000-0000-0000-000000000001','10000000-0000-0000-0000-000000000002']::uuid[], array[0, 3]::smallint[],
+  array[false, true], now() - interval '90 seconds', 120);
+select pg_temp.check((select score = 1 and total = 2 and flagged = '{f,t}' from public.mock_attempts where user_id = auth.uid()), 'mock exam is scored on the server (1 of 2)');
+select pg_temp.check((select duration_sec between 85 and 100 from public.mock_attempts where user_id = auth.uid() order by submitted_at desc limit 1), 'mock duration recorded');
+select pg_temp.must_fail($$select public.submit_mock('major-english', array['10000000-0000-0000-0000-000000000003']::uuid[], array[2]::smallint[], null, now(), 60)$$, 'mock cannot include items outside your plan');
+select pg_temp.must_fail($$select public.submit_mock('profed', array['10000000-0000-0000-0000-000000000005']::uuid[], array[0]::smallint[], null, now(), 60)$$, 'mock cannot include drafts');
+select pg_temp.must_fail($$select public.submit_mock('profed', array['10000000-0000-0000-0000-000000000001']::uuid[], array[0]::smallint[], null, now(), 60)$$, 'mock items must belong to the chosen area');
+select pg_temp.must_fail($$select public.submit_mock('gened', array['10000000-0000-0000-0000-000000000001','10000000-0000-0000-0000-000000000001']::uuid[], array[0,0]::smallint[], null, now(), 60)$$, 'mock rejects duplicate items');
+select pg_temp.must_fail($$select public.submit_mock('gened', array['10000000-0000-0000-0000-000000000001']::uuid[], array[0,1]::smallint[], null, now(), 60)$$, 'mock rejects mismatched answers');
+select pg_temp.must_fail($$select public.bump_activity(1000, 0)$$, 'members cannot edit their activity totals directly');
+select pg_temp.must_fail($$insert into public.study_activity (user_id, day, answers) values (auth.uid(), current_date, 999)$$, 'members cannot write the activity table');
+-- streak: answered today (earlier tests) + yesterday + 2 days ago, gap before that
+reset role; select set_config('request.jwt.claim.sub', '', true);
+insert into public.study_activity (user_id, day, answers) values
+  ('00000000-0000-0000-0000-000000000001', public.ph_today() - 1, 5),
+  ('00000000-0000-0000-0000-000000000001', public.ph_today() - 2, 3),
+  ('00000000-0000-0000-0000-000000000001', public.ph_today() - 4, 9);
+select pg_temp.act_as('00000000-0000-0000-0000-000000000001');
+select pg_temp.check((select streak = 3 and active_days = 4 from public.my_study_summary()), 'streak counts consecutive days up to today');
+select public.add_study_seconds(100000);
+select pg_temp.check((select today_seconds between 300 and 400 from public.my_study_summary()), 'study time per report is capped at 5 minutes');
+select pg_temp.check((select answered = 2 and correct = 1 from public.my_topic_progress() where area_id = 'gened'), 'topic accuracy from practice answers');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-000000000005');
+select pg_temp.check((select count(*) from public.mock_attempts) = 0, 'mock attempts are private');
+select pg_temp.check((select streak from public.my_study_summary()) = 0, 'streak is per user');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as(null);
+select pg_temp.must_fail($$select public.submit_mock('profed', array['10000000-0000-0000-0000-000000000001']::uuid[], array[0]::smallint[], null, now(), 60)$$, 'visitors cannot save mock exams');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
 rollback;
 \o
 \echo 'All RLS tests passed.'

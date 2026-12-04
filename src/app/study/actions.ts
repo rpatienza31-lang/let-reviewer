@@ -27,3 +27,27 @@ export async function reportItem(itemId: string, message: string): Promise<Repor
   if (error) return { ok: false, error: error.message };
   return { ok: true };
 }
+
+export type SubmitMockResult = { ok: true; id: string } | { ok: false; error: string };
+
+/** Submit a mock exam. The database scores it against the answer key. */
+export async function submitMock(input: {
+  areaId: string;
+  itemIds: string[];
+  answers: number[]; // -1 = blank
+  flagged: boolean[];
+  startedAt: string;
+  timeLimitSec: number;
+}): Promise<SubmitMockResult> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("submit_mock", {
+    p_area_id: input.areaId,
+    p_item_ids: input.itemIds,
+    p_answers: input.answers,
+    p_flagged: input.flagged,
+    p_started_at: input.startedAt,
+    p_time_limit_sec: input.timeLimitSec,
+  });
+  if (error) return { ok: false, error: error.message };
+  return { ok: true, id: data as string };
+}

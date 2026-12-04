@@ -3,7 +3,7 @@ import { updateSession } from "@/lib/supabase/proxy-session";
 
 // Pages that need a signed-in user. (Paid-content checks happen in the database via RLS.)
 // Other /study pages stay open so visitors can try the free sample.
-const PROTECTED = ["/home", "/onboarding", "/settings", "/study/weak", "/admin"];
+const PROTECTED = ["/home", "/onboarding", "/settings", "/stats", "/study/weak", "/admin"];
 // Pages a signed-in user doesn't need.
 const AUTH_PAGES = ["/login", "/signup"];
 

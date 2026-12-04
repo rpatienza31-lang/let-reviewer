@@ -3,16 +3,17 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-// Listen (Milestone 4) and Mock exam (Milestone 3) join these tabs later.
+// Listen (Milestone 4) joins these tabs later.
 const TABS = [
   { slug: "learn", label: "Learn" },
   { slug: "practice", label: "Practice" },
-  { slug: "flashcards", label: "Flashcards" },
+  { slug: "mock", label: "Mock" },
+  { slug: "flashcards", label: "Cards" },
 ] as const;
 
 export function AreaTabs() {
   const path = usePathname();
-  const [, , area, current] = path.split("/"); // /study/<area>/<tab>
+  const [, , area, current] = path.split("/"); // /study/<area>/<tab>/…
   if (!area || area === "weak") return null;
   return (
     <nav aria-label="Study modes" className="sticky top-0 z-10 -mx-5 border-b border-border bg-bg/95 px-5 backdrop-blur">

@@ -9,7 +9,7 @@ $PSQL -d postgres -c "drop database if exists $DB" -c "create database $DB"
 $PSQL -d $DB -c "do \$\$ begin if not exists (select 1 from pg_roles where rolname='anon') then
   create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls; end if; end \$\$"
 grep -v '^create role' supabase/tests/auth_stub.sql | $PSQL -d $DB
-for f in supabase/migrations/*.sql; do $PSQL -d $DB -f "$f"; done
 $PSQL -d $DB -f supabase/tests/grants_stub.sql
+for f in supabase/migrations/*.sql; do $PSQL -d $DB -f "$f"; done
 $PSQL -d $DB -f supabase/seed.sql
 echo "Local database '$DB' ready."

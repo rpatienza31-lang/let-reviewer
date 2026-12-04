@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { recordAnswer, reportItem } from "@/app/study/actions";
 import { LETTERS, type ItemProgress, type StudyItem, type Topic } from "@/lib/study-types";
+import { Box, Chip, Choice } from "./item-parts";
 
 type Props = {
   items: StudyItem[];
@@ -183,6 +184,7 @@ export function PracticeSession(props: Props) {
                   text={c}
                   lang={item.lang}
                   state={!answered ? "idle" : n === item.answer_index ? "right" : n === chosen ? "wrong" : "dim"}
+                  disabled={answered}
                   onClick={() => choose(n)}
                 />
               ))}
@@ -249,38 +251,6 @@ export function PracticeSession(props: Props) {
   );
 }
 
-function Choice(props: { letter: string; text: string; lang: string; state: "idle" | "right" | "wrong" | "dim"; onClick: () => void }) {
-  const { state } = props;
-  const box = {
-    idle: "border-border hover:border-brand hover:bg-brand-soft",
-    right: "border-right bg-right/10",
-    wrong: "border-wrong bg-wrong/10",
-    dim: "border-border opacity-60",
-  }[state];
-  const bubble = {
-    idle: "border-text/60 text-text",
-    right: "border-right bg-right text-white",
-    wrong: "border-wrong bg-wrong text-white",
-    dim: "border-border text-muted",
-  }[state];
-  const suffix = state === "right" ? " — correct answer" : state === "wrong" ? " — your answer, wrong" : "";
-  return (
-    <button
-      type="button"
-      onClick={props.onClick}
-      aria-disabled={state !== "idle"}
-      aria-label={`${props.letter}. ${props.text}${suffix}`}
-      className={`flex min-h-12 w-full items-center gap-3 rounded-xl border-2 px-3 py-2.5 text-left transition ${box}`}
-    >
-      {/* Answer-sheet bubble */}
-      <span aria-hidden="true" className={`grid size-9 shrink-0 place-items-center rounded-full border-2 text-sm font-bold ${bubble}`}>
-        {props.letter}
-      </span>
-      <span lang={props.lang === "fil" ? "fil" : "en"}>{props.text}</span>
-    </button>
-  );
-}
-
 function Explanation({ item, chosen, signedIn }: { item: StudyItem; chosen: number; signedIn: boolean }) {
   const correct = chosen === item.answer_index;
   const lang = item.lang === "fil" ? "fil" : "en";
@@ -294,16 +264,6 @@ function Explanation({ item, chosen, signedIn }: { item: StudyItem; chosen: numb
       <Box tone="tip" title="How to get it right next time">{item.tip}</Box>
       <ReportProblem itemId={item.id} signedIn={signedIn} />
     </div>
-  );
-}
-
-function Box({ tone, title, children }: { tone: "wrong" | "right" | "tip"; title: string; children: React.ReactNode }) {
-  const styles = { wrong: "border-wrong bg-wrong/5", right: "border-right bg-right/5", tip: "border-sun bg-sun/15" }[tone];
-  return (
-    <section className={`rounded-xl border-l-4 px-4 py-3 ${styles}`}>
-      <h3 className="font-semibold">{title}</h3>
-      <p className="mt-1 leading-relaxed">{children}</p>
-    </section>
   );
 }
 
@@ -369,10 +329,6 @@ function Watermark({ text }: { text: string }) {
       </div>
     </div>
   );
-}
-
-function Chip({ children }: { children: React.ReactNode }) {
-  return <span className="rounded-full bg-brand-soft px-2.5 py-0.5 text-xs font-medium capitalize text-text">{children}</span>;
 }
 
 function Select(props: { label: string; value: string; onChange: (v: string) => void; children: React.ReactNode }) {

@@ -12,8 +12,12 @@ The app name lives in one place: `src/config/app.ts`.
 - **Milestone 2 — Core study app: done.** Home (progress per area, weak items, continue), Learn,
   Practice (why-wrong / correct / tip, filters, report a problem), Flashcards, My weak items.
   Visitors can try the free sample without an account.
+- **Milestone 3 — Mock exam + stats: done.** Timed mock exams (20/50/100/150/full, ~1 min per item,
+  question navigator, flag for review, resume after refresh, auto-submit at 0), scored on the server;
+  results with score by topic and an answer review (wrong / blank / flagged). Stats page: streak,
+  study time, accuracy by subject and topic, mock score trend. Mock answers do not feed weak items.
 
-Milestones 3–8 follow the spec. No exam date is set (the home countdown is left out).
+Milestones 4–8 follow the spec. No exam date is set (the home countdown is left out).
 
 **Free sample:** `content/free-sample.json` lists the seed items/lessons that are free
 (first 20 Prof Ed questions + first 2 Prof Ed lessons). `npm run import:seed` applies it.
@@ -40,13 +44,14 @@ update public.profiles set role = 'admin' where email = 'you@example.com';
 
 | Command | What it does |
 |---|---|
-| `npm test` | Unit tests (validator, seed mapping) |
+| `npm test` | Unit tests (validator, seed mapping, score formatting) |
 | `npm run test:rls` | RLS + validation tests against the local Supabase DB (or `$DATABASE_URL`) |
 | `npm run test:db` | Same tests on a throwaway plain-Postgres DB (no Docker; see `scripts/local-db-reset.sh`) |
 | `npm run validate:items` | Validate seed JSON files; `-- --db` validates every item in Supabase |
 | `npm run import:seed` | Import seed files. `-- --dry-run` checks only; `-- --sql > out.sql` emits SQL for the Supabase SQL editor |
 | `npm run e2e:smoke` | Browser smoke test of sign-up → onboarding → sign-in (app must be running) |
 | `npm run e2e:study` | Browser test of the study app as visitor, free member and paid member (app + local Supabase running) |
+| `npm run e2e:mock` | Browser test of the mock exam (resume, submit, review, time-up) and the stats page |
 
 ## Deploying the database to a hosted Supabase project
 

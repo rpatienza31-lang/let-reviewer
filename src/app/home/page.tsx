@@ -14,8 +14,9 @@ export default function HomePage() {
     <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-5 px-5 py-6">
       <header className="flex items-center justify-between gap-3">
         <p className="text-lg font-bold text-brand">{APP.name}</p>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1">
           <OfflineBadge />
+          <Link href="/stats" className="flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-brand">Stats</Link>
           <form action="/auth/signout" method="post">
             <button className="min-h-11 rounded-xl px-3 text-sm font-medium text-muted hover:text-text">Sign out</button>
           </form>
