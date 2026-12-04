@@ -84,7 +84,7 @@ Auth → Providers → Google: add the Google OAuth client.
 
 ### Payments setup
 
-1. Set prices (in centavos): `update plans set price_centavos = 49900 where id = 'beed-full';` (and `bsed-full`, `extra-major`).
+1. Prices: BEEd Full and BSEd Full are ₱299 (set in `supabase/seed.sql`). To change one later: `update plans set price_centavos = 34900 where id = 'beed-full';` (centavos). Extra major has no price yet.
 2. PayMongo dashboard → Developers: copy the secret key into `PAYMONGO_SECRET_KEY` (start with `sk_test_…`).
 3. Developers → Webhooks: add `https://YOUR-DOMAIN/api/webhooks/paymongo` for the events
    `checkout_session.payment.paid` and `payment.refund.updated`; put its secret in `PAYMONGO_WEBHOOK_SECRET`.

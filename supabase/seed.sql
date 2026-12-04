@@ -31,10 +31,12 @@ from public.majors m
 on conflict (id) do update set name = excluded.name, sort_order = excluded.sort_order;
 
 -- Prices are NULL until the owner sets them (a plan without a price can't be bought).
-insert into public.plans (id, name, description, exam_id, majors_included, is_addon, sort_order) values
-  ('beed-full',   'BEEd Full',   'General Education + Professional Education',             'beed', 0, false, 1),
-  ('bsed-full',   'BSEd Full',   'General Education + Professional Education + 1 major',   'bsed', 1, false, 2),
-  ('extra-major', 'Extra major', 'Adds one more major to a BSEd plan',                     'bsed', 1, true,  3)
+-- Prices in centavos (₱299 = 29900; owner, 2026-12-04). NULL = "Price coming soon", can't be bought.
+-- To change a price later: update public.plans set price_centavos = 34900 where id = 'beed-full';
+insert into public.plans (id, name, description, exam_id, majors_included, is_addon, sort_order, price_centavos) values
+  ('beed-full',   'BEEd Full',   'General Education + Professional Education',             'beed', 0, false, 1, 29900),
+  ('bsed-full',   'BSEd Full',   'General Education + Professional Education + 1 major',   'bsed', 1, false, 2, 29900),
+  ('extra-major', 'Extra major', 'Adds one more major to a BSEd plan',                     'bsed', 1, true,  3, null)
 on conflict (id) do nothing;
 
 insert into public.app_settings (id) values (true) on conflict (id) do nothing;
