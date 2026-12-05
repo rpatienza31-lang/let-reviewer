@@ -1,0 +1,2107 @@
+{
+ "area": "major-tle",
+ "lessons": [],
+ "cards": [],
+ "items": [
+  {
+   "id": "tle001",
+   "t": "Entrepreneurship",
+   "d": "easy",
+   "q": "A person who organizes and manages a business and takes on its risks is a(n):",
+   "c": [
+    "Investor only",
+    "Employee",
+    "Consumer",
+    "Entrepreneur"
+   ],
+   "a": 3,
+   "r": "An entrepreneur starts and runs a business and bears its risks.",
+   "w": [
+    "An investor provides money but may not manage the business.",
+    "An employee works for someone else.",
+    "A consumer buys goods and services.",
+    null
+   ],
+   "tip": "Entrepreneur = risk-taker, innovator, manager."
+  },
+  {
+   "id": "tle002",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "The SWOT analysis examines a business's:",
+   "c": [
+    "Suppliers, Workers, Owners and Traders",
+    "Sales, Wages, Output and Taxes",
+    "Strengths, Weaknesses, Opportunities and Threats",
+    "Savings, Withdrawals, Operations and Trends"
+   ],
+   "a": 2,
+   "r": "Strengths and weaknesses are internal; opportunities and threats are external.",
+   "w": [
+    "Suppliers, workers, owners and traders are stakeholders.",
+    "Sales, wages, output and taxes are business figures, not the SWOT factors.",
+    null,
+    "These are financial terms, not SWOT."
+   ],
+   "tip": "S, W internal; O, T external."
+  },
+  {
+   "id": "tle003",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "The 4 Ps of the marketing mix are:",
+   "c": [
+    "People, Profit, Planet, Purpose",
+    "Product, Price, Place, Promotion",
+    "Plan, Process, Product, People",
+    "Price, Payment, Profit, Packaging"
+   ],
+   "a": 1,
+   "r": "The marketing mix: product, price, place (distribution) and promotion.",
+   "w": [
+    "These describe sustainability goals (people, planet, profit), not the marketing mix.",
+    null,
+    "Plan and process are not among the 4 Ps.",
+    "Payment, profit and packaging are not the 4 Ps."
+   ],
+   "tip": "Marketing mix = Product, Price, Place, Promotion."
+  },
+  {
+   "id": "tle004",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "A product costs ₱80 to make and sells for ₱100. What is the markup on cost?",
+   "c": [
+    "25%",
+    "20%",
+    "80%",
+    "100%"
+   ],
+   "a": 0,
+   "r": "Markup = (100 − 80) ÷ 80 = 20 ÷ 80 = 25%.",
+   "w": [
+    null,
+    "20% is the margin on selling price (20 ÷ 100).",
+    "80% is the cost-to-price ratio.",
+    "100% would mean doubling the cost."
+   ],
+   "tip": "Markup on cost = profit ÷ cost; margin = profit ÷ price."
+  },
+  {
+   "id": "tle005",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "A business has fixed costs of ₱10,000. Each item sells for ₱50 and costs ₱30 to make. What is the break-even quantity?",
+   "c": [
+    "1,000 units",
+    "200 units",
+    "333 units",
+    "500 units"
+   ],
+   "a": 3,
+   "r": "Break-even = fixed cost ÷ (price − variable cost) = 10,000 ÷ 20 = 500.",
+   "w": [
+    "This divides by 10.",
+    "This divides by the price only.",
+    "This divides by the cost only.",
+    null
+   ],
+   "tip": "Break-even units = FC ÷ contribution margin."
+  },
+  {
+   "id": "tle006",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "A business owned and run by one person who has unlimited liability is a:",
+   "c": [
+    "Sole proprietorship",
+    "Partnership",
+    "Corporation",
+    "Cooperative"
+   ],
+   "a": 0,
+   "r": "A sole proprietor owns the business alone and is personally liable for its debts.",
+   "w": [
+    null,
+    "A partnership has two or more owners.",
+    "A corporation has shareholders with limited liability.",
+    "A cooperative is owned by members."
+   ],
+   "tip": "Sole proprietorship registers with DTI; corporation with SEC; cooperative with CDA."
+  },
+  {
+   "id": "tle007",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "A business name of a sole proprietorship is registered with the:",
+   "c": [
+    "Cooperative Development Authority (CDA)",
+    "Securities and Exchange Commission (SEC)",
+    "Department of Trade and Industry (DTI)",
+    "Bureau of Customs"
+   ],
+   "a": 2,
+   "r": "DTI registers business names of sole proprietorships.",
+   "w": [
+    "CDA registers cooperatives.",
+    "SEC registers corporations and partnerships.",
+    null,
+    "Customs handles imports and exports."
+   ],
+   "tip": "DTI sole prop; SEC corp/partnership; CDA co-op."
+  },
+  {
+   "id": "tle008",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "The temperature “danger zone” where bacteria grow fastest in food is:",
+   "c": [
+    "0 °C to 4 °C",
+    "5 °C to 60 °C",
+    "61 °C to 100 °C",
+    "Below −18 °C"
+   ],
+   "a": 1,
+   "r": "Bacteria multiply rapidly between about 5 °C and 60 °C (40–140 °F).",
+   "w": [
+    "Refrigerator temperatures slow bacteria.",
+    null,
+    "Hot-holding above 60 °C limits growth.",
+    "Freezing stops growth."
+   ],
+   "tip": "Keep hot food hot, cold food cold."
+  },
+  {
+   "id": "tle009",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Which cooking method uses dry heat in an enclosed oven?",
+   "c": [
+    "Braising",
+    "Boiling",
+    "Steaming",
+    "Baking"
+   ],
+   "a": 3,
+   "r": "Baking cooks with dry, hot air in an oven.",
+   "w": [
+    "Braising combines dry and moist heat.",
+    "Boiling is moist heat.",
+    "Steaming is moist heat.",
+    null
+   ],
+   "tip": "Dry: bake, roast, grill, fry. Moist: boil, steam, poach, simmer."
+  },
+  {
+   "id": "tle010",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Cooking food gently in liquid just below boiling point is:",
+   "c": [
+    "Deep-frying",
+    "Simmering",
+    "Sautéing",
+    "Broiling"
+   ],
+   "a": 1,
+   "r": "Simmering is cooking in liquid at about 85–95 °C with small bubbles.",
+   "w": [
+    "Deep-frying uses hot oil.",
+    null,
+    "Sautéing uses a little fat over high heat.",
+    "Broiling uses direct high heat from above."
+   ],
+   "tip": "Simmer < boil."
+  },
+  {
+   "id": "tle011",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "The cutting technique that produces small, uniform cubes is called:",
+   "c": [
+    "Dicing",
+    "Julienne",
+    "Chiffonade",
+    "Mincing"
+   ],
+   "a": 0,
+   "r": "Dicing cuts food into small cubes.",
+   "w": [
+    null,
+    "Julienne makes thin matchsticks.",
+    "Chiffonade cuts leaves into thin ribbons.",
+    "Mincing chops food very finely, not into uniform cubes."
+   ],
+   "tip": "Dice = cubes; julienne = matchsticks."
+  },
+  {
+   "id": "tle012",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "How many tablespoons are in one cup?",
+   "c": [
+    "12",
+    "8",
+    "16",
+    "3"
+   ],
+   "a": 2,
+   "r": "1 cup = 16 tablespoons; 1 tablespoon = 3 teaspoons.",
+   "w": [
+    "12 tablespoons = ¾ cup.",
+    "8 tablespoons = ½ cup.",
+    null,
+    "3 is teaspoons per tablespoon."
+   ],
+   "tip": "1 c = 16 tbsp; 1 tbsp = 3 tsp."
+  },
+  {
+   "id": "tle013",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "A recipe for 4 servings needs 2 cups of rice. How much rice is needed for 10 servings?",
+   "c": [
+    "5 cups",
+    "8 cups",
+    "4 cups",
+    "2.5 cups"
+   ],
+   "a": 0,
+   "r": "Conversion factor = 10 ÷ 4 = 2.5; 2 × 2.5 = 5 cups.",
+   "w": [
+    null,
+    "This uses factor 4.",
+    "This doubles only.",
+    "This is the factor, not the amount."
+   ],
+   "tip": "Factor = new yield ÷ old yield."
+  },
+  {
+   "id": "tle014",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "FIFO in food storage means:",
+   "c": [
+    "Freeze It For Overnight",
+    "Food In, Food Out",
+    "Fresh Items First Only",
+    "First In, First Out"
+   ],
+   "a": 3,
+   "r": "Older stock is used before newer stock to reduce spoilage.",
+   "w": [
+    "It has nothing to do with freezing.",
+    "FIFO is about stock order, not food in and out.",
+    "It is about using older stock first, not only fresh items.",
+    null
+   ],
+   "tip": "FIFO = rotate stock."
+  },
+  {
+   "id": "tle015",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "A sewing tool used to measure body measurements is the:",
+   "c": [
+    "Seam ripper",
+    "Tape measure",
+    "Thimble",
+    "Pin cushion"
+   ],
+   "a": 1,
+   "r": "The flexible tape measure is used for body and fabric measurements.",
+   "w": [
+    "A seam ripper removes stitches.",
+    null,
+    "A thimble protects the finger.",
+    "A pin cushion holds pins."
+   ],
+   "tip": "Measuring tools: tape measure, ruler, hem gauge."
+  },
+  {
+   "id": "tle016",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "The hand stitch used for temporary holding of fabric is the:",
+   "c": [
+    "Blind stitch",
+    "Backstitch",
+    "Basting stitch",
+    "Whipstitch"
+   ],
+   "a": 2,
+   "r": "Basting uses long, loose stitches that are later removed.",
+   "w": [
+    "Blind stitch is used for invisible hems.",
+    "Backstitch is a strong permanent stitch.",
+    null,
+    "A whipstitch joins two edges with slanted stitches."
+   ],
+   "tip": "Basting = temporary."
+  },
+  {
+   "id": "tle017",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "Ohm's law in electrical installation states that:",
+   "c": [
+    "V = I × R",
+    "P = V ÷ I",
+    "I = V × R",
+    "R = V × I"
+   ],
+   "a": 0,
+   "r": "Voltage equals current times resistance.",
+   "w": [
+    null,
+    "Power is V × I.",
+    "Current is V ÷ R.",
+    "Resistance is V ÷ I."
+   ],
+   "tip": "V = IR."
+  },
+  {
+   "id": "tle018",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "In Philippine electrical wiring, the standard household voltage is:",
+   "c": [
+    "110 V",
+    "220 V",
+    "380 V",
+    "12 V"
+   ],
+   "a": 1,
+   "r": "Most Philippine homes use 220 V at 60 Hz.",
+   "w": [
+    "110 V is common in the US.",
+    null,
+    "380 V is three-phase industrial.",
+    "12 V is used in cars."
+   ],
+   "tip": "PH: 220 V, 60 Hz."
+  },
+  {
+   "id": "tle019",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "A device that automatically cuts off current when there is an overload is a:",
+   "c": [
+    "Switch",
+    "Convenience outlet",
+    "Circuit breaker",
+    "Junction box"
+   ],
+   "a": 2,
+   "r": "Circuit breakers (and fuses) protect circuits from overload and short circuits.",
+   "w": [
+    "A switch manually opens or closes a circuit.",
+    "An outlet supplies power to plugs.",
+    null,
+    "A junction box houses wire connections."
+   ],
+   "tip": "Overcurrent protection: fuse, circuit breaker."
+  },
+  {
+   "id": "tle020",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "Which tool is used to cut and strip electrical wire insulation?",
+   "c": [
+    "Try square",
+    "Claw hammer",
+    "Hacksaw",
+    "Wire stripper"
+   ],
+   "a": 3,
+   "r": "A wire stripper removes insulation without damaging the conductor.",
+   "w": [
+    "A try square checks right angles.",
+    "A claw hammer drives and pulls nails.",
+    "A hacksaw cuts metal.",
+    null
+   ],
+   "tip": "Electrical tools: pliers, wire stripper, tester."
+  },
+  {
+   "id": "tle021",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "In carpentry, the tool used to check if a surface is perfectly horizontal is the:",
+   "c": [
+    "Try square",
+    "Spirit level",
+    "Marking gauge",
+    "Chisel"
+   ],
+   "a": 1,
+   "r": "A spirit level uses a bubble to show level or plumb.",
+   "w": [
+    "A try square checks 90° angles.",
+    null,
+    "A marking gauge marks lines parallel to an edge.",
+    "A chisel cuts or shapes wood."
+   ],
+   "tip": "Level = horizontal/vertical check."
+  },
+  {
+   "id": "tle022",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "A board foot is a unit of lumber measuring:",
+   "c": [
+    "12 inches × 12 inches × 12 inches",
+    "1 inch × 1 inch × 12 inches",
+    "1 inch × 12 inches × 12 inches",
+    "1 inch × 6 inches × 12 inches"
+   ],
+   "a": 2,
+   "r": "One board foot = 144 cubic inches (1\" × 12\" × 12\").",
+   "w": [
+    "This is a cubic foot (1,728 in³).",
+    "This is only 12 cubic inches.",
+    null,
+    "This is only half a board foot (72 cubic inches)."
+   ],
+   "tip": "Board feet = (T × W × L in feet) ÷ 12, with T and W in inches."
+  },
+  {
+   "id": "tle023",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "How many board feet are in a piece of lumber 2\" × 4\" × 12 ft?",
+   "c": [
+    "4 bd ft",
+    "96 bd ft",
+    "24 bd ft",
+    "8 bd ft"
+   ],
+   "a": 3,
+   "r": "(2 × 4 × 12) ÷ 12 = 8 board feet.",
+   "w": [
+    "This forgets the 2.",
+    "This forgets to divide by 12.",
+    "This forgets the 4.",
+    null
+   ],
+   "tip": "BF = T(in) × W(in) × L(ft) ÷ 12."
+  },
+  {
+   "id": "tle024",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "In technical drawing, the view that shows the top of an object is the:",
+   "c": [
+    "Plan view (top view)",
+    "Front elevation",
+    "Side elevation",
+    "Isometric view"
+   ],
+   "a": 0,
+   "r": "The plan view shows the object from above.",
+   "w": [
+    null,
+    "Front elevation shows the front.",
+    "Side elevation shows the side.",
+    "Isometric shows a 3D view."
+   ],
+   "tip": "Orthographic: front, top, side."
+  },
+  {
+   "id": "tle025",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "An isometric drawing shows the object with axes at:",
+   "c": [
+    "90° to each other",
+    "120° to each other",
+    "45° only",
+    "180°"
+   ],
+   "a": 1,
+   "r": "Isometric axes are 120° apart, with horizontal edges drawn at 30°.",
+   "w": [
+    "90° is orthographic.",
+    null,
+    "45° is used in cabinet oblique.",
+    "180° would be a straight line."
+   ],
+   "tip": "Isometric = 30° from horizontal."
+  },
+  {
+   "id": "tle026",
+   "t": "ICT",
+   "d": "average",
+   "q": "Which computer component is the “brain” that processes instructions?",
+   "c": [
+    "Monitor",
+    "RAM",
+    "Hard disk",
+    "CPU"
+   ],
+   "a": 3,
+   "r": "The Central Processing Unit executes instructions.",
+   "w": [
+    "The monitor is an output device.",
+    "RAM is temporary working memory.",
+    "The hard disk stores data long-term.",
+    null
+   ],
+   "tip": "CPU = brain; RAM = short-term memory; storage = long-term."
+  },
+  {
+   "id": "tle027",
+   "t": "ICT",
+   "d": "average",
+   "q": "Which is an input device?",
+   "c": [
+    "Speaker",
+    "Printer",
+    "Keyboard",
+    "Monitor"
+   ],
+   "a": 2,
+   "r": "A keyboard sends data into the computer.",
+   "w": [
+    "A speaker is an output device.",
+    "A printer is an output device.",
+    null,
+    "A monitor is an output device."
+   ],
+   "tip": "Input: keyboard, mouse, scanner, microphone."
+  },
+  {
+   "id": "tle028",
+   "t": "ICT",
+   "d": "average",
+   "q": "Memory that is volatile and loses its data when power is turned off is:",
+   "c": [
+    "RAM",
+    "ROM",
+    "SSD",
+    "Flash drive"
+   ],
+   "a": 0,
+   "r": "RAM is volatile working memory.",
+   "w": [
+    null,
+    "ROM keeps its contents.",
+    "SSDs keep data without power.",
+    "Flash drives keep data without power."
+   ],
+   "tip": "RAM volatile; ROM non-volatile."
+  },
+  {
+   "id": "tle029",
+   "t": "ICT",
+   "d": "average",
+   "q": "1 kilobyte is equal to:",
+   "c": [
+    "1,000 bits",
+    "1,024 bytes",
+    "8 bytes",
+    "1,024 megabytes"
+   ],
+   "a": 1,
+   "r": "In binary measurement, 1 KB = 1,024 bytes.",
+   "w": [
+    "Bits and bytes differ; 1 byte = 8 bits.",
+    null,
+    "8 bits make 1 byte.",
+    "1,024 MB = 1 GB."
+   ],
+   "tip": "8 bits = 1 byte; 1,024 B = 1 KB."
+  },
+  {
+   "id": "tle030",
+   "t": "ICT",
+   "d": "average",
+   "q": "In a spreadsheet, the formula to add the values in cells A1 to A5 is:",
+   "c": [
+    "=SUM(A1:A5)",
+    "=ADD(A1-A5)",
+    "SUM A1 to A5",
+    "=TOTAL(A1;A5)"
+   ],
+   "a": 0,
+   "r": "SUM with a range adds all values from A1 to A5.",
+   "w": [
+    null,
+    "ADD is not a spreadsheet function.",
+    "Formulas start with an equals sign.",
+    "TOTAL is not a standard function."
+   ],
+   "tip": "Formulas begin with “=”."
+  },
+  {
+   "id": "tle031",
+   "t": "ICT",
+   "d": "average",
+   "q": "Malicious software that disguises itself as a useful program is a:",
+   "c": [
+    "Antivirus",
+    "Firewall",
+    "Trojan horse",
+    "Browser"
+   ],
+   "a": 2,
+   "r": "A Trojan pretends to be legitimate but carries harmful code.",
+   "w": [
+    "Antivirus detects malware.",
+    "A firewall protects networks.",
+    null,
+    "A browser accesses websites."
+   ],
+   "tip": "Malware: virus, worm, Trojan, ransomware, spyware."
+  },
+  {
+   "id": "tle032",
+   "t": "ICT",
+   "d": "average",
+   "q": "A network covering a small area like a school computer lab is a:",
+   "c": [
+    "Internet",
+    "WAN",
+    "MAN",
+    "LAN"
+   ],
+   "a": 3,
+   "r": "A Local Area Network connects devices in a limited area.",
+   "w": [
+    "The Internet is a global network of networks.",
+    "A WAN covers large areas.",
+    "A MAN covers a city.",
+    null
+   ],
+   "tip": "LAN < MAN < WAN."
+  },
+  {
+   "id": "tle033",
+   "t": "Agri-Fishery",
+   "d": "average",
+   "q": "Which tool is used for loosening soil and removing weeds in a garden?",
+   "c": [
+    "Sprinkler",
+    "Pruning shears",
+    "Hand trowel or hoe",
+    "Wheelbarrow"
+   ],
+   "a": 2,
+   "r": "Hoes and trowels cultivate soil and remove weeds.",
+   "w": [
+    "A sprinkler waters plants.",
+    "Pruning shears cut branches.",
+    null,
+    "A wheelbarrow carries materials."
+   ],
+   "tip": "Hoe = cultivate; shears = prune."
+  },
+  {
+   "id": "tle034",
+   "t": "Safety",
+   "d": "average",
+   "q": "The first step in workplace hazard control according to the hierarchy of controls is:",
+   "c": [
+    "Personal protective equipment",
+    "Elimination",
+    "Administrative controls",
+    "Engineering controls"
+   ],
+   "a": 1,
+   "r": "The most effective control removes the hazard entirely.",
+   "w": [
+    "PPE is the last line of defense.",
+    null,
+    "Administrative controls change how people work.",
+    "Engineering controls isolate people from hazards."
+   ],
+   "tip": "Eliminate → substitute → engineer → administer → PPE."
+  },
+  {
+   "id": "tle035",
+   "t": "Safety",
+   "d": "average",
+   "q": "Class A fires involve:",
+   "c": [
+    "Ordinary combustibles like wood and paper",
+    "Flammable liquids",
+    "Electrical equipment",
+    "Metals"
+   ],
+   "a": 0,
+   "r": "Class A fires involve solid combustibles.",
+   "w": [
+    null,
+    "Flammable liquids are Class B.",
+    "Electrical fires are Class C.",
+    "Metal fires are Class D."
+   ],
+   "tip": "A ash; B barrel (liquid); C current; D dynamite (metals); K kitchen."
+  },
+  {
+   "id": "tle036",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "A business that operates under the brand and system of a parent company in exchange for fees is a:",
+   "c": [
+    "Partnership",
+    "Sole proprietorship",
+    "Cooperative",
+    "Franchise"
+   ],
+   "a": 3,
+   "r": "Franchisees pay franchise and royalty fees to use the franchisor's brand and system.",
+   "w": [
+    "A partnership is co-owned by partners.",
+    "A sole proprietorship uses its own brand.",
+    "A cooperative is member-owned.",
+    null
+   ],
+   "tip": "Franchise = borrowed brand + system, with fees."
+  },
+  {
+   "id": "tle037",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "A group of consumers that a business aims to serve is its:",
+   "c": [
+    "Competitor",
+    "Supply chain",
+    "Target market",
+    "Capital"
+   ],
+   "a": 2,
+   "r": "The target market is the specific group a business focuses on.",
+   "w": [
+    "Competitors sell similar products.",
+    "The supply chain is the flow of goods from source to customer.",
+    null,
+    "Capital is money or assets for business."
+   ],
+   "tip": "Segment → target → position."
+  },
+  {
+   "id": "tle038",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "The Barangay Micro Business Enterprises (BMBE) Act gives qualified small businesses:",
+   "c": [
+    "Guaranteed sales",
+    "Free land from the government",
+    "Exemption from all permits",
+    "Exemption from income tax on income from BMBE operations"
+   ],
+   "a": 3,
+   "r": "RA 9178 exempts registered BMBEs (assets up to ₱3 million) from income tax.",
+   "w": [
+    "Sales are not guaranteed.",
+    "No free land is given.",
+    "Permits are still needed.",
+    null
+   ],
+   "tip": "RA 9178 = BMBE income tax exemption."
+  },
+  {
+   "id": "tle039",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "Gross profit is computed as:",
+   "c": [
+    "Net sales minus cost of goods sold",
+    "Net sales minus all expenses",
+    "Total assets minus liabilities",
+    "Revenue plus expenses"
+   ],
+   "a": 0,
+   "r": "Gross profit = net sales − cost of goods sold.",
+   "w": [
+    null,
+    "This is closer to net income.",
+    "This is owner's equity.",
+    "Adding expenses is wrong."
+   ],
+   "tip": "Gross profit − operating expenses = net income."
+  },
+  {
+   "id": "tle040",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "The accounting equation is:",
+   "c": [
+    "Assets = Liabilities − Equity",
+    "Assets = Liabilities + Owner's Equity",
+    "Revenue = Assets + Expenses",
+    "Equity = Assets + Liabilities"
+   ],
+   "a": 1,
+   "r": "This equation underlies double-entry bookkeeping.",
+   "w": [
+    "Equity is added, not subtracted.",
+    null,
+    "This mixes up income statement and balance sheet items.",
+    "Equity = assets − liabilities."
+   ],
+   "tip": "A = L + OE."
+  },
+  {
+   "id": "tle041",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "The five mother sauces of classical cooking include béchamel, velouté, espagnole, tomato and:",
+   "c": [
+    "Barbecue sauce",
+    "Mayonnaise",
+    "Gravy",
+    "Hollandaise"
+   ],
+   "a": 3,
+   "r": "Hollandaise is the emulsified butter sauce among the five mother sauces.",
+   "w": [
+    "Barbecue sauce is not a mother sauce.",
+    "Mayonnaise is a cold emulsion but not one of the five.",
+    "Gravy is a pan sauce.",
+    null
+   ],
+   "tip": "Béchamel, velouté, espagnole, tomato, hollandaise."
+  },
+  {
+   "id": "tle042",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Béchamel sauce is made from:",
+   "c": [
+    "Milk thickened with white roux",
+    "Brown stock and brown roux",
+    "Egg yolks and butter",
+    "Tomatoes and stock"
+   ],
+   "a": 0,
+   "r": "Béchamel is a white sauce of milk and white roux.",
+   "w": [
+    null,
+    "This is espagnole.",
+    "This is hollandaise.",
+    "This is tomato sauce."
+   ],
+   "tip": "Roux = equal parts fat and flour."
+  },
+  {
+   "id": "tle043",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Which knife is best for peeling and trimming small fruits and vegetables?",
+   "c": [
+    "Cleaver",
+    "Bread knife",
+    "Paring knife",
+    "Chef's knife"
+   ],
+   "a": 2,
+   "r": "A paring knife is small and easy to control.",
+   "w": [
+    "Cleavers chop through bones.",
+    "Bread knives are serrated for bread.",
+    null,
+    "A chef's knife is for general chopping."
+   ],
+   "tip": "Paring = small, precise."
+  },
+  {
+   "id": "tle044",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "In food and beverage service, the term “mise en place” means:",
+   "c": [
+    "Serving the main course",
+    "Everything in its place, preparation before service",
+    "Clearing the table",
+    "Taking orders"
+   ],
+   "a": 1,
+   "r": "Mise en place is preparing and arranging all ingredients and tools before work.",
+   "w": [
+    "It is not about serving.",
+    null,
+    "It is not about clearing.",
+    "It is not order-taking."
+   ],
+   "tip": "Prepare first, cook later."
+  },
+  {
+   "id": "tle045",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "In table setting, the forks are placed:",
+   "c": [
+    "Inside the glass",
+    "On the right side of the plate",
+    "Above the plate only",
+    "On the left side of the plate"
+   ],
+   "a": 3,
+   "r": "Forks go on the left; knives (blade facing the plate) and spoons go on the right.",
+   "w": [
+    "Cutlery is never placed in glasses.",
+    "Knives and spoons go on the right.",
+    "Dessert cutlery may go above the plate.",
+    null
+   ],
+   "tip": "Forks left, knives and spoons right."
+  },
+  {
+   "id": "tle046",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Which nail care tool pushes back the cuticle?",
+   "c": [
+    "Nail cutter",
+    "Cuticle pusher",
+    "Emery board",
+    "Nail buffer"
+   ],
+   "a": 1,
+   "r": "The cuticle pusher gently pushes cuticles back.",
+   "w": [
+    "A nail cutter trims nails.",
+    null,
+    "An emery board files nail edges.",
+    "A buffer polishes the nail surface."
+   ],
+   "tip": "Pusher = cuticle; file = shape; buffer = shine."
+  },
+  {
+   "id": "tle047",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "In housekeeping, cleaning should generally proceed from:",
+   "c": [
+    "Wet to dry",
+    "Bottom to top",
+    "Top to bottom and dry to wet",
+    "Floor first, then ceiling"
+   ],
+   "a": 2,
+   "r": "Cleaning from top down prevents dirt falling on cleaned surfaces.",
+   "w": [
+    "Dry dusting first avoids making mud.",
+    "Dust would fall on cleaned areas.",
+    null,
+    "Ceiling dust would fall on the clean floor."
+   ],
+   "tip": "High to low, dry to wet, clean to dirty."
+  },
+  {
+   "id": "tle048",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "A front office receptionist in a hotel handles:",
+   "c": [
+    "Guest check-in, check-out and inquiries",
+    "Food preparation",
+    "Room cleaning",
+    "Laundry"
+   ],
+   "a": 0,
+   "r": "Front office manages reservations, registration and guest services.",
+   "w": [
+    null,
+    "Food preparation is kitchen work.",
+    "Room cleaning is housekeeping.",
+    "Laundry is housekeeping."
+   ],
+   "tip": "Front office = guest's first point of contact."
+  },
+  {
+   "id": "tle049",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "Two lamps are connected so that if one burns out, the other stays lit. They are wired in:",
+   "c": [
+    "Open circuit",
+    "Series",
+    "Short circuit",
+    "Parallel"
+   ],
+   "a": 3,
+   "r": "Parallel branches work independently.",
+   "w": [
+    "An open circuit has no current.",
+    "In series, one failure breaks the whole circuit.",
+    "A short circuit is a fault.",
+    null
+   ],
+   "tip": "Homes use parallel circuits."
+  },
+  {
+   "id": "tle050",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "The color of the insulation used for the grounding wire in standard wiring is usually:",
+   "c": [
+    "Black",
+    "Red",
+    "Green (or green with yellow stripe)",
+    "White"
+   ],
+   "a": 2,
+   "r": "Green or green-yellow identifies the equipment grounding conductor.",
+   "w": [
+    "Black is commonly a live wire.",
+    "Red is commonly a live (hot) wire.",
+    null,
+    "White is commonly a neutral."
+   ],
+   "tip": "Green = ground."
+  },
+  {
+   "id": "tle051",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "A tool used to measure voltage, current and resistance is a:",
+   "c": [
+    "Multimeter (multitester)",
+    "Hacksaw",
+    "Soldering iron",
+    "Crimping tool"
+   ],
+   "a": 0,
+   "r": "A multimeter measures several electrical quantities.",
+   "w": [
+    null,
+    "A hacksaw cuts metal.",
+    "A soldering iron joins wires with solder.",
+    "A crimping tool attaches connectors."
+   ],
+   "tip": "Multitester = V, A, Ω."
+  },
+  {
+   "id": "tle052",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "In plumbing, the U-shaped pipe under a sink that holds water to block sewer gases is the:",
+   "c": [
+    "Elbow",
+    "P-trap",
+    "Coupling",
+    "Gate valve"
+   ],
+   "a": 1,
+   "r": "The trap holds a water seal against odors.",
+   "w": [
+    "An elbow changes pipe direction.",
+    null,
+    "A coupling joins two pipes.",
+    "A gate valve controls flow."
+   ],
+   "tip": "Trap = water seal."
+  },
+  {
+   "id": "tle053",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "Which tool is used to tighten and loosen pipes?",
+   "c": [
+    "Pipe wrench",
+    "Screwdriver",
+    "Hammer",
+    "Pliers for wire"
+   ],
+   "a": 0,
+   "r": "A pipe wrench grips round pipes.",
+   "w": [
+    null,
+    "Screwdrivers turn screws.",
+    "Hammers drive nails.",
+    "Wire pliers are not for pipes."
+   ],
+   "tip": "Pipe wrench = round grip."
+  },
+  {
+   "id": "tle054",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "In masonry, the mixture of cement, sand and water used to bind hollow blocks is:",
+   "c": [
+    "Concrete",
+    "Mortar",
+    "Grout only",
+    "Plaster of Paris"
+   ],
+   "a": 1,
+   "r": "Mortar binds masonry units.",
+   "w": [
+    "Concrete includes gravel and is used for structures.",
+    null,
+    "Grout fills gaps and cores.",
+    "Plaster of Paris is gypsum."
+   ],
+   "tip": "Mortar = cement + sand + water; concrete adds gravel."
+  },
+  {
+   "id": "tle055",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "Which welding process uses a consumable coated electrode?",
+   "c": [
+    "Oxy-acetylene cutting",
+    "Gas Tungsten Arc Welding (GTAW)",
+    "Shielded Metal Arc Welding (SMAW)",
+    "Spot welding"
+   ],
+   "a": 2,
+   "r": "SMAW (stick welding) uses a flux-coated consumable electrode.",
+   "w": [
+    "Oxy-acetylene uses gas flame.",
+    "GTAW (TIG) uses a non-consumable tungsten electrode.",
+    null,
+    "Spot welding uses resistance."
+   ],
+   "tip": "SMAW = stick; GTAW = TIG; GMAW = MIG."
+  },
+  {
+   "id": "tle056",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "In automotive, the four strokes of a gasoline engine in order are:",
+   "c": [
+    "Exhaust, power, compression, intake",
+    "Compression, intake, exhaust, power",
+    "Power, intake, compression, exhaust",
+    "Intake, compression, power, exhaust"
+   ],
+   "a": 3,
+   "r": "Suck, squeeze, bang, blow.",
+   "w": [
+    "Exhaust is last.",
+    "Intake comes first.",
+    "Power comes after compression.",
+    null
+   ],
+   "tip": "Suck, squeeze, bang, blow."
+  },
+  {
+   "id": "tle057",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "In technical drawing, a hidden edge is shown with a:",
+   "c": [
+    "Dashed line",
+    "Thick continuous line",
+    "Chain line (long-short dash)",
+    "Wavy line"
+   ],
+   "a": 0,
+   "r": "Hidden lines are short dashes.",
+   "w": [
+    null,
+    "Thick continuous lines show visible edges.",
+    "Center lines use long-short dashes.",
+    "Wavy lines show short breaks."
+   ],
+   "tip": "Visible solid; hidden dashed; center chain."
+  },
+  {
+   "id": "tle058",
+   "t": "ICT",
+   "d": "average",
+   "q": "Which file extension usually belongs to a spreadsheet?",
+   "c": [
+    ".pptx",
+    ".docx",
+    ".xlsx",
+    ".mp3"
+   ],
+   "a": 2,
+   "r": ".xlsx is the Excel workbook format.",
+   "w": [
+    ".pptx is a presentation.",
+    ".docx is a word processing document.",
+    null,
+    ".mp3 is audio."
+   ],
+   "tip": "xlsx sheet; docx doc; pptx slides."
+  },
+  {
+   "id": "tle059",
+   "t": "ICT",
+   "d": "average",
+   "q": "In spreadsheets, $A$1 is called a(n):",
+   "c": [
+    "Relative reference",
+    "Absolute reference",
+    "Mixed reference",
+    "Circular reference"
+   ],
+   "a": 1,
+   "r": "Dollar signs lock both column and row when copying.",
+   "w": [
+    "A1 without $ is relative.",
+    null,
+    "$A1 or A$1 is mixed.",
+    "A circular reference refers to itself."
+   ],
+   "tip": "$ locks."
+  },
+  {
+   "id": "tle060",
+   "t": "ICT",
+   "d": "average",
+   "q": "Which protocol is used to securely browse websites?",
+   "c": [
+    "HTTP",
+    "FTP",
+    "SMTP",
+    "HTTPS"
+   ],
+   "a": 3,
+   "r": "HTTPS encrypts data between browser and server.",
+   "w": [
+    "HTTP is not encrypted.",
+    "FTP transfers files.",
+    "SMTP sends email.",
+    null
+   ],
+   "tip": "Look for the lock and https://."
+  },
+  {
+   "id": "tle061",
+   "t": "ICT",
+   "d": "average",
+   "q": "Tricking people into revealing passwords through fake emails or websites is:",
+   "c": [
+    "Hacking hardware",
+    "Phishing",
+    "Debugging",
+    "Encryption"
+   ],
+   "a": 1,
+   "r": "Phishing uses deception to steal information.",
+   "w": [
+    "Hardware hacking is physical tampering.",
+    null,
+    "Debugging fixes software errors.",
+    "Encryption protects data."
+   ],
+   "tip": "Check sender and links before clicking."
+  },
+  {
+   "id": "tle062",
+   "t": "ICT",
+   "d": "average",
+   "q": "A step-by-step set of instructions to solve a problem is a(n):",
+   "c": [
+    "Operating system",
+    "Compiler",
+    "Database",
+    "Algorithm"
+   ],
+   "a": 3,
+   "r": "Algorithms can be expressed as pseudocode or flowcharts.",
+   "w": [
+    "An OS manages hardware and software.",
+    "A compiler translates code.",
+    "A database stores data.",
+    null
+   ],
+   "tip": "Flowchart = visual algorithm."
+  },
+  {
+   "id": "tle063",
+   "t": "ICT",
+   "d": "average",
+   "q": "In a flowchart, the diamond symbol represents a:",
+   "c": [
+    "Start or end",
+    "Process",
+    "Decision",
+    "Input or output"
+   ],
+   "a": 2,
+   "r": "Diamonds show yes/no decisions.",
+   "w": [
+    "Ovals show terminals.",
+    "Rectangles show processes.",
+    null,
+    "Parallelograms show input/output."
+   ],
+   "tip": "Oval, parallelogram, rectangle, diamond."
+  },
+  {
+   "id": "tle064",
+   "t": "ICT",
+   "d": "average",
+   "q": "Which software is an operating system?",
+   "c": [
+    "Linux",
+    "Microsoft Word",
+    "Google Chrome",
+    "Adobe Photoshop"
+   ],
+   "a": 0,
+   "r": "Linux manages the computer's hardware and software.",
+   "w": [
+    null,
+    "Word is a word processor.",
+    "Chrome is a browser.",
+    "Photoshop is image editing software."
+   ],
+   "tip": "OS: Windows, macOS, Linux, Android."
+  },
+  {
+   "id": "tle065",
+   "t": "Safety",
+   "d": "average",
+   "q": "The safety color that indicates a prohibition or fire equipment is:",
+   "c": [
+    "Green",
+    "Red",
+    "Yellow",
+    "Blue"
+   ],
+   "a": 1,
+   "r": "Red signals stop, danger, prohibition and fire equipment.",
+   "w": [
+    "Green indicates safe conditions or first aid.",
+    null,
+    "Yellow indicates caution.",
+    "Blue indicates mandatory action."
+   ],
+   "tip": "Red stop; yellow caution; green safe; blue must do."
+  },
+  {
+   "id": "tle066",
+   "t": "Safety",
+   "d": "average",
+   "q": "The PASS technique for using a fire extinguisher means:",
+   "c": [
+    "Pull, Aim, Squeeze, Sweep",
+    "Push, Aim, Spray, Stop",
+    "Pull, Alarm, Spray, Stand",
+    "Point, Act, Shoot, Sweep"
+   ],
+   "a": 0,
+   "r": "Pull the pin, aim at the base, squeeze the handle, sweep side to side.",
+   "w": [
+    null,
+    "Push and stop are not the steps.",
+    "Alarm and stand are not the steps.",
+    "Point and shoot are not the steps."
+   ],
+   "tip": "Aim at the BASE of the fire."
+  },
+  {
+   "id": "tle067",
+   "t": "Safety",
+   "d": "average",
+   "q": "The Occupational Safety and Health Standards law of 2018 is:",
+   "c": [
+    "RA 7160",
+    "RA 9165",
+    "RA 10173",
+    "RA 11058"
+   ],
+   "a": 3,
+   "r": "RA 11058 strengthens compliance with occupational safety and health standards.",
+   "w": [
+    "RA 7160 is the Local Government Code.",
+    "RA 9165 is about dangerous drugs.",
+    "RA 10173 is the Data Privacy Act.",
+    null
+   ],
+   "tip": "OSH law = RA 11058."
+  },
+  {
+   "id": "tle068",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Which bread-making ingredient makes dough rise?",
+   "c": [
+    "Sugar only",
+    "Salt",
+    "Yeast",
+    "Water only"
+   ],
+   "a": 2,
+   "r": "Yeast produces carbon dioxide that leavens dough.",
+   "w": [
+    "Sugar feeds yeast but does not leaven alone.",
+    "Salt controls yeast and adds flavor.",
+    null,
+    "Water hydrates flour."
+   ],
+   "tip": "Leaveners: yeast, baking soda, baking powder."
+  },
+  {
+   "id": "tle069",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Which baking tool is used to cut fat into flour for pastry?",
+   "c": [
+    "Rolling pin",
+    "Pastry blender",
+    "Whisk",
+    "Spatula"
+   ],
+   "a": 1,
+   "r": "A pastry blender cuts fat into small pieces in flour.",
+   "w": [
+    "A rolling pin flattens dough.",
+    null,
+    "A whisk beats air into mixtures.",
+    "A spatula scrapes and spreads."
+   ],
+   "tip": "Pastry blender = cut in fat."
+  },
+  {
+   "id": "tle070",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Baking soda (sodium bicarbonate) needs which ingredient to produce carbon dioxide?",
+   "c": [
+    "Only heat with no acid",
+    "Only water",
+    "An acid, like buttermilk or vinegar",
+    "Salt"
+   ],
+   "a": 2,
+   "r": "Baking soda reacts with acid to release CO₂.",
+   "w": [
+    "Without acid, it gives off little gas and a soapy taste.",
+    "Water alone does not react enough.",
+    null,
+    "Salt does not react with it."
+   ],
+   "tip": "Baking powder = soda + acid already mixed."
+  },
+  {
+   "id": "tle071",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Which fabric is made from a natural plant fiber?",
+   "c": [
+    "Cotton",
+    "Polyester",
+    "Nylon",
+    "Acrylic"
+   ],
+   "a": 0,
+   "r": "Cotton comes from the cotton plant's seed fibers.",
+   "w": [
+    null,
+    "Polyester is synthetic.",
+    "Nylon is synthetic.",
+    "Acrylic is synthetic."
+   ],
+   "tip": "Natural: cotton, linen, silk, wool, abaca, piña."
+  },
+  {
+   "id": "tle072",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "The lengthwise threads of a woven fabric, parallel to the selvage, are the:",
+   "c": [
+    "Nap",
+    "Weft",
+    "Bias",
+    "Warp"
+   ],
+   "a": 3,
+   "r": "Warp threads run lengthwise and are the strongest.",
+   "w": [
+    "Nap is the raised surface.",
+    "Weft (filling) threads run crosswise.",
+    "Bias is the diagonal direction.",
+    null
+   ],
+   "tip": "Warp = lengthwise; weft = crosswise."
+  },
+  {
+   "id": "tle073",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "A child's balanced snack following Go, Grow and Glow foods would include:",
+   "c": [
+    "Candy and cookies",
+    "Soft drink and chips",
+    "Rice cake, boiled egg and banana",
+    "Instant noodles only"
+   ],
+   "a": 2,
+   "r": "Rice cake (Go), egg (Grow) and banana (Glow) cover all three groups.",
+   "w": [
+    "These are mostly sugar.",
+    "These are low in nutrients.",
+    null,
+    "This lacks variety and nutrients."
+   ],
+   "tip": "Go = energy; Grow = protein; Glow = vitamins and minerals."
+  },
+  {
+   "id": "tle074",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Food preservation by removing moisture, as in daing and tuyo, is:",
+   "c": [
+    "Pickling",
+    "Canning",
+    "Freezing",
+    "Drying"
+   ],
+   "a": 3,
+   "r": "Drying removes water that microbes need to grow.",
+   "w": [
+    "Pickling uses acid (vinegar) or brine.",
+    "Canning seals food in heated containers.",
+    "Freezing uses low temperature.",
+    null
+   ],
+   "tip": "Daing/tuyo = drying + salting."
+  },
+  {
+   "id": "tle075",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Atchara is an example of food preserved by:",
+   "c": [
+    "Pickling",
+    "Smoking",
+    "Drying",
+    "Freezing"
+   ],
+   "a": 0,
+   "r": "Atchara (pickled green papaya) uses vinegar and sugar.",
+   "w": [
+    null,
+    "Smoking uses smoke, as in tinapa.",
+    "Drying is for daing.",
+    "Freezing uses cold storage."
+   ],
+   "tip": "Pickling = vinegar or brine."
+  },
+  {
+   "id": "tle076",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Tinapa is fish preserved by:",
+   "c": [
+    "Pickling",
+    "Smoking",
+    "Sugar curing",
+    "Fermenting"
+   ],
+   "a": 1,
+   "r": "Tinapa is smoked fish.",
+   "w": [
+    "Pickling uses vinegar.",
+    null,
+    "Sugar curing is for fruits.",
+    "Fermenting produces bagoong or burong isda."
+   ],
+   "tip": "Tinapa = smoked; bagoong = fermented."
+  },
+  {
+   "id": "tle077",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "The tool used to drive and remove screws is the:",
+   "c": [
+    "Chisel",
+    "Wrench",
+    "Screwdriver",
+    "Mallet"
+   ],
+   "a": 2,
+   "r": "Screwdrivers come in flat and Phillips types.",
+   "w": [
+    "Chisels cut wood.",
+    "Wrenches turn nuts and bolts.",
+    null,
+    "Mallets strike chisels or joints."
+   ],
+   "tip": "Flat (slotted) vs Phillips (cross)."
+  },
+  {
+   "id": "tle078",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "The saw used to cut wood along the grain is the:",
+   "c": [
+    "Ripsaw",
+    "Crosscut saw",
+    "Hacksaw",
+    "Coping saw"
+   ],
+   "a": 0,
+   "r": "Ripsaw teeth are shaped like chisels for cutting with the grain.",
+   "w": [
+    null,
+    "Crosscut saws cut across the grain.",
+    "Hacksaws cut metal.",
+    "Coping saws cut curves."
+   ],
+   "tip": "Rip = along grain; crosscut = across grain."
+  },
+  {
+   "id": "tle079",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "A 100-watt bulb is used 5 hours a day for 30 days. If electricity costs ₱12 per kWh, how much is the cost?",
+   "c": [
+    "₱60",
+    "₱180",
+    "₱1,800",
+    "₱18"
+   ],
+   "a": 1,
+   "r": "Energy = 0.1 kW × 5 h × 30 = 15 kWh; 15 × ₱12 = ₱180.",
+   "w": [
+    "This uses 5 kWh.",
+    null,
+    "This forgets to convert watts to kilowatts.",
+    "This uses only 1.5 kWh."
+   ],
+   "tip": "kWh = kW × hours × days."
+  },
+  {
+   "id": "tle080",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "In electrical symbols, a circle with an X inside commonly represents a:",
+   "c": [
+    "Switch",
+    "Battery",
+    "Resistor",
+    "Lamp"
+   ],
+   "a": 3,
+   "r": "A circle with a cross is a common lamp symbol.",
+   "w": [
+    "A switch is a break with a hinged line.",
+    "A battery is shown with long and short parallel lines.",
+    "A resistor is a zigzag or rectangle.",
+    null
+   ],
+   "tip": "Learn basic schematic symbols."
+  },
+  {
+   "id": "tle081",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "Sandpaper with a grit number of 220 is:",
+   "c": [
+    "Used only for metal",
+    "Coarser than 80-grit",
+    "The same as 80-grit",
+    "Finer than 80-grit"
+   ],
+   "a": 3,
+   "r": "Higher grit numbers mean finer abrasive particles.",
+   "w": [
+    "Sandpaper is used on wood and other materials.",
+    "Lower numbers are coarser.",
+    "They differ.",
+    null
+   ],
+   "tip": "Higher grit = smoother finish."
+  },
+  {
+   "id": "tle082",
+   "t": "Industrial Arts",
+   "d": "average",
+   "q": "A wood joint where one board's end fits into a slot cut across another board is a:",
+   "c": [
+    "Butt joint",
+    "Dado joint",
+    "Lap joint",
+    "Miter joint"
+   ],
+   "a": 1,
+   "r": "A dado is a groove cut across the grain to receive another board.",
+   "w": [
+    "A butt joint simply places ends together.",
+    null,
+    "A lap joint overlaps two pieces.",
+    "A miter joint joins angled ends (usually 45°)."
+   ],
+   "tip": "Dado = slot across grain."
+  },
+  {
+   "id": "tle083",
+   "t": "Agri-Fishery",
+   "d": "average",
+   "q": "Organic fertilizer made from decomposed plant and animal materials is:",
+   "c": [
+    "Ammonium sulfate",
+    "Urea",
+    "Compost",
+    "Complete fertilizer 14-14-14"
+   ],
+   "a": 2,
+   "r": "Compost improves soil structure and adds nutrients.",
+   "w": [
+    "Ammonium sulfate is synthetic.",
+    "Urea is a synthetic nitrogen fertilizer.",
+    null,
+    "14-14-14 is a synthetic complete fertilizer."
+   ],
+   "tip": "Organic: compost, manure, vermicompost."
+  },
+  {
+   "id": "tle084",
+   "t": "Agri-Fishery",
+   "d": "average",
+   "q": "Vermicomposting uses which organism to break down organic waste?",
+   "c": [
+    "Earthworms (African nightcrawlers)",
+    "Ants",
+    "Termites",
+    "Snails"
+   ],
+   "a": 0,
+   "r": "Earthworms like African nightcrawlers turn waste into vermicast.",
+   "w": [
+    null,
+    "Ants are not used for composting.",
+    "Termites damage wood.",
+    "Snails are pests in gardens."
+   ],
+   "tip": "Vermi = worm."
+  },
+  {
+   "id": "tle085",
+   "t": "Agri-Fishery",
+   "d": "average",
+   "q": "The three numbers on a fertilizer bag (e.g., 14-14-14) refer to:",
+   "c": [
+    "Water, carbon, oxygen",
+    "Calcium, magnesium, sulfur",
+    "Iron, zinc, copper",
+    "Nitrogen, phosphorus, potassium"
+   ],
+   "a": 3,
+   "r": "N-P-K percentages are always listed in that order.",
+   "w": [
+    "These are not fertilizer grades.",
+    "These are secondary nutrients.",
+    "These are micronutrients.",
+    null
+   ],
+   "tip": "N leaves; P roots/flowers; K overall health."
+  },
+  {
+   "id": "tle086",
+   "t": "ICT",
+   "d": "average",
+   "q": "In word processing, the shortcut Ctrl + Z is used to:",
+   "c": [
+    "Copy text",
+    "Save the file",
+    "Undo the last action",
+    "Print the document"
+   ],
+   "a": 2,
+   "r": "Ctrl + Z undoes; Ctrl + Y redoes.",
+   "w": [
+    "Ctrl + C copies.",
+    "Ctrl + S saves.",
+    null,
+    "Ctrl + P prints."
+   ],
+   "tip": "Z undo; S save; C copy; V paste; P print."
+  },
+  {
+   "id": "tle087",
+   "t": "ICT",
+   "d": "average",
+   "q": "Which of the following is the safest password?",
+   "c": [
+    "password123",
+    "T!m3-2Tr@vel#Ph",
+    "juan1990",
+    "12345678"
+   ],
+   "a": 1,
+   "r": "Strong passwords are long and mix uppercase, lowercase, numbers and symbols.",
+   "w": [
+    "Common words with numbers are easily guessed.",
+    null,
+    "Names and birth years are easily guessed.",
+    "Number sequences are cracked instantly."
+   ],
+   "tip": "Long + mixed + not personal."
+  },
+  {
+   "id": "tle088",
+   "t": "ICT",
+   "d": "average",
+   "q": "In computer hardware servicing, the device that protects computers from power surges and provides backup power is the:",
+   "c": [
+    "UPS (Uninterruptible Power Supply)",
+    "Router",
+    "Modem",
+    "Hub"
+   ],
+   "a": 0,
+   "r": "A UPS provides battery power during outages and protects against surges.",
+   "w": [
+    null,
+    "A router directs network traffic.",
+    "A modem connects to the internet provider.",
+    "A hub connects network devices."
+   ],
+   "tip": "UPS = backup power."
+  },
+  {
+   "id": "tle089",
+   "t": "ICT",
+   "d": "average",
+   "q": "Before opening a computer case for repair, the technician should first:",
+   "c": [
+    "Touch components with bare wet hands",
+    "Spray water to cool parts",
+    "Remove the CPU while running",
+    "Unplug the power and use an anti-static wrist strap"
+   ],
+   "a": 3,
+   "r": "Disconnecting power and grounding oneself prevents shocks and static damage.",
+   "w": [
+    "Wet hands and static can cause damage.",
+    "Water damages electronics.",
+    "Never remove parts while running.",
+    null
+   ],
+   "tip": "ESD safety: wrist strap, anti-static mat."
+  },
+  {
+   "id": "tle090",
+   "t": "ICT",
+   "d": "average",
+   "q": "Which cable is commonly used for wired Ethernet networks?",
+   "c": [
+    "UTP Cat6 cable",
+    "HDMI cable",
+    "VGA cable",
+    "Power cord"
+   ],
+   "a": 0,
+   "r": "Unshielded twisted-pair (Cat5e/Cat6) cables with RJ-45 connectors carry Ethernet.",
+   "w": [
+    null,
+    "HDMI carries audio and video.",
+    "VGA carries analog video.",
+    "Power cords carry electricity."
+   ],
+   "tip": "Ethernet = UTP + RJ-45."
+  },
+  {
+   "id": "tle091",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "An entrepreneur who spots a need for affordable reusable bags because of a plastic ban is showing:",
+   "c": [
+    "Risk avoidance",
+    "Opportunity recognition",
+    "Product recall",
+    "Price fixing"
+   ],
+   "a": 1,
+   "r": "Recognizing an unmet need created by a change is the start of a venture.",
+   "w": [
+    "Risk avoidance is not the point.",
+    null,
+    "A recall removes products from the market.",
+    "Price fixing is illegal collusion."
+   ],
+   "tip": "Change → need → opportunity."
+  },
+  {
+   "id": "tle092",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "The Consumer Act of the Philippines is:",
+   "c": [
+    "RA 7160",
+    "RA 9178",
+    "RA 7394",
+    "RA 10173"
+   ],
+   "a": 2,
+   "r": "RA 7394 protects consumers against hazardous products and deceptive practices.",
+   "w": [
+    "RA 7160 is the Local Government Code.",
+    "RA 9178 is the BMBE Act.",
+    null,
+    "RA 10173 is the Data Privacy Act."
+   ],
+   "tip": "Consumer Act = RA 7394."
+  },
+  {
+   "id": "tle093",
+   "t": "Entrepreneurship",
+   "d": "average",
+   "q": "Promotion through social media influencers is an example of which P in the marketing mix?",
+   "c": [
+    "Promotion",
+    "Place",
+    "Price",
+    "Product"
+   ],
+   "a": 0,
+   "r": "Promotion covers communication with customers: ads, social media, sales promotions.",
+   "w": [
+    null,
+    "Place is distribution.",
+    "Price is how much is charged.",
+    "Product is what is sold."
+   ],
+   "tip": "Promotion = how customers hear about you."
+  },
+  {
+   "id": "tle094",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "Which hair care product is designed to cleanse the scalp and hair?",
+   "c": [
+    "Hair gel",
+    "Conditioner",
+    "Shampoo",
+    "Hair spray"
+   ],
+   "a": 2,
+   "r": "Shampoo removes oil and dirt.",
+   "w": [
+    "Gel styles hair.",
+    "Conditioner softens and detangles.",
+    null,
+    "Spray holds a style."
+   ],
+   "tip": "Shampoo cleans; conditioner softens."
+  },
+  {
+   "id": "tle095",
+   "t": "Home Economics",
+   "d": "average",
+   "q": "In caregiving, the most important step to prevent infection when caring for a patient is:",
+   "c": [
+    "Wearing perfume",
+    "Proper handwashing",
+    "Using bright lights",
+    "Speaking loudly"
+   ],
+   "a": 1,
+   "r": "Hand hygiene is the single most effective infection control measure.",
+   "w": [
+    "Perfume does not prevent infection.",
+    null,
+    "Lighting is not infection control.",
+    "Speaking loudly is not infection control."
+   ],
+   "tip": "Wash hands before and after patient contact."
+  },
+  {
+   "id": "tle096",
+   "t": "Safety",
+   "d": "average",
+   "q": "The proper way to lift a heavy box is to:",
+   "c": [
+    "Lift quickly with jerky motions",
+    "Bend at the waist with straight legs",
+    "Twist while lifting",
+    "Bend the knees and keep the back straight"
+   ],
+   "a": 3,
+   "r": "Using leg muscles and a straight back reduces back injury.",
+   "w": [
+    "Jerky movements cause strain.",
+    "This strains the lower back.",
+    "Twisting causes injury.",
+    null
+   ],
+   "tip": "Lift with the legs, not the back."
+  },
+  {
+   "id": "tle097",
+   "t": "Safety",
+   "d": "average",
+   "q": "A Safety Data Sheet (SDS) provides information about:",
+   "c": [
+    "Hazards and safe handling of chemicals",
+    "Employee salaries",
+    "Product prices",
+    "Machine warranties"
+   ],
+   "a": 0,
+   "r": "SDSs list hazards, first aid, storage and handling of chemicals.",
+   "w": [
+    null,
+    "Salaries are payroll data.",
+    "Prices are sales data.",
+    "Warranties are product documents."
+   ],
+   "tip": "Read the SDS before using chemicals."
+  },
+  {
+   "id": "tle098",
+   "t": "Teaching TLE",
+   "d": "average",
+   "q": "Students learn bread-making by actually preparing and baking dough. This approach is:",
+   "c": [
+    "Programmed reading",
+    "Lecture only",
+    "Rote memorization",
+    "Learning by doing (experiential learning)"
+   ],
+   "a": 3,
+   "r": "Hands-on practice builds technical skills.",
+   "w": [
+    "Reading alone is not enough.",
+    "Lecture alone does not build skills.",
+    "Memorization does not build skills.",
+    null
+   ],
+   "tip": "TLE = hands-on, competency-based."
+  },
+  {
+   "id": "tle099",
+   "t": "Teaching TLE",
+   "d": "average",
+   "q": "TESDA's National Certificate (NC) II indicates that a person:",
+   "c": [
+    "Has finished college",
+    "Has passed the competency assessment for that qualification",
+    "Is a licensed engineer",
+    "Has completed elementary school"
+   ],
+   "a": 1,
+   "r": "NC II certifies competence in a specific TVET qualification after assessment.",
+   "w": [
+    "NC is not a college degree.",
+    null,
+    "Engineers are licensed by the PRC.",
+    "Elementary completion is not an NC."
+   ],
+   "tip": "TESDA NC I–IV = competency levels."
+  },
+  {
+   "id": "tle100",
+   "t": "Teaching TLE",
+   "d": "average",
+   "q": "In competency-based assessment, a learner who has not yet met the standard is rated:",
+   "c": [
+    "Excellent",
+    "Failed permanently",
+    "Not yet competent",
+    "Exempted"
+   ],
+   "a": 2,
+   "r": "Competency-based assessment uses “competent” or “not yet competent,” allowing reassessment.",
+   "w": [
+    "Not meeting the standard is not excellent.",
+    "Learners may be reassessed.",
+    null,
+    "No exemption is given."
+   ],
+   "tip": "C / NYC."
+  }
+ ]
+}
