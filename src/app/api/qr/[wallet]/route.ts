@@ -1,7 +1,7 @@
 import { createClient } from "@/lib/supabase/server";
 import { isWallet } from "@/lib/payments/manual";
 
-/** The shop's GCash / Maya QR code image (signed-in members only; RLS decides). ?download=1 saves it. */
+/** The shop's GCash / PalawanPay QR code image (signed-in members only; RLS decides). ?download=1 saves it. */
 export async function GET(request: Request, { params }: { params: Promise<{ wallet: string }> }) {
   const { wallet } = await params;
   if (!isWallet(wallet)) return new Response("Not found", { status: 404 });

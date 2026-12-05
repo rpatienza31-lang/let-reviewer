@@ -6,7 +6,7 @@ export function peso(centavos: number): string {
   return `₱${(centavos / 100).toLocaleString("en-PH", { minimumFractionDigits: whole ? 0 : 2, maximumFractionDigits: 2 })}`;
 }
 
-export const METHOD_NAMES: Record<string, string> = { gcash: "GCash", paymaya: "Maya", card: "Card", qrph: "QR Ph", promo: "Promo code" };
+export const METHOD_NAMES: Record<string, string> = { gcash: "GCash", paymaya: "Maya", palawanpay: "PalawanPay", card: "Card", qrph: "QR Ph", promo: "Promo code" };
 export const methodName = (m: string | null | undefined) => (m ? (METHOD_NAMES[m] ?? m) : "—");
 
 /** "Chrome on Android", "Safari on iPhone"… from a User-Agent string (best effort, for the devices list). */

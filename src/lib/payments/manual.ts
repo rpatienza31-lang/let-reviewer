@@ -1,8 +1,8 @@
-// Manual GCash / Maya QR payments: shared rules (pure, unit-tested). The database checks the same rules.
+// Manual GCash / PalawanPay QR payments: shared rules (pure, unit-tested). The database checks the same rules.
 
-export const WALLETS = ["gcash", "maya"] as const;
+export const WALLETS = ["gcash", "palawanpay"] as const;
 export type Wallet = (typeof WALLETS)[number];
-export const WALLET_NAMES: Record<Wallet, string> = { gcash: "GCash", maya: "Maya" };
+export const WALLET_NAMES: Record<Wallet, string> = { gcash: "GCash", palawanpay: "PalawanPay" };
 export const isWallet = (v: unknown): v is Wallet => typeof v === "string" && (WALLETS as readonly string[]).includes(v);
 
 /** Letters and digits only, upper case — the same as public.normalize_reference(). */

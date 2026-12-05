@@ -340,7 +340,7 @@ select pg_temp.check(public.register_device('staff-key-1-aaaaaaaaa', 'a') = 'ok'
   and public.register_device('staff-key-3-aaaaaaaaa', 'c') = 'ok', 'staff are not limited');
 reset role; select set_config('request.jwt.claim.sub', '', true);
 
--- ── Manual GCash / Maya QR payments ──
+-- ── Manual GCash / PalawanPay QR payments ──
 reset role; select set_config('request.jwt.claim.sub', '', true);
 insert into auth.users (id, email) values
   ('00000000-0000-0000-0000-0000000000c1', 'qrbuyer@test'),
@@ -355,7 +355,7 @@ select pg_temp.must_fail($$insert into public.payment_qr_codes (wallet, account_
 reset role; select set_config('request.jwt.claim.sub', '', true);
 select pg_temp.act_as('00000000-0000-0000-0000-00000000000a');
 insert into public.payment_qr_codes (wallet, account_name, image_base64, mime) values ('gcash', 'Shop GCash', 'iVBORw0KGgo=', 'image/png');
-insert into public.payment_qr_codes (wallet, account_name, image_base64, mime, is_active) values ('maya', 'Shop Maya', 'iVBORw0KGgo=', 'image/png', false);
+insert into public.payment_qr_codes (wallet, account_name, image_base64, mime, is_active) values ('palawanpay', 'Shop PalawanPay', 'iVBORw0KGgo=', 'image/png', false);
 reset role; select set_config('request.jwt.claim.sub', '', true);
 select pg_temp.act_as(null);
 select pg_temp.check((select count(*) = 0 from public.payment_qr_codes), 'visitors cannot see QR codes');
@@ -364,7 +364,7 @@ reset role; select set_config('request.jwt.claim.sub', '', true);
 select pg_temp.act_as('00000000-0000-0000-0000-0000000000c1');
 select pg_temp.check((select array_agg(wallet) = '{gcash}' from public.payment_qr_codes), 'members see only active QR codes');
 select pg_temp.check((select status = 'pending' and total = 49900 from public.start_purchase('beed-full')), 'manual: pending payment priced on the server');
-select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'maya', '1234567890123')$$, 'cannot pay with a wallet whose QR is off');
+select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'palawanpay', '1234567890123')$$, 'cannot pay with a wallet whose QR is off');
 select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'gcash', '12-3')$$, 'reference number must look real');
 select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'gcash', ' 1234 5678 90123 ', 'Juan D.');
 select pg_temp.check((select provider = 'manual' and status = 'pending' and wallet = 'gcash' and method = 'gcash' and reference_no = '1234567890123'
@@ -400,9 +400,12 @@ reset role; select set_config('request.jwt.claim.sub', '', true);
 select pg_temp.act_as('00000000-0000-0000-0000-0000000000c2');
 select pg_temp.check(not public.has_area_access('gened'), 'rejected buyer gets no access');
 select * from public.start_purchase('beed-full');
-select public.submit_manual_payment((select id from public.payments where user_id = auth.uid() and status = 'pending'), 'gcash', '5555555555555');
-select pg_temp.check((select count(*) = 1 from public.payments where user_id = auth.uid() and status = 'pending' and submitted_at is not null),
-  'a rejected reference number can be submitted again');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+update public.payment_qr_codes set is_active = true where wallet = 'palawanpay';
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c2');
+select public.submit_manual_payment((select id from public.payments where user_id = auth.uid() and status = 'pending'), 'palawanpay', '5555555555555');
+select pg_temp.check((select count(*) = 1 from public.payments where user_id = auth.uid() and status = 'pending' and submitted_at is not null
+  and wallet = 'palawanpay' and method = 'palawanpay'), 'a rejected reference number can be submitted again (PalawanPay)');
 reset role; select set_config('request.jwt.claim.sub', '', true);
 
 rollback;

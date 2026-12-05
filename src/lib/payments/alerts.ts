@@ -3,7 +3,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { methodName, peso } from "./format";
 
 /**
- * Email the shop owner(s) that a GCash / Maya payment is waiting to be checked.
+ * Email the shop owner(s) that a GCash / PalawanPay payment is waiting to be checked.
  * Needs RESEND_API_KEY, RECEIPT_FROM_EMAIL and PAYMENT_ALERT_EMAIL (comma-separated). Never throws.
  */
 export async function alertAdminsOfManualPayment(paymentId: string, base: string): Promise<void> {

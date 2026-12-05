@@ -1,4 +1,4 @@
-// Smoke test: manual GCash / Maya QR payments. Admin uploads a QR code; a buyer pays and sends the
+// Smoke test: manual GCash / PalawanPay QR payments. Admin uploads a QR code; a buyer pays and sends the
 // reference number; duplicate references are refused; the admin approves (access + receipt) or
 // rejects (buyer sees the reason); members can't open the admin page; visitors can't load the QR.
 // Needs: app from scripts/serve-e2e.sh, local Supabase, psql. Run: npm run e2e:qr
@@ -80,7 +80,7 @@ const REF2 = rev(stamp + 7).padEnd(13, "8").slice(0, 13);
     await signUp(admin, adminEmail, "BEEd");
     sql(`update profiles set role = 'admin' where email = '${adminEmail}'`);
     await admin.goto(BASE + "/settings");
-    await admin.getByRole("link", { name: "Admin: GCash / Maya payments to check" }).click();
+    await admin.getByRole("link", { name: "Admin: GCash / PalawanPay payments to check" }).click();
     await admin.waitForURL("**/admin/payments");
     await admin.getByText("Nothing to check right now.").waitFor();
     const gcash = admin.locator("div").filter({ has: admin.getByRole("heading", { name: "GCash", exact: true }) }).last();
@@ -91,11 +91,11 @@ const REF2 = rev(stamp + 7).padEnd(13, "8").slice(0, 13);
     // A non-image is refused.
     const fake = path.join(os.tmpdir(), `fake-${stamp}.png`);
     fs.writeFileSync(fake, "<svg onload=alert(1)>");
-    const maya = admin.locator("div").filter({ has: admin.getByRole("heading", { name: "Maya", exact: true }) }).last();
-    await maya.locator('input[type="file"]').setInputFiles(fake);
-    await maya.getByLabel("Account name buyers will see in Maya").fill("Shop");
-    await maya.getByRole("button", { name: "Save" }).click();
-    await maya.getByText("Upload a PNG, JPG or WebP image.").waitFor();
+    const palawan = admin.locator("div").filter({ has: admin.getByRole("heading", { name: "PalawanPay", exact: true }) }).last();
+    await palawan.locator('input[type="file"]').setInputFiles(fake);
+    await palawan.getByLabel("Account name buyers will see in PalawanPay").fill("Shop");
+    await palawan.getByRole("button", { name: "Save" }).click();
+    await palawan.getByText("Upload a PNG, JPG or WebP image.").waitFor();
     expect(sql(`select string_agg(wallet || ':' || mime || ':' || is_active, ',') from payment_qr_codes`) === "gcash:image/png:true", "only the GCash PNG is saved");
     ok("admin: uploads the GCash QR (PNG checked by its bytes; a fake image is refused)");
 
@@ -140,7 +140,7 @@ const REF2 = rev(stamp + 7).padEnd(13, "8").slice(0, 13);
     await buyer.goto(BASE + "/study/profed/practice");
     await buyer.getByText(/more items/).waitFor();
     await buyer.goto(BASE + "/unlock");
-    await buyer.getByText("We’re checking your GCash / Maya payment.").waitFor();
+    await buyer.getByText("We’re checking your GCash / PalawanPay payment.").waitFor();
     await buyer.goto(BASE + `/unlock/pay?payment=${paymentId}`);
     await buyer.waitForURL("**/unlock/success?payment=*");
     ok("buyer: reference sent → “Payment sent for checking”; still free sample; owner emailed; can't resubmit");

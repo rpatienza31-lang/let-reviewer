@@ -35,7 +35,7 @@ export default function AdminPaymentsPage() {
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-5 py-8">
       <Link href="/settings" className="min-h-11 self-start py-2 font-semibold text-brand">← Settings</Link>
-      <h1 className="text-2xl font-bold">GCash / Maya payments</h1>
+      <h1 className="text-2xl font-bold">GCash / PalawanPay payments</h1>
       <Suspense fallback={<Skeleton lines={6} />}>
         <AdminOnly />
       </Suspense>
@@ -77,7 +77,7 @@ async function Queue() {
       <section aria-labelledby="waiting-h" className="flex flex-col gap-3">
         <h2 id="waiting-h" className="text-lg font-semibold">Waiting for you ({waiting.length})</h2>
         <p className="text-sm text-muted">
-          For each one, open your GCash or Maya app → transaction history, and find the reference number. Approve only if it’s there with the
+          For each one, open your GCash or PalawanPay app → transaction history, and find the reference number. Approve only if it’s there with the
           same amount. Screenshots can be faked, so always check the app.
         </p>
         {waiting.length === 0 ? (
@@ -137,7 +137,7 @@ async function QrCodes() {
     <section aria-labelledby="qr-h" className="flex flex-col gap-3">
       <h2 id="qr-h" className="text-lg font-semibold">Your QR codes</h2>
       <p className="text-sm text-muted">
-        In GCash or Maya, open your “Receive money” / “My QR” screen, save or screenshot the QR code, and upload it here. Buyers see only the QR
+        In GCash or PalawanPay, open your “Receive money” / “My QR” screen, save or screenshot the QR code, and upload it here. Buyers see only the QR
         codes that are switched on.
       </p>
       {WALLETS.map((w) => {

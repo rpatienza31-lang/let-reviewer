@@ -10,7 +10,7 @@ type Props = {
   majorChoices?: { id: string; name: string }[];
   /** PayMongo checkout is set up (instant). */
   online: boolean;
-  /** Our GCash / Maya QR codes are up (checked by hand), e.g. "GCash or Maya". */
+  /** Our GCash / PalawanPay QR codes are up (checked by hand), e.g. "GCash or PalawanPay". */
   qrWallets: string | null;
 };
 

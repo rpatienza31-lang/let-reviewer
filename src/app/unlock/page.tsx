@@ -64,7 +64,7 @@ async function Plans({ searchParams }: { searchParams: PageProps<"/unlock">["sea
     <>
       {waiting?.[0] && (
         <p role="status" className="rounded-xl border border-border bg-surface px-4 py-3">
-          ⏳ We’re checking your GCash / Maya payment.{" "}
+          ⏳ We’re checking your GCash / PalawanPay payment.{" "}
           <Link href={`/unlock/success?payment=${waiting[0].id}`} className="font-semibold text-brand underline">See status</Link>
         </p>
       )}
@@ -139,7 +139,7 @@ function includes(p: Plan, profile: Profile | null, majorName: Map<string, strin
   return `General Education + Professional Education${major ? ` + ${major}` : ""}`;
 }
 
-/** "GCash or Maya" for the wallets whose QR code is up, or null. Members only (RLS), so visitors get null. */
+/** "GCash or PalawanPay" for the wallets whose QR code is up, or null. Members only (RLS), so visitors get null. */
 async function activeQrWallets(): Promise<string | null> {
   const supabase = await createClient();
   const { data } = await supabase.from("payment_qr_codes").select("wallet").eq("is_active", true).order("wallet");

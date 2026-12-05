@@ -69,7 +69,7 @@ update public.profiles set role = 'admin' where email = 'you@example.com';
 | `npm run e2e:study` | Browser test of the study app as visitor, free member and paid member (app + local Supabase running) |
 | `npm run e2e:audio` | Browser test of Listen mode, read-aloud and Settings (uses a fake speech engine) |
 | `npm run e2e:payments` | Browser test of buying: promo codes, checkout + webhook (via `e2e/mock-paymongo.cjs`, never the real PayMongo), receipts, 100% promo, device limit |
-| `npm run e2e:qr` | Browser test of GCash / Maya QR payments: QR upload, submit reference, duplicate refused, admin approve / reject |
+| `npm run e2e:qr` | Browser test of GCash / PalawanPay QR payments: QR upload, submit reference, duplicate refused, admin approve / reject |
 | `npm run e2e:mock` | Browser test of the mock exam (resume, submit, review, time-up) and the stats page |
 
 ## Deploying the database to a hosted Supabase project
@@ -99,12 +99,12 @@ Auth → Providers → Google: add the Google OAuth client.
 4. Optional receipt emails: `RESEND_API_KEY` and `RECEIPT_FROM_EMAIL` (a verified domain in Resend).
 5. Test with PayMongo's test cards / test GCash, then switch to `sk_live_…` and a live-mode webhook.
 
-### GCash / Maya QR payments (manual check)
+### GCash / PalawanPay QR payments (manual check)
 
 Decision (Dec 2026, replaces the spec's "access is granted only by the verified webhook"): buyers can
-also pay by scanning the shop's own GCash or Maya QR code and sending the wallet's reference number.
+also pay by scanning the shop's own GCash or PalawanPay QR code and sending the wallet's reference number.
 Nothing unlocks until an admin finds that reference number (and amount) in the wallet's transaction
-history and taps **Approve** on `/admin/payments` (Settings → "Admin: GCash / Maya payments to
+history and taps **Approve** on `/admin/payments` (Settings → "Admin: GCash / PalawanPay payments to
 check"). Reject asks for a reason, which the buyer sees. PayMongo keeps working alongside it once its
 keys are set; with no PayMongo key only the QR option is shown.
 

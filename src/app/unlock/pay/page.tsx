@@ -9,7 +9,7 @@ import { peso } from "@/lib/payments/format";
 import { WALLET_NAMES, type Wallet } from "@/lib/payments/manual";
 import { PayForm } from "./pay-form";
 
-export const metadata = { title: "Pay with GCash or Maya" };
+export const metadata = { title: "Pay with GCash or PalawanPay" };
 
 export default function PayPage({ searchParams }: PageProps<"/unlock/pay">) {
   return (

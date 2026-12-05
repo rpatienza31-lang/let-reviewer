@@ -48,7 +48,7 @@ async function beginPurchase(form: FormData) {
   return { supabase, uid: claims.claims.sub, plan, major, started, base } as const;
 }
 
-/** Pay by scanning our GCash / Maya QR code: record the payment, then show the QR page. */
+/** Pay by scanning our GCash / PalawanPay QR code: record the payment, then show the QR page. */
 export async function startQrPayment(_prev: BuyState, form: FormData): Promise<BuyState> {
   const begun = await beginPurchase(form);
   if ("error" in begun) return { error: begun.error };
@@ -64,7 +64,7 @@ export async function submitQrPayment(_prev: SubmitState, form: FormData): Promi
   const reference = normalizeReference(typeof form.get("reference") === "string" ? (form.get("reference") as string).slice(0, 60) : "");
   const payer = typeof form.get("payer") === "string" ? (form.get("payer") as string).trim().slice(0, 80) : "";
   if (!/^[0-9a-f-]{36}$/i.test(paymentId)) return { error: "Payment not found." };
-  if (!isWallet(wallet)) return { error: "Choose GCash or Maya." };
+  if (!isWallet(wallet)) return { error: "Choose GCash or PalawanPay." };
   if (!isValidReference(reference)) return { error: "Enter the reference number exactly as shown on your receipt." };
   const supabase = await createClient();
   const { error } = await supabase.rpc("submit_manual_payment", { p_payment_id: paymentId, p_wallet: wallet, p_reference: reference, p_payer_name: payer || null });

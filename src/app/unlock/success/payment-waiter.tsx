@@ -23,7 +23,7 @@ export function PaymentWaiter({ paymentId }: { paymentId: string }) {
       if (stop) return;
       if (s) setState(s);
       if (s && s.status !== "pending") return;
-      // A GCash / Maya QR payment waits for a person to check it: poll slowly, for up to an hour.
+      // A GCash / PalawanPay QR payment waits for a person to check it: poll slowly, for up to an hour.
       const manual = s?.manual === true;
       if (Date.now() - started > (manual ? MANUAL_GIVE_UP_MS : GIVE_UP_MS)) { setSlow(true); return; }
       timer = setTimeout(tick, manual ? MANUAL_POLL_MS : POLL_MS);
@@ -57,7 +57,7 @@ export function PaymentWaiter({ paymentId }: { paymentId: string }) {
       <section className="flex flex-col gap-3">
         <h1 className="text-2xl font-bold">We couldn’t confirm your payment</h1>
         {state.rejectReason && <p className="rounded-xl border border-border bg-surface px-4 py-3">{state.rejectReason}</p>}
-        <p>If you did pay, you don’t need to pay again: tap Try again, choose the same plan, skip step 1 and enter the reference number exactly as shown on your GCash or Maya receipt.</p>
+        <p>If you did pay, you don’t need to pay again: tap Try again, choose the same plan, skip step 1 and enter the reference number exactly as shown on your GCash or PalawanPay receipt.</p>
         <Link href="/unlock" className="flex min-h-12 items-center justify-center rounded-xl bg-brand px-4 font-semibold text-brand-ink">Try again</Link>
       </section>
     );

@@ -3,7 +3,7 @@ import { useActionState } from "react";
 import { WALLET_NAMES, type Wallet } from "@/lib/payments/manual";
 import { submitQrPayment, type SubmitState } from "../actions";
 
-/** Reference number form for a manual GCash / Maya payment. */
+/** Reference number form for a manual GCash / PalawanPay payment. */
 export function PayForm({ paymentId, wallets }: { paymentId: string; wallets: Wallet[] }) {
   const [state, submit, sending] = useActionState<SubmitState, FormData>(submitQrPayment, null);
   return (
