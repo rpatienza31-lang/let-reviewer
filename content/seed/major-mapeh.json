@@ -1,0 +1,2107 @@
+{
+ "area": "major-mapeh",
+ "lessons": [],
+ "cards": [],
+ "items": [
+  {
+   "id": "mph001",
+   "t": "Music",
+   "d": "easy",
+   "q": "How many beats does a whole note get in 4/4 time?",
+   "c": [
+    "8",
+    "2",
+    "1",
+    "4"
+   ],
+   "a": 3,
+   "r": "In 4/4, the quarter note gets one beat, so a whole note gets four.",
+   "w": [
+    "A double whole note (breve) gets 8 beats.",
+    "A half note gets 2 beats.",
+    "A quarter note gets 1 beat.",
+    null
+   ],
+   "tip": "Whole 4, half 2, quarter 1, eighth ½."
+  },
+  {
+   "id": "mph002",
+   "t": "Music",
+   "d": "average",
+   "q": "In the time signature 3/4, the top number tells:",
+   "c": [
+    "The tempo",
+    "The type of note that gets one beat",
+    "The number of beats per measure",
+    "The key"
+   ],
+   "a": 2,
+   "r": "The top number is beats per measure; the bottom number (4) shows the quarter note gets one beat.",
+   "w": [
+    "Tempo is indicated by words like allegro.",
+    "That is the bottom number.",
+    null,
+    "The key is shown by the key signature."
+   ],
+   "tip": "3/4 = waltz time, 3 quarter-note beats."
+  },
+  {
+   "id": "mph003",
+   "t": "Music",
+   "d": "average",
+   "q": "The Italian term for a fast tempo is:",
+   "c": [
+    "Largo",
+    "Allegro",
+    "Adagio",
+    "Andante"
+   ],
+   "a": 1,
+   "r": "Allegro means fast and lively.",
+   "w": [
+    "Largo is very slow.",
+    null,
+    "Adagio is slow.",
+    "Andante is a moderate walking pace."
+   ],
+   "tip": "Largo < adagio < andante < moderato < allegro < presto."
+  },
+  {
+   "id": "mph004",
+   "t": "Music",
+   "d": "average",
+   "q": "The symbol “pp” in music means:",
+   "c": [
+    "Very soft (pianissimo)",
+    "Very loud",
+    "Moderately soft",
+    "Gradually louder"
+   ],
+   "a": 0,
+   "r": "Pianissimo (pp) means very soft.",
+   "w": [
+    null,
+    "Very loud is ff (fortissimo).",
+    "Moderately soft is mp (mezzo piano).",
+    "Gradually louder is crescendo."
+   ],
+   "tip": "pp < p < mp < mf < f < ff."
+  },
+  {
+   "id": "mph005",
+   "t": "Music",
+   "d": "average",
+   "q": "A gradual increase in loudness is called:",
+   "c": [
+    "Staccato",
+    "Decrescendo",
+    "Ritardando",
+    "Crescendo"
+   ],
+   "a": 3,
+   "r": "Crescendo means gradually getting louder.",
+   "w": [
+    "Staccato means short and detached.",
+    "Decrescendo means gradually softer.",
+    "Ritardando means gradually slower.",
+    null
+   ],
+   "tip": "Crescendo < ; decrescendo >."
+  },
+  {
+   "id": "mph006",
+   "t": "Music",
+   "d": "average",
+   "q": "The lines of the treble clef staff, from bottom to top, are:",
+   "c": [
+    "E, G, B, D, F",
+    "F, A, C, E",
+    "G, B, D, F, A",
+    "A, C, E, G"
+   ],
+   "a": 0,
+   "r": "Treble lines: E-G-B-D-F (Every Good Boy Does Fine).",
+   "w": [
+    null,
+    "F-A-C-E are the treble spaces.",
+    "These are the bass clef lines.",
+    "These are the bass clef spaces."
+   ],
+   "tip": "Treble lines EGBDF, spaces FACE."
+  },
+  {
+   "id": "mph007",
+   "t": "Music",
+   "d": "average",
+   "q": "The kulintang is a set of:",
+   "c": [
+    "Stringed lutes",
+    "Bamboo flutes",
+    "Gongs arranged in a row",
+    "Drums made from animal skin"
+   ],
+   "a": 2,
+   "r": "The kulintang is a row of small bossed gongs played by the Maguindanao, Maranao and other groups.",
+   "w": [
+    "Stringed lutes include the kudyapi.",
+    "Bamboo flutes include the tumpong and the suling.",
+    null,
+    "Drums include the dabakan."
+   ],
+   "tip": "Kulintang = gong set; kudyapi = 2-string lute."
+  },
+  {
+   "id": "mph008",
+   "t": "Music",
+   "d": "average",
+   "q": "The kundiman is a Filipino song genre about:",
+   "c": [
+    "Harvest",
+    "Love, often unrequited",
+    "Lullabies",
+    "War"
+   ],
+   "a": 1,
+   "r": "The kundiman is a lyrical love song, later also used to express love of country.",
+   "w": [
+    "Harvest songs are different.",
+    null,
+    "Lullabies are oyayi or hele.",
+    "War songs are different."
+   ],
+   "tip": "Kundiman = love song (e.g., by Francisco Santiago, Nicanor Abelardo)."
+  },
+  {
+   "id": "mph009",
+   "t": "Music",
+   "d": "average",
+   "q": "Who composed the music of the Philippine National Anthem?",
+   "c": [
+    "Antonio Molina",
+    "Jose Palma",
+    "Lucio San Pedro",
+    "Julian Felipe"
+   ],
+   "a": 3,
+   "r": "Julian Felipe composed the music (Marcha Nacional Filipina) in 1898.",
+   "w": [
+    "Molina composed “Hatinggabi.”",
+    "Jose Palma wrote the original Spanish lyrics.",
+    "San Pedro composed “Sa Ugoy ng Duyan.”",
+    null
+   ],
+   "tip": "Music: Julian Felipe; lyrics: Jose Palma."
+  },
+  {
+   "id": "mph010",
+   "t": "Music",
+   "d": "average",
+   "q": "The rondalla is an ensemble mainly of:",
+   "c": [
+    "Brass instruments",
+    "Plucked string instruments",
+    "Percussion gongs",
+    "Woodwinds"
+   ],
+   "a": 1,
+   "r": "Rondalla uses the bandurria, octavina, laud, guitar and bass.",
+   "w": [
+    "Brass instruments are in a brass band.",
+    null,
+    "Gongs are in kulintang ensembles.",
+    "Woodwinds are in bands and orchestras."
+   ],
+   "tip": "Rondalla = Spanish-influenced string band."
+  },
+  {
+   "id": "mph011",
+   "t": "Music",
+   "d": "average",
+   "q": "The Baroque composer of “The Four Seasons” is:",
+   "c": [
+    "Antonio Vivaldi",
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven",
+    "Frédéric Chopin"
+   ],
+   "a": 0,
+   "r": "Vivaldi composed The Four Seasons, a set of violin concertos.",
+   "w": [
+    null,
+    "Mozart is from the Classical period.",
+    "Beethoven bridges the Classical and Romantic periods.",
+    "Chopin is a Romantic composer."
+   ],
+   "tip": "Baroque: Bach, Handel, Vivaldi. Classical: Haydn, Mozart."
+  },
+  {
+   "id": "mph012",
+   "t": "Music",
+   "d": "average",
+   "q": "Which musical period came first?",
+   "c": [
+    "Romantic",
+    "Classical",
+    "Baroque",
+    "20th century"
+   ],
+   "a": 2,
+   "r": "The order is Medieval, Renaissance, Baroque (1600–1750), Classical, Romantic, 20th century.",
+   "w": [
+    "Romantic came after Classical.",
+    "Classical came after Baroque.",
+    null,
+    "20th century came last."
+   ],
+   "tip": "Medieval → Renaissance → Baroque → Classical → Romantic → Modern."
+  },
+  {
+   "id": "mph013",
+   "t": "Music",
+   "d": "average",
+   "q": "A musical texture with a single melodic line and no accompaniment is:",
+   "c": [
+    "Monophony",
+    "Homophony",
+    "Polyphony",
+    "Heterophony"
+   ],
+   "a": 0,
+   "r": "Monophony is one melody, like Gregorian chant.",
+   "w": [
+    null,
+    "Homophony is melody with chords.",
+    "Polyphony is two or more independent melodies.",
+    "Heterophony is variations of the same melody at once."
+   ],
+   "tip": "Mono = one; poly = many."
+  },
+  {
+   "id": "mph014",
+   "t": "Music",
+   "d": "average",
+   "q": "The Kodály method in music education is known for using:",
+   "c": [
+    "Computer software",
+    "Only instruments, no singing",
+    "Dance movements only",
+    "Hand signs for solfège syllables"
+   ],
+   "a": 3,
+   "r": "Kodály uses movable-do solfège with Curwen hand signs and folk songs.",
+   "w": [
+    "Software is not part of the method.",
+    "Kodály emphasizes singing.",
+    "Dance is more central to Dalcroze eurhythmics.",
+    null
+   ],
+   "tip": "Kodály = singing + hand signs; Orff = percussion; Dalcroze = movement."
+  },
+  {
+   "id": "mph015",
+   "t": "Arts",
+   "d": "average",
+   "q": "The elements of art include:",
+   "c": [
+    "Balance, unity, emphasis and rhythm",
+    "Line, shape, color, texture, space, form and value",
+    "Painting, sculpture and architecture",
+    "Oil, acrylic and watercolor"
+   ],
+   "a": 1,
+   "r": "These seven are the basic building blocks of visual art.",
+   "w": [
+    "These are principles of design.",
+    null,
+    "These are art forms.",
+    "These are media."
+   ],
+   "tip": "Elements = building blocks; principles = how they are arranged."
+  },
+  {
+   "id": "mph016",
+   "t": "Arts",
+   "d": "average",
+   "q": "Primary colors in traditional color theory are:",
+   "c": [
+    "Orange, green and violet",
+    "Red, green and blue",
+    "Red, yellow and blue",
+    "Black, white and gray"
+   ],
+   "a": 2,
+   "r": "In pigment-based color theory, red, yellow and blue cannot be mixed from other colors.",
+   "w": [
+    "These are secondary colors.",
+    "RGB are the primary colors of light.",
+    null,
+    "These are neutrals."
+   ],
+   "tip": "Primary RYB; secondary OGV."
+  },
+  {
+   "id": "mph017",
+   "t": "Arts",
+   "d": "average",
+   "q": "Colors opposite each other on the color wheel, like red and green, are:",
+   "c": [
+    "Complementary colors",
+    "Analogous colors",
+    "Warm colors",
+    "Monochromatic colors"
+   ],
+   "a": 0,
+   "r": "Complementary colors create strong contrast.",
+   "w": [
+    null,
+    "Analogous colors are side by side.",
+    "Warm colors are reds, oranges and yellows.",
+    "Monochromatic uses tints and shades of one hue."
+   ],
+   "tip": "Opposite = complementary; neighbors = analogous."
+  },
+  {
+   "id": "mph018",
+   "t": "Arts",
+   "d": "average",
+   "q": "Who is the Filipino painter of “Spoliarium”?",
+   "c": [
+    "Fernando Amorsolo",
+    "Juan Luna",
+    "Félix Resurrección Hidalgo",
+    "Carlos Francisco"
+   ],
+   "a": 1,
+   "r": "Juan Luna's Spoliarium won a gold medal at the 1884 Madrid Exposition.",
+   "w": [
+    "Amorsolo is known for sunlit rural scenes.",
+    null,
+    "Hidalgo won silver at the same exposition for “Las Vírgenes Cristianas Expuestas al Populacho.”",
+    "Carlos “Botong” Francisco is known for murals."
+   ],
+   "tip": "Spoliarium = Juan Luna (1884)."
+  },
+  {
+   "id": "mph019",
+   "t": "Arts",
+   "d": "average",
+   "q": "The first National Artist of the Philippines for Painting, known for backlighting in rural scenes, is:",
+   "c": [
+    "Carlos Francisco",
+    "Vicente Manansala",
+    "Fernando Amorsolo",
+    "Victorio Edades"
+   ],
+   "a": 2,
+   "r": "Amorsolo was named the first National Artist in 1972.",
+   "w": [
+    "Francisco is known for murals.",
+    "Manansala is known for transparent cubism.",
+    null,
+    "Edades is the Father of Modern Philippine Painting."
+   ],
+   "tip": "Amorsolo = backlighting; Edades = modernism."
+  },
+  {
+   "id": "mph020",
+   "t": "Arts",
+   "d": "average",
+   "q": "Who is called the Father of Modern Philippine Painting?",
+   "c": [
+    "Damián Domingo",
+    "Fernando Amorsolo",
+    "Juan Luna",
+    "Victorio Edades"
+   ],
+   "a": 3,
+   "r": "Edades introduced modernism, as in “The Builders.”",
+   "w": [
+    "Domingo is the Father of Filipino Painting.",
+    "Amorsolo represents the conservative school.",
+    "Luna was a 19th-century academic painter.",
+    null
+   ],
+   "tip": "Damián Domingo = Father of Filipino Painting; Edades = modern."
+  },
+  {
+   "id": "mph021",
+   "t": "Arts",
+   "d": "average",
+   "q": "The principle of design that creates visual equilibrium is:",
+   "c": [
+    "Contrast",
+    "Balance",
+    "Movement",
+    "Pattern"
+   ],
+   "a": 1,
+   "r": "Balance can be symmetrical, asymmetrical or radial.",
+   "w": [
+    "Contrast is difference between elements.",
+    null,
+    "Movement guides the viewer's eye.",
+    "Pattern is repetition."
+   ],
+   "tip": "Balance types: symmetrical, asymmetrical, radial."
+  },
+  {
+   "id": "mph022",
+   "t": "Arts",
+   "d": "average",
+   "q": "The Mona Lisa was painted by:",
+   "c": [
+    "Raphael",
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Vincent van Gogh"
+   ],
+   "a": 2,
+   "r": "Leonardo da Vinci painted the Mona Lisa during the Renaissance.",
+   "w": [
+    "Raphael painted “The School of Athens.”",
+    "Michelangelo painted the Sistine Chapel ceiling.",
+    null,
+    "Van Gogh painted “The Starry Night.”"
+   ],
+   "tip": "Leonardo = Mona Lisa, Last Supper."
+  },
+  {
+   "id": "mph023",
+   "t": "Arts",
+   "d": "average",
+   "q": "The art movement known for melting clocks in Salvador Dalí's work is:",
+   "c": [
+    "Realism",
+    "Cubism",
+    "Impressionism",
+    "Surrealism"
+   ],
+   "a": 3,
+   "r": "Surrealism explored dreams and the unconscious.",
+   "w": [
+    "Realism depicts everyday life accurately.",
+    "Cubism (Picasso) uses geometric shapes and multiple viewpoints.",
+    "Impressionism (Monet) captures light and moments.",
+    null
+   ],
+   "tip": "Dalí = surrealism; Picasso = cubism; Monet = impressionism."
+  },
+  {
+   "id": "mph024",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "Which component of physical fitness is the ability of the heart and lungs to supply oxygen during sustained activity?",
+   "c": [
+    "Cardiovascular endurance",
+    "Flexibility",
+    "Muscular strength",
+    "Body composition"
+   ],
+   "a": 0,
+   "r": "Cardiovascular (cardiorespiratory) endurance is measured by tests like the 3-minute step test.",
+   "w": [
+    null,
+    "Flexibility is range of motion.",
+    "Strength is the maximum force a muscle can exert.",
+    "Body composition is the ratio of fat to lean mass."
+   ],
+   "tip": "Health-related fitness: cardio endurance, strength, muscular endurance, flexibility, body composition."
+  },
+  {
+   "id": "mph025",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "Which is a skill-related component of fitness?",
+   "c": [
+    "Body composition",
+    "Agility",
+    "Flexibility",
+    "Cardiovascular endurance"
+   ],
+   "a": 1,
+   "r": "Skill-related components are agility, balance, coordination, power, reaction time and speed.",
+   "w": [
+    "Body composition is health-related.",
+    null,
+    "Flexibility is health-related.",
+    "Cardiovascular endurance is health-related."
+   ],
+   "tip": "Skill-related: agility, balance, coordination, power, reaction time, speed."
+  },
+  {
+   "id": "mph026",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The sit-and-reach test measures:",
+   "c": [
+    "Balance",
+    "Muscular strength",
+    "Speed",
+    "Flexibility"
+   ],
+   "a": 3,
+   "r": "It measures the flexibility of the lower back and hamstrings.",
+   "w": [
+    "Balance is measured by stork stand.",
+    "Strength is measured by tests like push-ups or grip.",
+    "Speed is measured by sprints.",
+    null
+   ],
+   "tip": "Sit-and-reach = flexibility."
+  },
+  {
+   "id": "mph027",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The FITT principle stands for:",
+   "c": [
+    "Form, Intensity, Tempo, Tone",
+    "Fitness, Interest, Training, Technique",
+    "Frequency, Intensity, Time, Type",
+    "Flexibility, Improvement, Training, Time"
+   ],
+   "a": 2,
+   "r": "FITT guides exercise planning.",
+   "w": [
+    "Form and tone are not part of FITT.",
+    "Fitness and interest are not part of FITT.",
+    null,
+    "Flexibility is a fitness component, not a FITT term."
+   ],
+   "tip": "FITT = how often, how hard, how long, what kind."
+  },
+  {
+   "id": "mph028",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "Maximum heart rate is commonly estimated as:",
+   "c": [
+    "220 minus age",
+    "200 minus age",
+    "180 plus age",
+    "Age times 2"
+   ],
+   "a": 0,
+   "r": "The common estimate is 220 − age beats per minute.",
+   "w": [
+    null,
+    "The formula uses 220.",
+    "It is minus age, not plus.",
+    "This is not the formula."
+   ],
+   "tip": "Target heart rate = about 60–85% of (220 − age)."
+  },
+  {
+   "id": "mph029",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "In volleyball, how many players are on the court for each team?",
+   "c": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": 1,
+   "r": "Indoor volleyball has six players per side.",
+   "w": [
+    "Basketball has 5.",
+    null,
+    "Not the number in volleyball.",
+    "Baseball has 9."
+   ],
+   "tip": "Volleyball 6; basketball 5; football 11."
+  },
+  {
+   "id": "mph030",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "Who invented basketball in 1891?",
+   "c": [
+    "James Naismith",
+    "William Morgan",
+    "Walter Camp",
+    "Abner Doubleday"
+   ],
+   "a": 0,
+   "r": "Naismith invented basketball in Springfield, Massachusetts.",
+   "w": [
+    null,
+    "William Morgan invented volleyball (1895).",
+    "Walter Camp shaped American football.",
+    "Doubleday is often (wrongly) credited with baseball."
+   ],
+   "tip": "Basketball: Naismith 1891; volleyball: Morgan 1895."
+  },
+  {
+   "id": "mph031",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The national sport of the Philippines is:",
+   "c": [
+    "Sipa",
+    "Basketball",
+    "Arnis",
+    "Boxing"
+   ],
+   "a": 2,
+   "r": "RA 9850 (2009) declared arnis the national martial art and sport.",
+   "w": [
+    "Sipa was formerly considered the national sport.",
+    "Basketball is popular but not the national sport.",
+    null,
+    "Boxing is popular but not the national sport."
+   ],
+   "tip": "RA 9850 = arnis."
+  },
+  {
+   "id": "mph032",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The Tinikling dance imitates the movement of:",
+   "c": [
+    "Warriors fighting",
+    "Fishermen casting nets",
+    "Farmers planting rice",
+    "Birds hopping between bamboo traps"
+   ],
+   "a": 3,
+   "r": "Tinikling imitates the tikling bird dodging bamboo traps.",
+   "w": [
+    "War dances include the sagayan.",
+    "Fishing is shown in other dances.",
+    "Rice planting is shown in “Magtanim ay Di Biro” or the planting dances.",
+    null
+   ],
+   "tip": "Tinikling = tikling bird + bamboo."
+  },
+  {
+   "id": "mph033",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The Pandanggo sa Ilaw is a folk dance from Mindoro that uses:",
+   "c": [
+    "Fans and handkerchiefs only",
+    "Bamboo poles",
+    "Oil lamps balanced on the head and hands",
+    "Coconut shells"
+   ],
+   "a": 2,
+   "r": "Dancers balance tinghoy (oil lamps) on the head and backs of the hands.",
+   "w": [
+    "Fans are used in many Maria Clara dances.",
+    "Bamboo poles are used in tinikling.",
+    null,
+    "Coconut shells are used in maglalatik."
+   ],
+   "tip": "Pandanggo sa Ilaw = Mindoro, oil lamps."
+  },
+  {
+   "id": "mph034",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The Maglalatik dance, which uses coconut shells, originated in:",
+   "c": [
+    "Leyte",
+    "Laguna (Biñan)",
+    "Mindoro",
+    "Sulu"
+   ],
+   "a": 1,
+   "r": "Maglalatik is from Biñan, Laguna, depicting a fight over latik.",
+   "w": [
+    "Leyte is known for the tinikling's origins.",
+    null,
+    "Mindoro is known for pandanggo sa ilaw.",
+    "Sulu is known for dances like pangalay."
+   ],
+   "tip": "Maglalatik = Laguna."
+  },
+  {
+   "id": "mph035",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "Who is known as the Mother of Philippine Folk Dance?",
+   "c": [
+    "Francisca Reyes-Aquino",
+    "Lucrecia Kasilag",
+    "Leonor Orosa-Goquingco",
+    "Alice Reyes"
+   ],
+   "a": 0,
+   "r": "Francisca Reyes-Aquino researched and documented Philippine folk dances; she was named National Artist for Dance in 1973.",
+   "w": [
+    null,
+    "Kasilag was a composer and National Artist for Music.",
+    "Orosa-Goquingco is called the Trailblazer of Philippine theater dance.",
+    "Alice Reyes founded Ballet Philippines."
+   ],
+   "tip": "Folk dance = Francisca Reyes-Aquino."
+  },
+  {
+   "id": "mph036",
+   "t": "Health",
+   "d": "average",
+   "q": "Which nutrient is the body's main building material for muscles and tissue repair?",
+   "c": [
+    "Water",
+    "Carbohydrate",
+    "Fat",
+    "Protein"
+   ],
+   "a": 3,
+   "r": "Proteins build and repair body tissues.",
+   "w": [
+    "Water regulates temperature and transports nutrients.",
+    "Carbohydrates are the main energy source.",
+    "Fats store energy and insulate.",
+    null
+   ],
+   "tip": "Go (carbs), Grow (protein), Glow (vitamins and minerals)."
+  },
+  {
+   "id": "mph037",
+   "t": "Health",
+   "d": "average",
+   "q": "In the Pinggang Pinoy food guide, the largest portion of the plate should be:",
+   "c": [
+    "Meat and fish",
+    "Rice and other carbohydrates",
+    "Vegetables",
+    "Fruits"
+   ],
+   "a": 2,
+   "r": "Pinggang Pinoy recommends vegetables make up about a third or more of the plate, slightly more than rice.",
+   "w": [
+    "Protein foods are the smallest portion.",
+    "Rice is a large portion but slightly less than vegetables.",
+    null,
+    "Fruits are a smaller portion."
+   ],
+   "tip": "Pinggang Pinoy: vegetables > rice > fish/meat, fruits."
+  },
+  {
+   "id": "mph038",
+   "t": "Health",
+   "d": "average",
+   "q": "Iodine deficiency can cause:",
+   "c": [
+    "Anemia",
+    "Scurvy",
+    "Rickets",
+    "Goiter"
+   ],
+   "a": 3,
+   "r": "Lack of iodine enlarges the thyroid gland (goiter). RA 8172 (ASIN Law) requires iodized salt.",
+   "w": [
+    "Anemia is often from lack of iron.",
+    "Scurvy is from lack of vitamin C.",
+    "Rickets is from lack of vitamin D.",
+    null
+   ],
+   "tip": "Iodine → goiter (ASIN Law, RA 8172)."
+  },
+  {
+   "id": "mph039",
+   "t": "Health",
+   "d": "average",
+   "q": "Iron-deficiency anemia mainly reduces the blood's ability to:",
+   "c": [
+    "Carry oxygen",
+    "Clot",
+    "Fight infection",
+    "Regulate temperature"
+   ],
+   "a": 0,
+   "r": "Iron is needed for hemoglobin, which carries oxygen.",
+   "w": [
+    null,
+    "Clotting depends on platelets and vitamin K.",
+    "Infection is fought by white blood cells.",
+    "Temperature is regulated by other systems."
+   ],
+   "tip": "Iron → hemoglobin → oxygen."
+  },
+  {
+   "id": "mph040",
+   "t": "Health",
+   "d": "average",
+   "q": "A Body Mass Index (BMI) of 18.5–24.9 is classified as:",
+   "c": [
+    "Underweight",
+    "Normal",
+    "Overweight",
+    "Obese"
+   ],
+   "a": 1,
+   "r": "For adults, BMI 18.5–24.9 is the normal range.",
+   "w": [
+    "Underweight is below 18.5.",
+    null,
+    "Overweight is 25–29.9.",
+    "Obese is 30 and above."
+   ],
+   "tip": "BMI = weight(kg) ÷ height(m)²."
+  },
+  {
+   "id": "mph041",
+   "t": "Health",
+   "d": "average",
+   "q": "What is the BMI of a person weighing 64 kg with a height of 1.6 m?",
+   "c": [
+    "20",
+    "40",
+    "16",
+    "25"
+   ],
+   "a": 3,
+   "r": "BMI = 64 ÷ (1.6)² = 64 ÷ 2.56 = 25.",
+   "w": [
+    "20 would need a weight of about 51 kg at this height.",
+    "This divides 64 by 1.6 without squaring the height.",
+    "16 would come from using 2 m as the height (64 ÷ 4).",
+    null
+   ],
+   "tip": "Square the height first."
+  },
+  {
+   "id": "mph042",
+   "t": "Health",
+   "d": "average",
+   "q": "Which disease is transmitted by the bite of an infected Aedes mosquito?",
+   "c": [
+    "Dengue",
+    "Tuberculosis",
+    "Leptospirosis",
+    "Rabies"
+   ],
+   "a": 0,
+   "r": "Aedes aegypti transmits dengue.",
+   "w": [
+    null,
+    "TB spreads through airborne droplets.",
+    "Leptospirosis spreads through water contaminated by rat urine.",
+    "Rabies spreads through bites of infected animals."
+   ],
+   "tip": "4S vs dengue: Search and destroy, Self-protection, Seek early consultation, Support fogging/spraying."
+  },
+  {
+   "id": "mph043",
+   "t": "Health",
+   "d": "average",
+   "q": "Leptospirosis is commonly acquired by:",
+   "c": [
+    "Mosquito bites",
+    "Eating undercooked pork",
+    "Wading in floodwater contaminated with animal urine",
+    "Sharing utensils"
+   ],
+   "a": 2,
+   "r": "Leptospira bacteria from rat urine enter through cuts or mucous membranes.",
+   "w": [
+    "Mosquitoes spread dengue and malaria.",
+    "Undercooked pork can cause other infections.",
+    null,
+    "Utensil sharing spreads other infections."
+   ],
+   "tip": "Floods + wounds = leptospirosis risk."
+  },
+  {
+   "id": "mph044",
+   "t": "Health",
+   "d": "average",
+   "q": "Which is a non-communicable disease?",
+   "c": [
+    "Measles",
+    "Diabetes",
+    "Tuberculosis",
+    "Influenza"
+   ],
+   "a": 1,
+   "r": "Diabetes cannot be passed from person to person.",
+   "w": [
+    "Measles is communicable.",
+    null,
+    "TB is communicable.",
+    "Influenza is communicable."
+   ],
+   "tip": "NCDs: diabetes, hypertension, cancer, heart disease."
+  },
+  {
+   "id": "mph045",
+   "t": "Health",
+   "d": "average",
+   "q": "In first aid, the first thing to do when you find an unconscious person is to:",
+   "c": [
+    "Leave and get help without checking anything",
+    "Give water",
+    "Move them immediately",
+    "Check the scene for safety"
+   ],
+   "a": 3,
+   "r": "Ensure the area is safe for you and the victim before giving help.",
+   "w": [
+    "Quick checks of safety and response come first.",
+    "Never give water to an unconscious person.",
+    "Moving them may worsen injuries.",
+    null
+   ],
+   "tip": "Check (scene) → Call → Care."
+  },
+  {
+   "id": "mph046",
+   "t": "Health",
+   "d": "average",
+   "q": "For adult CPR, the recommended chest compression rate is:",
+   "c": [
+    "60–80 per minute",
+    "100–120 per minute",
+    "150–180 per minute",
+    "30–40 per minute"
+   ],
+   "a": 1,
+   "r": "Guidelines recommend 100–120 compressions per minute at a depth of about 5–6 cm.",
+   "w": [
+    "Too slow.",
+    null,
+    "Too fast.",
+    "Far too slow."
+   ],
+   "tip": "CPR: 30 compressions : 2 breaths, 100–120/min."
+  },
+  {
+   "id": "mph047",
+   "t": "Health",
+   "d": "average",
+   "q": "For a minor burn, the correct first aid is to:",
+   "c": [
+    "Apply butter",
+    "Apply toothpaste",
+    "Cool it under clean running water",
+    "Pop any blisters"
+   ],
+   "a": 2,
+   "r": "Cool running water for about 10–20 minutes reduces damage and pain.",
+   "w": [
+    "Butter traps heat.",
+    "Toothpaste can trap heat and cause infection.",
+    null,
+    "Popping blisters increases infection risk."
+   ],
+   "tip": "Burns: cool, cover, care."
+  },
+  {
+   "id": "mph048",
+   "t": "Health",
+   "d": "average",
+   "q": "A person is choking and cannot speak or cough. The recommended action is:",
+   "c": [
+    "Abdominal thrusts (Heimlich maneuver)",
+    "Giving water",
+    "Laying the person down to rest",
+    "Waiting for them to recover"
+   ],
+   "a": 0,
+   "r": "Abdominal thrusts can dislodge the object blocking the airway.",
+   "w": [
+    null,
+    "Water may worsen the blockage.",
+    "Lying down does not clear the airway.",
+    "Waiting is dangerous."
+   ],
+   "tip": "Universal choking sign = hands at the throat."
+  },
+  {
+   "id": "mph049",
+   "t": "Health",
+   "d": "average",
+   "q": "Which substance in cigarettes causes addiction?",
+   "c": [
+    "Ammonia",
+    "Tar",
+    "Carbon monoxide",
+    "Nicotine"
+   ],
+   "a": 3,
+   "r": "Nicotine is the addictive drug in tobacco.",
+   "w": [
+    "Ammonia is an additive, not the addictive drug.",
+    "Tar causes cancer and lung damage.",
+    "Carbon monoxide reduces oxygen in the blood.",
+    null
+   ],
+   "tip": "Nicotine = addiction; tar = cancer; CO = less oxygen."
+  },
+  {
+   "id": "mph050",
+   "t": "Health",
+   "d": "average",
+   "q": "The Comprehensive Dangerous Drugs Act of 2002 is:",
+   "c": [
+    "RA 10354",
+    "RA 9211",
+    "RA 9165",
+    "RA 9262"
+   ],
+   "a": 2,
+   "r": "RA 9165 penalizes the use, sale and possession of dangerous drugs.",
+   "w": [
+    "RA 10354 is the Responsible Parenthood and Reproductive Health Act.",
+    "RA 9211 is the Tobacco Regulation Act.",
+    null,
+    "RA 9262 is the Anti-VAWC law."
+   ],
+   "tip": "RA 9165 = dangerous drugs."
+  },
+  {
+   "id": "mph051",
+   "t": "Health",
+   "d": "average",
+   "q": "Which is a depressant drug?",
+   "c": [
+    "Alcohol",
+    "Shabu (methamphetamine)",
+    "Caffeine",
+    "Cocaine"
+   ],
+   "a": 0,
+   "r": "Alcohol slows down the central nervous system.",
+   "w": [
+    null,
+    "Shabu is a stimulant.",
+    "Caffeine is a mild stimulant.",
+    "Cocaine is a stimulant."
+   ],
+   "tip": "Depressants slow; stimulants speed up."
+  },
+  {
+   "id": "mph052",
+   "t": "Health",
+   "d": "average",
+   "q": "During puberty, the hormone mainly responsible for male secondary sex characteristics is:",
+   "c": [
+    "Estrogen",
+    "Testosterone",
+    "Progesterone",
+    "Insulin"
+   ],
+   "a": 1,
+   "r": "Testosterone causes deepening voice, facial hair and muscle growth.",
+   "w": [
+    "Estrogen drives female characteristics.",
+    null,
+    "Progesterone prepares the uterus for pregnancy.",
+    "Insulin regulates blood sugar."
+   ],
+   "tip": "Testosterone (male); estrogen (female)."
+  },
+  {
+   "id": "mph053",
+   "t": "Health",
+   "d": "average",
+   "q": "Mental health is best described as:",
+   "c": [
+    "A state of well-being in which a person can cope with stress and contribute to the community",
+    "The absence of physical illness",
+    "Always being happy",
+    "Never feeling sad"
+   ],
+   "a": 0,
+   "r": "The WHO defines mental health as well-being that allows coping and productive living.",
+   "w": [
+    null,
+    "Physical illness is separate.",
+    "Feeling a range of emotions is normal.",
+    "Sadness is a normal emotion."
+   ],
+   "tip": "RA 11036 = Philippine Mental Health Act."
+  },
+  {
+   "id": "mph054",
+   "t": "Health",
+   "d": "average",
+   "q": "The Philippine Mental Health Act is:",
+   "c": [
+    "RA 11223",
+    "RA 11036",
+    "RA 10354",
+    "RA 9211"
+   ],
+   "a": 1,
+   "r": "RA 11036 (2018) provides for mental health services and rights.",
+   "w": [
+    "RA 11223 is the Universal Health Care Act.",
+    null,
+    "RA 10354 is the RH Law.",
+    "RA 9211 is the Tobacco Regulation Act."
+   ],
+   "tip": "Mental health 11036; UHC 11223."
+  },
+  {
+   "id": "mph055",
+   "t": "Health",
+   "d": "average",
+   "q": "Proper handwashing with soap should last at least:",
+   "c": [
+    "2 minutes",
+    "5 seconds",
+    "20 seconds",
+    "1 second"
+   ],
+   "a": 2,
+   "r": "Scrubbing for at least 20 seconds removes germs effectively.",
+   "w": [
+    "2 minutes is more than needed.",
+    "5 seconds is too short.",
+    null,
+    "1 second does nothing."
+   ],
+   "tip": "Sing “Happy Birthday” twice ≈ 20 seconds."
+  },
+  {
+   "id": "mph056",
+   "t": "Health",
+   "d": "average",
+   "q": "During an earthquake, the recommended action indoors is:",
+   "c": [
+    "Stand near windows",
+    "Run outside immediately",
+    "Use the elevator",
+    "Duck, cover and hold"
+   ],
+   "a": 3,
+   "r": "Drop, take cover under sturdy furniture and hold on.",
+   "w": [
+    "Windows may shatter.",
+    "Running can lead to falls and injuries from debris.",
+    "Elevators may stop or fail.",
+    null
+   ],
+   "tip": "Duck, cover, hold; evacuate after shaking stops."
+  },
+  {
+   "id": "mph057",
+   "t": "Music",
+   "d": "average",
+   "q": "A group of eight notes from one pitch to the next pitch with the same name is a(n):",
+   "c": [
+    "Octave",
+    "Triad",
+    "Interval of a fifth",
+    "Chord"
+   ],
+   "a": 0,
+   "r": "An octave spans eight notes, such as C to the next C.",
+   "w": [
+    null,
+    "A triad is a three-note chord.",
+    "A fifth spans five notes.",
+    "A chord is three or more notes played together."
+   ],
+   "tip": "Octave = 8 notes."
+  },
+  {
+   "id": "mph058",
+   "t": "Music",
+   "d": "average",
+   "q": "The C major scale has how many sharps or flats?",
+   "c": [
+    "One flat",
+    "One sharp",
+    "None",
+    "Two sharps"
+   ],
+   "a": 2,
+   "r": "C major uses only the white keys: C D E F G A B C.",
+   "w": [
+    "F major has one flat.",
+    "G major has one sharp.",
+    null,
+    "D major has two sharps."
+   ],
+   "tip": "C major = no sharps or flats."
+  },
+  {
+   "id": "mph059",
+   "t": "Music",
+   "d": "average",
+   "q": "The voice classification for the highest female singing voice is:",
+   "c": [
+    "Alto",
+    "Soprano",
+    "Tenor",
+    "Bass"
+   ],
+   "a": 1,
+   "r": "Soprano is the highest female voice.",
+   "w": [
+    "Alto is the lower female voice.",
+    null,
+    "Tenor is the higher male voice.",
+    "Bass is the lowest male voice."
+   ],
+   "tip": "SATB: soprano, alto, tenor, bass."
+  },
+  {
+   "id": "mph060",
+   "t": "Music",
+   "d": "average",
+   "q": "Which instrument belongs to the woodwind family?",
+   "c": [
+    "Timpani",
+    "Trumpet",
+    "Violin",
+    "Clarinet"
+   ],
+   "a": 3,
+   "r": "The clarinet is a woodwind instrument played with a single reed.",
+   "w": [
+    "The timpani is percussion.",
+    "The trumpet is brass.",
+    "The violin is a string instrument.",
+    null
+   ],
+   "tip": "Families: strings, woodwinds, brass, percussion."
+  },
+  {
+   "id": "mph061",
+   "t": "Music",
+   "d": "average",
+   "q": "The composer of “Sa Ugoy ng Duyan” is:",
+   "c": [
+    "Ryan Cayabyab",
+    "Lucio San Pedro",
+    "Antonio Buenaventura",
+    "Felipe de Leon"
+   ],
+   "a": 1,
+   "r": "Lucio San Pedro composed the music; the lyrics are by Levi Celerio.",
+   "w": [
+    "Ryan Cayabyab composed many contemporary works like “Paraiso.”",
+    null,
+    "Buenaventura is known for marches and folk songs.",
+    "Felipe de Leon composed patriotic works."
+   ],
+   "tip": "Sa Ugoy ng Duyan = Lucio San Pedro + Levi Celerio."
+  },
+  {
+   "id": "mph062",
+   "t": "Music",
+   "d": "average",
+   "q": "Levi Celerio is recognized in the Guinness World Records for:",
+   "c": [
+    "Playing 100 instruments",
+    "Composing the longest song",
+    "Singing the highest note",
+    "Playing music using a leaf"
+   ],
+   "a": 3,
+   "r": "Celerio, a National Artist for Music and Literature, was recognized as the only leaf player.",
+   "w": [
+    "He is not known for playing many instruments.",
+    "He is known as a lyricist; this is not his record.",
+    "Singing range is not his record.",
+    null
+   ],
+   "tip": "Levi Celerio = leaf player, lyricist."
+  },
+  {
+   "id": "mph063",
+   "t": "Arts",
+   "d": "average",
+   "q": "The Filipino sculptor who created the Oblation at the University of the Philippines is:",
+   "c": [
+    "Eduardo Castrillo",
+    "Napoleon Abueva",
+    "Guillermo Tolentino",
+    "Vicente Manansala"
+   ],
+   "a": 2,
+   "r": "Guillermo Tolentino created the Oblation and the Bonifacio Monument.",
+   "w": [
+    "Castrillo created the EDSA People Power Monument.",
+    "Abueva is the Father of Modern Philippine Sculpture.",
+    null,
+    "Manansala was a painter."
+   ],
+   "tip": "Tolentino = Oblation, Bonifacio Monument."
+  },
+  {
+   "id": "mph064",
+   "t": "Arts",
+   "d": "average",
+   "q": "Who is the Father of Modern Philippine Sculpture?",
+   "c": [
+    "Napoleon Abueva",
+    "Guillermo Tolentino",
+    "Ramon Orlina",
+    "Solomon Saprid"
+   ],
+   "a": 0,
+   "r": "Abueva introduced modern styles and was the youngest National Artist for Sculpture (1976).",
+   "w": [
+    null,
+    "Tolentino represents classical sculpture.",
+    "Orlina is known for glass sculptures.",
+    "Saprid is known for metal sculptures like the tikbalang."
+   ],
+   "tip": "Abueva = modern sculpture."
+  },
+  {
+   "id": "mph065",
+   "t": "Arts",
+   "d": "average",
+   "q": "The printmaking technique where an image is carved into a block of wood is:",
+   "c": [
+    "Etching",
+    "Woodcut (relief printing)",
+    "Lithography",
+    "Silkscreen"
+   ],
+   "a": 1,
+   "r": "In woodcut, the raised areas receive ink.",
+   "w": [
+    "Etching uses acid on metal (intaglio).",
+    null,
+    "Lithography uses a flat stone and grease.",
+    "Silkscreen pushes ink through a mesh."
+   ],
+   "tip": "Relief = raised area prints; intaglio = grooves print."
+  },
+  {
+   "id": "mph066",
+   "t": "Arts",
+   "d": "average",
+   "q": "The Moriones Festival of Marinduque features:",
+   "c": [
+    "Masked participants portraying Roman soldiers",
+    "Giant rice cakes",
+    "Fluvial parades of boats",
+    "Flowers on floats"
+   ],
+   "a": 0,
+   "r": "During Holy Week, participants wear masks depicting Roman centurions and retell the story of Longinus.",
+   "w": [
+    null,
+    "Rice cakes feature in other festivals.",
+    "Fluvial parades feature in Peñafrancia, for example.",
+    "Flower floats feature in Panagbenga (Baguio)."
+   ],
+   "tip": "Moriones = Marinduque, Holy Week masks."
+  },
+  {
+   "id": "mph067",
+   "t": "Arts",
+   "d": "average",
+   "q": "The Ati-Atihan festival is celebrated in:",
+   "c": [
+    "Bacolod City",
+    "Cebu City",
+    "Iloilo City",
+    "Kalibo, Aklan"
+   ],
+   "a": 3,
+   "r": "Ati-Atihan in Kalibo honors the Santo Niño, with participants painting their faces.",
+   "w": [
+    "Bacolod celebrates MassKara.",
+    "Cebu celebrates Sinulog.",
+    "Iloilo celebrates Dinagyang.",
+    null
+   ],
+   "tip": "Ati-Atihan Kalibo; Sinulog Cebu; Dinagyang Iloilo; MassKara Bacolod."
+  },
+  {
+   "id": "mph068",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "In badminton, a game is won by the first side to reach:",
+   "c": [
+    "11 points",
+    "15 points",
+    "21 points (with a 2-point lead, up to 30)",
+    "25 points"
+   ],
+   "a": 2,
+   "r": "Under rally scoring, a game goes to 21; at 20–20 a side needs a 2-point lead, capped at 30.",
+   "w": [
+    "11 is table tennis.",
+    "15 was the old scoring system.",
+    null,
+    "25 is volleyball sets."
+   ],
+   "tip": "Badminton 21; table tennis 11; volleyball 25."
+  },
+  {
+   "id": "mph069",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "A warm-up before exercise mainly helps to:",
+   "c": [
+    "Build maximum strength",
+    "Prepare muscles and heart, reducing injury risk",
+    "Burn most of the day's calories",
+    "Replace the cool-down"
+   ],
+   "a": 1,
+   "r": "Warm-up raises heart rate and muscle temperature gradually.",
+   "w": [
+    "Strength comes from training, not warm-up.",
+    null,
+    "Warm-ups burn few calories.",
+    "Cool-down is still needed after exercise."
+   ],
+   "tip": "Warm-up → workout → cool-down."
+  },
+  {
+   "id": "mph070",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The folk dance step pattern “step, close, step” done in 2/4 time is the:",
+   "c": [
+    "Touch step",
+    "Waltz",
+    "Change step",
+    "Polka"
+   ],
+   "a": 2,
+   "r": "The change step is step-close-step to a 2/4 count of 1 and 2.",
+   "w": [
+    "The touch step is point and close.",
+    "The waltz is done in 3/4 time.",
+    null,
+    "The polka adds a hop: hop-step-close-step."
+   ],
+   "tip": "Change step 2/4; waltz 3/4; polka has a hop."
+  },
+  {
+   "id": "mph071",
+   "t": "Music",
+   "d": "average",
+   "q": "The tempo marking “ritardando” means:",
+   "c": [
+    "Gradually slowing down",
+    "Gradually speeding up",
+    "Return to the original tempo",
+    "Very fast"
+   ],
+   "a": 0,
+   "r": "Ritardando (rit.) means gradually slower.",
+   "w": [
+    null,
+    "Accelerando means gradually faster.",
+    "A tempo means return to the original tempo.",
+    "Presto means very fast."
+   ],
+   "tip": "rit. = slower; accel. = faster; a tempo = back."
+  },
+  {
+   "id": "mph072",
+   "t": "Music",
+   "d": "average",
+   "q": "A dot placed after a note:",
+   "c": [
+    "Raises the pitch by a half step",
+    "Doubles the note's value",
+    "Makes the note short and detached",
+    "Adds half of the note's value"
+   ],
+   "a": 3,
+   "r": "A dotted half note = 2 + 1 = 3 beats.",
+   "w": [
+    "A sharp raises the pitch.",
+    "A dot does not double the value.",
+    "A dot ABOVE or below the note means staccato.",
+    null
+   ],
+   "tip": "Dotted half = 3 beats; dotted quarter = 1½."
+  },
+  {
+   "id": "mph073",
+   "t": "Music",
+   "d": "average",
+   "q": "A sharp (♯) placed before a note:",
+   "c": [
+    "Cancels a previous sharp or flat",
+    "Lowers the pitch by a half step",
+    "Raises the pitch by a half step",
+    "Doubles the note value"
+   ],
+   "a": 2,
+   "r": "A sharp raises the pitch by one semitone.",
+   "w": [
+    "A natural cancels it.",
+    "A flat lowers it.",
+    null,
+    "Accidentals do not change duration."
+   ],
+   "tip": "♯ up; ♭ down; ♮ cancel."
+  },
+  {
+   "id": "mph074",
+   "t": "Music",
+   "d": "average",
+   "q": "The form of music with sections A-B-A is called:",
+   "c": [
+    "Strophic form",
+    "Binary form",
+    "Rondo form",
+    "Ternary form"
+   ],
+   "a": 3,
+   "r": "Ternary form has a statement, a contrasting section and a return.",
+   "w": [
+    "Strophic repeats the same music for each verse.",
+    "Binary form is A-B.",
+    "Rondo is A-B-A-C-A.",
+    null
+   ],
+   "tip": "AB binary; ABA ternary; ABACA rondo."
+  },
+  {
+   "id": "mph075",
+   "t": "Music",
+   "d": "average",
+   "q": "The music of the Cordillera that uses flat gongs without bosses is the:",
+   "c": [
+    "Gangsa",
+    "Kulintang",
+    "Agung",
+    "Kudyapi"
+   ],
+   "a": 0,
+   "r": "Gangsa are flat gongs played by groups in the Cordillera.",
+   "w": [
+    null,
+    "Kulintang gongs have bosses (knobs) and are from Mindanao.",
+    "Agung are large bossed gongs from Mindanao.",
+    "Kudyapi is a lute."
+   ],
+   "tip": "Gangsa = flat (Cordillera); kulintang/agung = bossed (Mindanao)."
+  },
+  {
+   "id": "mph076",
+   "t": "Music",
+   "d": "average",
+   "q": "The Philippine music form harana is:",
+   "c": [
+    "A war chant",
+    "A serenade sung outside a woman's window",
+    "A funeral song",
+    "A work song for fishermen"
+   ],
+   "a": 1,
+   "r": "Harana is a courtship serenade, usually with guitar.",
+   "w": [
+    "War chants are different.",
+    null,
+    "Funeral songs are different, like the dung-aw of the Ilocanos.",
+    "Fishing songs include soliranin."
+   ],
+   "tip": "Harana = serenade."
+  },
+  {
+   "id": "mph077",
+   "t": "Music",
+   "d": "average",
+   "q": "Who composed the musical “Ang Larawan,” adapted from Nick Joaquin's play?",
+   "c": [
+    "Nicanor Abelardo",
+    "Lucio San Pedro",
+    "Ryan Cayabyab",
+    "Francisco Santiago"
+   ],
+   "a": 2,
+   "r": "Ryan Cayabyab composed the music for “Ang Larawan,” with libretto by Rolando Tinio.",
+   "w": [
+    "Abelardo composed “Nasaan Ka Irog.”",
+    "San Pedro composed “Sa Ugoy ng Duyan.”",
+    null,
+    "Santiago is the Father of the Kundiman Art Song."
+   ],
+   "tip": "Cayabyab = Ang Larawan, Paraiso."
+  },
+  {
+   "id": "mph078",
+   "t": "Arts",
+   "d": "average",
+   "q": "The three-dimensional element of art that has height, width and depth is:",
+   "c": [
+    "Form",
+    "Shape",
+    "Line",
+    "Value"
+   ],
+   "a": 0,
+   "r": "Form is three-dimensional; shape is two-dimensional.",
+   "w": [
+    null,
+    "Shape is two-dimensional.",
+    "Line is a path between two points.",
+    "Value is the lightness or darkness of a color."
+   ],
+   "tip": "Shape = 2D; form = 3D."
+  },
+  {
+   "id": "mph079",
+   "t": "Arts",
+   "d": "average",
+   "q": "Adding white to a color produces a:",
+   "c": [
+    "Shade",
+    "Tint",
+    "Tone",
+    "Hue"
+   ],
+   "a": 1,
+   "r": "A tint is a color mixed with white.",
+   "w": [
+    "A shade adds black.",
+    null,
+    "A tone adds gray.",
+    "A hue is the pure color."
+   ],
+   "tip": "White → tint; black → shade; gray → tone."
+  },
+  {
+   "id": "mph080",
+   "t": "Arts",
+   "d": "average",
+   "q": "The Filipino weaving tradition from the Ilocos region is called:",
+   "c": [
+    "Yakan",
+    "T'nalak",
+    "Piña",
+    "Inabel"
+   ],
+   "a": 3,
+   "r": "Inabel is Ilocano handloom cotton weaving.",
+   "w": [
+    "Yakan weaving is from Basilan.",
+    "T'nalak is from the T'boli.",
+    "Piña is pineapple-fiber cloth of Aklan.",
+    null
+   ],
+   "tip": "Inabel = Ilocos."
+  },
+  {
+   "id": "mph081",
+   "t": "Arts",
+   "d": "average",
+   "q": "The okir motif, characterized by curving and flowing designs, is associated with the:",
+   "c": [
+    "Tagalog",
+    "Ifugao",
+    "Ivatan",
+    "Maranao"
+   ],
+   "a": 3,
+   "r": "Okir is the Maranao art of carved curvilinear designs, as seen on the torogan.",
+   "w": [
+    "Tagalog art is not known for okir.",
+    "Ifugao art includes the bulul.",
+    "Ivatan are known for stone houses.",
+    null
+   ],
+   "tip": "Okir = Maranao; sarimanok is a key motif."
+  },
+  {
+   "id": "mph082",
+   "t": "Arts",
+   "d": "average",
+   "q": "The bulul is a carved wooden figure of the Ifugao that represents a:",
+   "c": [
+    "War trophy",
+    "Rice granary guardian",
+    "Musical instrument",
+    "Fishing tool"
+   ],
+   "a": 1,
+   "r": "The bulul guards the rice harvest and granary.",
+   "w": [
+    "It is not a war trophy.",
+    null,
+    "It is not an instrument.",
+    "It is not a fishing tool."
+   ],
+   "tip": "Bulul = rice god (Ifugao)."
+  },
+  {
+   "id": "mph083",
+   "t": "Arts",
+   "d": "average",
+   "q": "Impressionism, which focused on capturing light and momentary scenes, is associated with:",
+   "c": [
+    "Salvador Dalí",
+    "Pablo Picasso",
+    "Claude Monet",
+    "Andy Warhol"
+   ],
+   "a": 2,
+   "r": "Monet's “Impression, Sunrise” gave the movement its name.",
+   "w": [
+    "Dalí is associated with surrealism.",
+    "Picasso is associated with cubism.",
+    null,
+    "Warhol is associated with pop art."
+   ],
+   "tip": "Monet = impressionism; Warhol = pop art."
+  },
+  {
+   "id": "mph084",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The muscle-strengthening principle that requires gradually increasing the workload is:",
+   "c": [
+    "Progressive overload",
+    "Specificity",
+    "Reversibility",
+    "Individuality"
+   ],
+   "a": 0,
+   "r": "Progressive overload means slowly raising intensity, duration or frequency to improve fitness.",
+   "w": [
+    null,
+    "Specificity means training matches the desired outcome.",
+    "Reversibility means fitness is lost when training stops.",
+    "Individuality means people respond differently."
+   ],
+   "tip": "Overload, progression, specificity, reversibility."
+  },
+  {
+   "id": "mph085",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "“Use it or lose it” describes the training principle of:",
+   "c": [
+    "Variety",
+    "Overload",
+    "Specificity",
+    "Reversibility"
+   ],
+   "a": 3,
+   "r": "Fitness gains decline when training stops.",
+   "w": [
+    "Variety keeps training interesting.",
+    "Overload means increasing workload.",
+    "Specificity means training for specific goals.",
+    null
+   ],
+   "tip": "Reversibility = use it or lose it."
+  },
+  {
+   "id": "mph086",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "In track and field, the relay race passes a:",
+   "c": [
+    "Javelin",
+    "Shuttlecock",
+    "Baton",
+    "Discus"
+   ],
+   "a": 2,
+   "r": "Relay runners pass a baton within a takeover zone.",
+   "w": [
+    "A javelin is thrown.",
+    "A shuttlecock is for badminton.",
+    null,
+    "A discus is thrown."
+   ],
+   "tip": "4 × 100 m and 4 × 400 m relays."
+  },
+  {
+   "id": "mph087",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "A basketball team commits a violation when a player takes too many steps without dribbling. This is:",
+   "c": [
+    "Double dribble",
+    "Traveling",
+    "Goaltending",
+    "Charging"
+   ],
+   "a": 1,
+   "r": "Traveling is moving illegally with the ball.",
+   "w": [
+    "Double dribble is dribbling again after stopping, or with both hands.",
+    null,
+    "Goaltending is touching a ball on its downward path to the basket.",
+    "Charging is a personal foul by an offensive player who runs into a set defender."
+   ],
+   "tip": "Traveling = steps without dribble."
+  },
+  {
+   "id": "mph088",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "In volleyball, the overhead pass used to set up an attack is the:",
+   "c": [
+    "Set (overhead pass)",
+    "Bump (forearm pass)",
+    "Spike",
+    "Block"
+   ],
+   "a": 0,
+   "r": "The set places the ball for a teammate to spike.",
+   "w": [
+    null,
+    "The bump receives low balls.",
+    "The spike is the attack.",
+    "The block stops the opponent's attack at the net."
+   ],
+   "tip": "Bump → set → spike."
+  },
+  {
+   "id": "mph089",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "Swimming stroke done on the back is the:",
+   "c": [
+    "Freestyle (front crawl)",
+    "Breaststroke",
+    "Butterfly",
+    "Backstroke"
+   ],
+   "a": 3,
+   "r": "Backstroke is the only competitive stroke done on the back.",
+   "w": [
+    "Freestyle is usually the front crawl.",
+    "Breaststroke is done on the front with a frog kick.",
+    "Butterfly uses a dolphin kick on the front.",
+    null
+   ],
+   "tip": "Medley order (individual): butterfly, backstroke, breaststroke, freestyle."
+  },
+  {
+   "id": "mph090",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The Cariñosa is a Philippine folk dance that features:",
+   "c": [
+    "A fan or handkerchief in flirtatious hide-and-seek movements",
+    "Coconut shells",
+    "Bamboo poles",
+    "Oil lamps"
+   ],
+   "a": 0,
+   "r": "Cariñosa is a courtship dance with fan or handkerchief.",
+   "w": [
+    null,
+    "Coconut shells = maglalatik.",
+    "Bamboo poles = tinikling.",
+    "Oil lamps = pandanggo sa ilaw."
+   ],
+   "tip": "Cariñosa = fan/handkerchief courtship."
+  },
+  {
+   "id": "mph091",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The Singkil, a Maranao dance, is performed by stepping between:",
+   "c": [
+    "Coconut shells on the body",
+    "Clapping bamboo poles while handling fans",
+    "Oil lamps",
+    "Water jars"
+   ],
+   "a": 1,
+   "r": "Singkil depicts a princess gracefully stepping through clashing bamboo, often with fans.",
+   "w": [
+    "Coconut shells = maglalatik.",
+    null,
+    "Oil lamps = pandanggo sa ilaw.",
+    "Water jars appear in the banga dance (Kalinga)."
+   ],
+   "tip": "Singkil = Maranao royal dance."
+  },
+  {
+   "id": "mph092",
+   "t": "Physical Education",
+   "d": "average",
+   "q": "The Banga dance of the Kalinga shows women:",
+   "c": [
+    "Carrying rice stalks",
+    "Fighting with sticks",
+    "Balancing clay pots on their heads",
+    "Dancing with candles"
+   ],
+   "a": 2,
+   "r": "Banga shows women gracefully balancing pots to fetch water.",
+   "w": [
+    "Rice harvest dances differ.",
+    "Stick fighting is arnis.",
+    null,
+    "Candle dances include pandanggo sa ilaw."
+   ],
+   "tip": "Banga = pots (Kalinga)."
+  },
+  {
+   "id": "mph093",
+   "t": "Health",
+   "d": "average",
+   "q": "The Universal Health Care Act is:",
+   "c": [
+    "RA 11223",
+    "RA 11036",
+    "RA 7875",
+    "RA 10354"
+   ],
+   "a": 0,
+   "r": "RA 11223 (2019) automatically enrolls all Filipinos in PhilHealth.",
+   "w": [
+    null,
+    "RA 11036 is the Mental Health Act.",
+    "RA 7875 created PhilHealth (National Health Insurance Act).",
+    "RA 10354 is the RH Law."
+   ],
+   "tip": "UHC = RA 11223."
+  },
+  {
+   "id": "mph094",
+   "t": "Health",
+   "d": "average",
+   "q": "Which vaccine protects against tuberculosis and is given at birth?",
+   "c": [
+    "Hepatitis B",
+    "MMR",
+    "BCG",
+    "OPV"
+   ],
+   "a": 2,
+   "r": "BCG (Bacillus Calmette–Guérin) is given at birth to protect against severe forms of TB.",
+   "w": [
+    "Hepatitis B vaccine protects against hepatitis B.",
+    "MMR is for measles, mumps and rubella.",
+    null,
+    "OPV protects against polio."
+   ],
+   "tip": "Birth: BCG + Hepatitis B."
+  },
+  {
+   "id": "mph095",
+   "t": "Health",
+   "d": "average",
+   "q": "The physical, emotional and social changes between childhood and adulthood occur during:",
+   "c": [
+    "Infancy",
+    "Adolescence",
+    "Late adulthood",
+    "Early childhood"
+   ],
+   "a": 1,
+   "r": "Adolescence (about 10–19 years) brings puberty and identity formation.",
+   "w": [
+    "Infancy is the first year.",
+    null,
+    "Late adulthood is old age.",
+    "Early childhood is about 2–6 years."
+   ],
+   "tip": "WHO: adolescents = 10–19 years."
+  },
+  {
+   "id": "mph096",
+   "t": "Health",
+   "d": "average",
+   "q": "Which practice helps prevent food poisoning?",
+   "c": [
+    "Using the same cutting board for raw meat and vegetables",
+    "Leaving cooked food at room temperature overnight",
+    "Washing raw meat in the sink with ready-to-eat food nearby",
+    "Cooking food to the right temperature and refrigerating leftovers promptly"
+   ],
+   "a": 3,
+   "r": "Proper cooking and prompt chilling stop bacteria from multiplying.",
+   "w": [
+    "This causes cross-contamination.",
+    "Bacteria multiply at room temperature.",
+    "This spreads bacteria to other foods.",
+    null
+   ],
+   "tip": "Clean, separate, cook, chill."
+  },
+  {
+   "id": "mph097",
+   "t": "Health",
+   "d": "average",
+   "q": "Consumer health education teaches students to:",
+   "c": [
+    "Evaluate health products and services wisely",
+    "Buy all advertised products",
+    "Trust every online health claim",
+    "Avoid all medicines"
+   ],
+   "a": 0,
+   "r": "Consumers should check credibility, labels and FDA registration.",
+   "w": [
+    null,
+    "Ads can mislead.",
+    "Online claims need verification.",
+    "Proper medicine use is important."
+   ],
+   "tip": "Look for FDA registration; beware “no approved therapeutic claims.”"
+  },
+  {
+   "id": "mph098",
+   "t": "Teaching MAPEH",
+   "d": "average",
+   "q": "A teacher assesses students' folk dance performance using criteria for timing, execution and expression. The appropriate tool is a:",
+   "c": [
+    "Fill-in-the-blank quiz",
+    "True-false test",
+    "Matching type test",
+    "Rubric"
+   ],
+   "a": 3,
+   "r": "Performance tasks are best assessed with a rubric.",
+   "w": [
+    "Fill-in-the-blank tests measure recall.",
+    "A true-false test measures knowledge.",
+    "Matching tests measure knowledge.",
+    null
+   ],
+   "tip": "Performance → rubric."
+  },
+  {
+   "id": "mph099",
+   "t": "Teaching MAPEH",
+   "d": "average",
+   "q": "A teacher has students compose a short song about proper handwashing. This combines Music and Health and is an example of:",
+   "c": [
+    "Drill and practice",
+    "Integrative (interdisciplinary) teaching",
+    "Rote memorization",
+    "Discovery of a scientific law"
+   ],
+   "a": 1,
+   "r": "Integrative teaching links content and skills from two or more learning areas in one activity.",
+   "w": [
+    "Drill is repeated practice of one skill.",
+    null,
+    "Composing a song is creative, not rote.",
+    "No scientific law is discovered."
+   ],
+   "tip": "MAPEH lends itself to integrating its four components."
+  },
+  {
+   "id": "mph100",
+   "t": "Teaching MAPEH",
+   "d": "average",
+   "q": "An inclusive PE teacher modifies a game so a student using a wheelchair can join. This shows:",
+   "c": [
+    "Favoritism",
+    "Exclusion",
+    "Differentiated and inclusive instruction",
+    "Lowering standards for everyone"
+   ],
+   "a": 2,
+   "r": "Adapting activities lets all learners participate meaningfully.",
+   "w": [
+    "It is fairness, not favoritism.",
+    "It does the opposite of exclusion.",
+    null,
+    "It adapts the activity without lowering standards for all."
+   ],
+   "tip": "Adapted PE = inclusion."
+  }
+ ]
+}
