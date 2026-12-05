@@ -10,7 +10,10 @@ export type ItemForValidation = {
   why_correct: string | null | undefined;
   why_wrong: (string | null | undefined)[];
   tip: string | null | undefined;
+  difficulty?: string | null; // checked when present (the DB enum: easy, average, hard)
 };
+
+export const DIFFICULTIES = ["easy", "average", "hard"] as const;
 
 export type ValidationIssue = { ref: string; field: string; message: string };
 
@@ -44,6 +47,9 @@ export function validateItem(item: ItemForValidation): ValidationIssue[] {
 
   if (blank(item.why_correct)) add("why_correct", "Explanation of why the answer is right is required.");
   if (blank(item.tip)) add("tip", "Tip is required.");
+  if (item.difficulty != null && !(DIFFICULTIES as readonly string[]).includes(item.difficulty)) {
+    add("difficulty", `Difficulty must be easy, average or hard; got "${item.difficulty}".`);
+  }
 
   if (!Array.isArray(item.why_wrong) || item.why_wrong.length !== 4) {
     add("why_wrong", `Must have 4 entries, one per choice (found ${Array.isArray(item.why_wrong) ? item.why_wrong.length : 0}).`);

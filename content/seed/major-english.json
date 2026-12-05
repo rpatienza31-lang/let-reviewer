@@ -454,7 +454,7 @@
   {
    "id": "en021",
    "t": "Grammar",
-   "d": "difficult",
+   "d": "hard",
    "q": "Identify the error: “Walking along the beach, the sunset looked beautiful.”",
    "c": [
     "Wrong verb tense",
@@ -538,7 +538,7 @@
   {
    "id": "en025",
    "t": "Pragmatics",
-   "d": "difficult",
+   "d": "hard",
    "q": "A student says, “It's cold in here,” hoping the teacher will close the window. This is an example of a/an:",
    "c": [
     "Locutionary act only",
@@ -1000,7 +1000,7 @@
   {
    "id": "en047",
    "t": "Language acquisition",
-   "d": "difficult",
+   "d": "hard",
    "q": "A learner says “I goed to school.” This error shows:",
    "c": [
     "Code-switching",

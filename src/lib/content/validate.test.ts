@@ -20,6 +20,11 @@ describe("validateItem", () => {
     expect(validateItem(good())).toEqual([]);
   });
 
+  it("accepts only the database's difficulty values", () => {
+    expect(fields(good({ difficulty: "hard" }))).toEqual([]);
+    expect(fields(good({ difficulty: "difficult" }))).toEqual(["difficulty"]);
+  });
+
   it("requires exactly 4 choices", () => {
     expect(fields(good({ choices: ["a", "b", "c"] }))).toContain("choices");
     expect(fields(good({ choices: ["a", "b", "c", "d", "e"] }))).toContain("choices");
