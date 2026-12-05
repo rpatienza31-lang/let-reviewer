@@ -9,6 +9,11 @@ const BASE = process.env.BASE_URL || "http://localhost:3000";
 const DB = process.env.DATABASE_URL || "postgresql://postgres:postgres@127.0.0.1:54322/postgres";
 const SHOTS = process.env.SHOTS_DIR || "/tmp";
 const sql = (q) => execFileSync("psql", [DB, "-tAc", q]).toString().trim();
+
+// Content counts come from the database, so these tests keep working as questions are added.
+const count = (area, extra = "") => Number(sql(`select count(*) from items where area_id = '${area}' and status = 'published' ${extra}`));
+const lockedItems = (area) => count(area) - count(area, "and is_free_sample");
+const lockedLessons = (area) => Number(sql(`select count(*) from lessons where area_id = '${area}' and status = 'published' and not is_free_sample`));
 const ok = (m) => console.log("✓", m);
 const expect = (cond, m) => {
   if (!cond) throw new Error(m);
@@ -78,7 +83,7 @@ const waitSaid = (page, pred, timeout = 15000) =>
   await page.goto(BASE + "/study/profed/listen");
   await page.getByRole("link", { name: "Listen" }).waitFor();
   await page.getByText("Playlist · 22 tracks (2 lessons)").waitFor();
-  await page.getByText("5 more lessons and 31 more items").waitFor();
+  await page.getByText(`${lockedLessons("profed")} more lessons and ${lockedItems("profed")} more items`).waitFor();
   await page.getByText("Sign in", { exact: true }).waitFor();
   ok("visitor: Listen tab plays the free sample (2 lessons + 20 Q&A), rest locked");
 

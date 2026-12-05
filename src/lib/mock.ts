@@ -1,6 +1,7 @@
 import "server-only";
 import { createClient } from "@/lib/supabase/server";
 import type { StudyItem } from "@/lib/study-types";
+import { chunks } from "@/lib/study";
 export { PASSING_PCT, formatDuration, isPassing, pct, shortDate } from "./mock-format";
 
 export const MOCK_SIZES = [20, 50, 100, 150] as const;
@@ -83,11 +84,18 @@ export async function getAttempt(id: string): Promise<AttemptDetail | null> {
     .eq("id", id)
     .maybeSingle();
   if (!a) return null;
-  const { data: items, error } = await supabase
-    .from("items")
-    .select("id, area_id, topic_id, difficulty, lang, question, choices, answer_index, why_correct, why_wrong, tip, is_free_sample")
-    .in("id", a.item_ids);
+  // In batches: a 500-item exam in one request makes the URL too long for the API.
+  const results = await Promise.all(
+    chunks(a.item_ids as string[], 100).map((ids) =>
+      supabase
+        .from("items")
+        .select("id, area_id, topic_id, difficulty, lang, question, choices, answer_index, why_correct, why_wrong, tip, is_free_sample")
+        .in("id", ids),
+    ),
+  );
+  const error = results.find((r) => r.error)?.error;
   if (error) throw new Error(error.message);
+  const items = results.flatMap((r) => r.data ?? []);
   return { ...(a as Omit<AttemptDetail, "items">), items: new Map(((items ?? []) as StudyItem[]).map((i) => [i.id, i])) };
 }
 

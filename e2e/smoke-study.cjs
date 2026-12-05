@@ -7,6 +7,11 @@ const { execFileSync } = require("child_process");
 const BASE = process.env.BASE_URL || "http://localhost:3000";
 const DB = process.env.DATABASE_URL || "postgresql://postgres:postgres@127.0.0.1:54322/postgres";
 const sql = (q) => execFileSync("psql", [DB, "-tAc", q]).toString().trim();
+
+// Content counts come from the database, so these tests keep working as questions are added.
+const count = (area, extra = "") => Number(sql(`select count(*) from items where area_id = '${area}' and status = 'published' ${extra}`));
+const lockedItems = (area) => count(area) - count(area, "and is_free_sample");
+const lockedLessons = (area) => Number(sql(`select count(*) from lessons where area_id = '${area}' and status = 'published' and not is_free_sample`));
 const ok = (m) => console.log("✓", m);
 const expect = (cond, m) => {
   if (!cond) throw new Error(m);
@@ -45,8 +50,8 @@ const choice = (page, n) => page.getByRole("group", { name: "Answer choices" }).
   await page.getByRole("link", { name: "Try free questions" }).click();
   await page.waitForURL("**/study/profed/practice");
   await page.getByText("Question 1 of 20").waitFor();
-  await page.getByText("31 more items").waitFor();
-  ok("visitor: Prof Ed free sample has 20 questions, 31 more locked");
+  await page.getByText(`${lockedItems("profed")} more items`).waitFor();
+  ok(`visitor: Prof Ed free sample has 20 questions, ${lockedItems("profed")} more locked`);
 
   const a1 = answerOf("pe001");
   const wrong1 = (a1 + 1) % 4;
@@ -70,9 +75,9 @@ const choice = (page, n) => page.getByRole("group", { name: "Answer choices" }).
   await page.goto(BASE + "/study/gened/practice");
   await page.getByText("Question 1 of 20").waitFor();
   await page.goto(BASE + "/study/major-english/practice");
-  await page.getByText("Question 1 of 10").waitFor(); // first 20 of every area are free; English has 10 so far
+  await page.getByText(`Question 1 of ${count("major-english", "and is_free_sample")}`).waitFor(); // the free sample of every area
   await page.goto(BASE + "/study/profed/learn");
-  await page.getByText("5 more lessons").waitFor();
+  await page.getByText(`${lockedLessons("profed")} more lessons`).waitFor();
   expect((await page.getByRole("link", { name: /points$/ }).count()) === 2, "expected 2 free lessons");
   await page.getByRole("link", { name: /Piaget/ }).click();
   await page.getByRole("complementary", { name: "Exam tip" }).waitFor();
@@ -125,9 +130,9 @@ const choice = (page, n) => page.getByRole("group", { name: "Answer choices" }).
        select id, 'bsed-full', 'bsed', '{english}', now() + interval '30 days', 'manual', 'e2e test' from auth.users where email = '${paid}'`);
   await page.reload();
   expect((await page.getByText("You’re on the free sample").count()) === 0, "paid member should not see the free-sample banner");
-  for (const t of ["0 of 20 items answered", "0 of 51 items answered", "0 of 10 items answered"]) await page.getByText(t).waitFor();
+  for (const t of [`0 of ${count("gened")} items answered`, `0 of ${count("profed")} items answered`, `0 of ${count("major-english")} items answered`]) await page.getByText(t).first().waitFor();
   await page.screenshot({ path: `${process.env.SHOTS_DIR || "/tmp"}/m2-home-paid-dark.png`, fullPage: true });
-  ok("paid member: full Gen Ed (20), Prof Ed (51), English (10)");
+  ok(`paid member: full Gen Ed (${count("gened")}), Prof Ed (${count("profed")}), English (${count("major-english")})`);
 
   await page.goto(BASE + "/study/major-english/practice");
   await page.getByText("Question 1 of 10").waitFor();

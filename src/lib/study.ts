@@ -94,17 +94,25 @@ export async function getWeakItems(areaIds: string[]): Promise<StudyItem[]> {
   return ((data ?? []) as unknown as { items: ItemRow }[]).map((r) => stripItem(r.items));
 }
 
+/** Split a list into lists of at most `size`. */
+export function chunks<T>(list: T[], size: number): T[][] {
+  const out: T[][] = [];
+  for (let i = 0; i < list.length; i += size) out.push(list.slice(i, i + size));
+  return out;
+}
+
 export async function getProgress(itemIds: string[]): Promise<ItemProgress[]> {
   if (!itemIds.length) return [];
   const supabase = await createClient();
   const { data: claims } = await supabase.auth.getClaims();
   if (!claims?.claims?.sub) return [];
-  const { data, error } = await supabase
-    .from("progress")
-    .select("item_id, last_answer, correct, is_weak")
-    .in("item_id", itemIds);
-  if (error) throw new Error(error.message);
-  return (data ?? []) as ItemProgress[];
+  // In batches: hundreds of ids in one request make the URL too long for the API.
+  const results = await Promise.all(
+    chunks(itemIds, 100).map((ids) => supabase.from("progress").select("item_id, last_answer, correct, is_weak").in("item_id", ids)),
+  );
+  const failed = results.find((r) => r.error);
+  if (failed?.error) throw new Error(failed.error.message);
+  return results.flatMap((r) => (r.data ?? []) as ItemProgress[]);
 }
 
 export type AreaProgress = { area_id: string; answered: number; correct: number; weak: number; last_activity: string | null };

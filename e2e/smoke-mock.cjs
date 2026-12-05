@@ -8,6 +8,11 @@ const BASE = process.env.BASE_URL || "http://localhost:3000";
 const DB = process.env.DATABASE_URL || "postgresql://postgres:postgres@127.0.0.1:54322/postgres";
 const SHOTS = process.env.SHOTS_DIR || "/tmp";
 const sql = (q) => execFileSync("psql", [DB, "-tAc", q]).toString().trim();
+
+// Content counts come from the database, so these tests keep working as questions are added.
+const count = (area, extra = "") => Number(sql(`select count(*) from items where area_id = '${area}' and status = 'published' ${extra}`));
+const lockedItems = (area) => count(area) - count(area, "and is_free_sample");
+const lockedLessons = (area) => Number(sql(`select count(*) from lessons where area_id = '${area}' and status = 'published' and not is_free_sample`));
 const ok = (m) => console.log("✓", m);
 const expect = (cond, m) => {
   if (!cond) throw new Error(m);
@@ -43,9 +48,10 @@ const answerFor = (question) => Number(sql(`select answer_index from items where
        select id, 'beed-full', 'beed', now() + interval '30 days', 'manual', 'e2e test' from auth.users where email = '${email}'`);
 
   await page.goto(BASE + "/study/profed/mock");
-  for (const t of ["20 items", "50 items", "All 51 items"]) await page.getByText(t, { exact: true }).waitFor();
+  const full = Math.min(count("profed"), 150);
+  for (const t of ["20 items", "50 items", full >= 150 ? "Full-length simulation" : `All ${full} items`]) await page.getByText(t, { exact: true }).waitFor();
   await page.getByText("20 minutes").waitFor();
-  ok("start page: 20 / 50 / all 51 items, ~1 minute per item");
+  ok(`start page: 20 / 50 / ${full} items, ~1 minute per item`);
 
   await page.getByRole("link", { name: /^20 items/ }).click();
   await page.waitForURL("**/mock/take?n=20");
