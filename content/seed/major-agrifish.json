@@ -1,0 +1,2107 @@
+{
+ "area": "major-agrifish",
+ "lessons": [],
+ "cards": [],
+ "items": [
+  {
+   "id": "af001",
+   "t": "Crop science",
+   "d": "average",
+   "q": "The primary macronutrients needed by plants in large amounts are:",
+   "c": [
+    "Iron, zinc and copper",
+    "Nitrogen, phosphorus and potassium",
+    "Calcium, magnesium and sulfur",
+    "Boron, manganese and molybdenum"
+   ],
+   "a": 1,
+   "r": "N, P and K are the primary macronutrients.",
+   "w": [
+    "These are micronutrients.",
+    null,
+    "These are secondary macronutrients.",
+    "These are micronutrients."
+   ],
+   "tip": "Primary NPK; secondary Ca, Mg, S; micro Fe, Zn, Cu, B, Mn, Mo, Cl."
+  },
+  {
+   "id": "af002",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Yellowing of older leaves first is a common sign of deficiency in:",
+   "c": [
+    "Iron",
+    "Calcium",
+    "Nitrogen",
+    "Boron"
+   ],
+   "a": 2,
+   "r": "Nitrogen is mobile, so plants move it to new leaves, leaving older leaves yellow.",
+   "w": [
+    "Iron deficiency causes yellowing of young leaves between veins.",
+    "Calcium deficiency affects new growth tips.",
+    null,
+    "Boron deficiency affects growing points."
+   ],
+   "tip": "Mobile nutrients (N, P, K) → symptoms on old leaves."
+  },
+  {
+   "id": "af003",
+   "t": "Crop science",
+   "d": "average",
+   "q": "A 50-kg bag of 14-14-14 fertilizer contains how many kilograms of nitrogen?",
+   "c": [
+    "21 kg",
+    "14 kg",
+    "3.5 kg",
+    "7 kg"
+   ],
+   "a": 3,
+   "r": "14% of 50 kg = 7 kg nitrogen.",
+   "w": [
+    "This is 42% of 50 kg.",
+    "14 is the percentage, not the kilograms.",
+    "This is half the correct amount.",
+    null
+   ],
+   "tip": "Nutrient kg = bag weight × grade %."
+  },
+  {
+   "id": "af004",
+   "t": "Crop science",
+   "d": "average",
+   "q": "The soil pH range most crops prefer is about:",
+   "c": [
+    "6.0 to 7.0",
+    "3.0 to 4.0",
+    "8.5 to 10.0",
+    "1.0 to 2.0"
+   ],
+   "a": 0,
+   "r": "Slightly acidic to neutral soil makes most nutrients available.",
+   "w": [
+    null,
+    "This is strongly acidic.",
+    "This is strongly alkaline.",
+    "This is extremely acidic."
+   ],
+   "tip": "Lime raises pH (reduces acidity)."
+  },
+  {
+   "id": "af005",
+   "t": "Crop science",
+   "d": "average",
+   "q": "To correct strongly acidic soil, farmers apply:",
+   "c": [
+    "Sulfur",
+    "Agricultural lime",
+    "Urea",
+    "Ammonium sulfate"
+   ],
+   "a": 1,
+   "r": "Lime (calcium carbonate) neutralizes soil acidity.",
+   "w": [
+    "Sulfur lowers pH, making soil more acidic.",
+    null,
+    "Urea adds nitrogen and can acidify soil.",
+    "Ammonium sulfate acidifies soil."
+   ],
+   "tip": "Acidic soil → lime."
+  },
+  {
+   "id": "af006",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Soil with equal proportions of sand, silt and clay, ideal for most crops, is:",
+   "c": [
+    "Peat",
+    "Sandy soil",
+    "Clay soil",
+    "Loam"
+   ],
+   "a": 3,
+   "r": "Loam has good drainage and water and nutrient retention.",
+   "w": [
+    "Peat is organic soil.",
+    "Sandy soil drains too fast.",
+    "Clay soil drains poorly.",
+    null
+   ],
+   "tip": "Loam = best balance."
+  },
+  {
+   "id": "af007",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Growing different crops in the same field in sequence over seasons is:",
+   "c": [
+    "Intercropping",
+    "Monocropping",
+    "Crop rotation",
+    "Relay cropping only"
+   ],
+   "a": 2,
+   "r": "Crop rotation improves soil fertility and breaks pest cycles.",
+   "w": [
+    "Intercropping grows two crops at the same time.",
+    "Monocropping grows the same crop repeatedly.",
+    null,
+    "Relay cropping plants a second crop before the first is harvested."
+   ],
+   "tip": "Rotate legumes to add nitrogen."
+  },
+  {
+   "id": "af008",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Planting corn and mungbean together in alternating rows is:",
+   "c": [
+    "Intercropping",
+    "Crop rotation",
+    "Monocropping",
+    "Fallowing"
+   ],
+   "a": 0,
+   "r": "Intercropping grows two or more crops at the same time in the same field.",
+   "w": [
+    null,
+    "Rotation is in sequence.",
+    "Monocropping uses one crop.",
+    "Fallowing leaves land unplanted."
+   ],
+   "tip": "Same time = intercropping; sequence = rotation."
+  },
+  {
+   "id": "af009",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Which asexual propagation method joins a scion to a rootstock?",
+   "c": [
+    "Layering",
+    "Grafting",
+    "Cutting",
+    "Seed sowing"
+   ],
+   "a": 1,
+   "r": "Grafting unites a scion (top) with a rootstock (bottom), as in mango.",
+   "w": [
+    "Layering roots a branch still attached to the parent.",
+    null,
+    "Cuttings root a detached part.",
+    "Seed sowing is sexual propagation."
+   ],
+   "tip": "Grafting = scion + rootstock."
+  },
+  {
+   "id": "af010",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Marcotting (air layering) involves:",
+   "c": [
+    "Rooting a branch while it is still attached to the parent plant",
+    "Joining two plants",
+    "Planting seeds",
+    "Dividing bulbs"
+   ],
+   "a": 0,
+   "r": "Bark is removed and the wound wrapped in moist medium until roots form.",
+   "w": [
+    null,
+    "Joining plants is grafting or budding.",
+    "Seeds are sexual propagation.",
+    "Bulb division is separation."
+   ],
+   "tip": "Marcotting = air layering (common for calamansi, guava)."
+  },
+  {
+   "id": "af011",
+   "t": "Crop science",
+   "d": "average",
+   "q": "The rice research institute in Los Baños, Laguna, that developed high-yielding varieties like IR8 is:",
+   "c": [
+    "BPI",
+    "PhilRice",
+    "International Rice Research Institute (IRRI)",
+    "PCAARRD"
+   ],
+   "a": 2,
+   "r": "IRRI released IR8, the “miracle rice,” in 1966.",
+   "w": [
+    "BPI is the Bureau of Plant Industry.",
+    "PhilRice is in Nueva Ecija.",
+    null,
+    "PCAARRD coordinates research funding."
+   ],
+   "tip": "IRRI (Los Baños) = IR8; PhilRice (Muñoz, Nueva Ecija)."
+  },
+  {
+   "id": "af012",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Seed rate: a farmer needs 40 kg of seeds per hectare. How much is needed for 2.5 hectares?",
+   "c": [
+    "80 kg",
+    "16 kg",
+    "42.5 kg",
+    "100 kg"
+   ],
+   "a": 3,
+   "r": "40 × 2.5 = 100 kg.",
+   "w": [
+    "This uses 2 hectares.",
+    "This divides 40 by 2.5.",
+    "This adds 2.5.",
+    null
+   ],
+   "tip": "Total = rate × area."
+  },
+  {
+   "id": "af013",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Transplanting rice seedlings is usually done when they are about:",
+   "c": [
+    "60 days old",
+    "2–3 days old",
+    "20–25 days old",
+    "100 days old"
+   ],
+   "a": 2,
+   "r": "Rice seedlings are commonly transplanted about 20–25 days after sowing.",
+   "w": [
+    "Too old; tillering would be reduced.",
+    "Too young.",
+    null,
+    "This is near harvest age."
+   ],
+   "tip": "Rice: seedbed → transplant ~3 weeks."
+  },
+  {
+   "id": "af014",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "Integrated Pest Management (IPM) emphasizes:",
+   "c": [
+    "Spraying pesticides on a fixed schedule",
+    "Combining biological, cultural and mechanical methods, using chemicals only when needed",
+    "Using only chemical pesticides",
+    "Ignoring pests"
+   ],
+   "a": 1,
+   "r": "IPM uses many methods and applies chemicals as a last resort based on monitoring.",
+   "w": [
+    "Calendar spraying is not IPM.",
+    null,
+    "IPM is not chemical-only.",
+    "IPM actively manages pests."
+   ],
+   "tip": "IPM = monitor, prevent, control wisely."
+  },
+  {
+   "id": "af015",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "Using natural enemies like ladybugs to control aphids is:",
+   "c": [
+    "Biological control",
+    "Chemical control",
+    "Mechanical control",
+    "Legislative control"
+   ],
+   "a": 0,
+   "r": "Biological control uses predators, parasites or pathogens of pests.",
+   "w": [
+    null,
+    "Chemical control uses pesticides.",
+    "Mechanical control uses traps or handpicking.",
+    "Legislative control uses quarantine laws."
+   ],
+   "tip": "Bio = living agents."
+  },
+  {
+   "id": "af016",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "The tungro disease of rice is transmitted by:",
+   "c": [
+    "Birds",
+    "Rats",
+    "Golden apple snails",
+    "Green leafhoppers"
+   ],
+   "a": 3,
+   "r": "Rice tungro virus is spread by green leafhoppers.",
+   "w": [
+    "Birds eat grains.",
+    "Rats eat crops but do not spread tungro.",
+    "Golden apple snails eat young rice plants.",
+    null
+   ],
+   "tip": "Tungro = virus + green leafhopper."
+  },
+  {
+   "id": "af017",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "The golden apple snail (kuhol) is a major pest of:",
+   "c": [
+    "Mango flowers",
+    "Coconut fronds",
+    "Young rice seedlings",
+    "Corn ears"
+   ],
+   "a": 2,
+   "r": "Kuhol feed on young rice plants in flooded fields.",
+   "w": [
+    "Mango pests include leafhoppers (hoppers) and fruit flies.",
+    "Coconut pests include the rhinoceros beetle.",
+    null,
+    "Corn pests include the corn borer."
+   ],
+   "tip": "Kuhol → handpick, drain fields, use ducks."
+  },
+  {
+   "id": "af018",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "The safest practice when applying pesticides is to:",
+   "c": [
+    "Store pesticides in food containers",
+    "Spray against the wind",
+    "Eat while spraying",
+    "Wear protective equipment and follow the label"
+   ],
+   "a": 3,
+   "r": "PPE and following label directions reduce exposure.",
+   "w": [
+    "Food containers cause accidental poisoning.",
+    "Spraying against the wind blows chemicals onto you.",
+    "Eating while spraying causes ingestion.",
+    null
+   ],
+   "tip": "Read the label; wear PPE; spray with the wind."
+  },
+  {
+   "id": "af019",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Which animal is a ruminant with a four-compartment stomach?",
+   "c": [
+    "Cattle",
+    "Pig",
+    "Chicken",
+    "Horse"
+   ],
+   "a": 0,
+   "r": "Ruminants (cattle, carabao, goats, sheep) have the rumen, reticulum, omasum and abomasum.",
+   "w": [
+    null,
+    "Pigs are monogastric.",
+    "Chickens have a crop and gizzard.",
+    "Horses are non-ruminant herbivores."
+   ],
+   "tip": "Rumen, reticulum, omasum, abomasum."
+  },
+  {
+   "id": "af020",
+   "t": "Animal science",
+   "d": "average",
+   "q": "The “true stomach” of a ruminant, where enzymes digest food, is the:",
+   "c": [
+    "Rumen",
+    "Abomasum",
+    "Reticulum",
+    "Omasum"
+   ],
+   "a": 1,
+   "r": "The abomasum works like the stomach of monogastric animals.",
+   "w": [
+    "The rumen ferments feed with microbes.",
+    null,
+    "The reticulum traps foreign objects.",
+    "The omasum absorbs water."
+   ],
+   "tip": "Abomasum = true stomach."
+  },
+  {
+   "id": "af021",
+   "t": "Animal science",
+   "d": "average",
+   "q": "The gestation period of a sow (pig) is about:",
+   "c": [
+    "150 days",
+    "21 days",
+    "283 days",
+    "114 days"
+   ],
+   "a": 3,
+   "r": "Pigs gestate about 3 months, 3 weeks and 3 days (~114 days).",
+   "w": [
+    "150 days is about goats.",
+    "21 days is chicken egg incubation.",
+    "283 days is about cattle.",
+    null
+   ],
+   "tip": "Pig 114 days; goat ~150; cow ~283; carabao ~310."
+  },
+  {
+   "id": "af022",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Chicken eggs hatch after an incubation period of about:",
+   "c": [
+    "21 days",
+    "28 days",
+    "14 days",
+    "35 days"
+   ],
+   "a": 0,
+   "r": "Chicken eggs hatch in about 21 days.",
+   "w": [
+    null,
+    "28 days is for ducks.",
+    "14 days is too short.",
+    "35 days is too long."
+   ],
+   "tip": "Chicken 21; duck 28; quail ~17."
+  },
+  {
+   "id": "af023",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Chickens raised mainly for meat are called:",
+   "c": [
+    "Breeders",
+    "Layers",
+    "Broilers",
+    "Bantams"
+   ],
+   "a": 2,
+   "r": "Broilers grow fast and are harvested at about 30–45 days.",
+   "w": [
+    "Breeders produce fertile eggs.",
+    "Layers produce eggs.",
+    null,
+    "Bantams are small ornamental chickens."
+   ],
+   "tip": "Broiler = meat; layer = eggs."
+  },
+  {
+   "id": "af024",
+   "t": "Animal science",
+   "d": "average",
+   "q": "The first milk produced after giving birth, rich in antibodies, is:",
+   "c": [
+    "Skim milk",
+    "Colostrum",
+    "Whey",
+    "Buttermilk"
+   ],
+   "a": 1,
+   "r": "Colostrum gives newborn animals passive immunity.",
+   "w": [
+    "Skim milk has fat removed.",
+    null,
+    "Whey is a cheese by-product.",
+    "Buttermilk is a dairy product."
+   ],
+   "tip": "Feed colostrum within the first hours."
+  },
+  {
+   "id": "af025",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Castration of male pigs not intended for breeding is done mainly to:",
+   "c": [
+    "Make the pig lay eggs",
+    "Increase litter size",
+    "Speed up gestation",
+    "Improve meat quality and reduce aggressiveness"
+   ],
+   "a": 3,
+   "r": "Castration prevents boar taint and makes animals easier to handle.",
+   "w": [
+    "Pigs do not lay eggs.",
+    "It does not affect litter size.",
+    "Males do not gestate.",
+    null
+   ],
+   "tip": "Castration → no boar taint."
+  },
+  {
+   "id": "af026",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Which breed is a native Philippine chicken?",
+   "c": [
+    "Leghorn",
+    "Darag",
+    "Rhode Island Red",
+    "Plymouth Rock"
+   ],
+   "a": 1,
+   "r": "Darag is a native chicken of Panay.",
+   "w": [
+    "Leghorn is from Italy.",
+    null,
+    "Rhode Island Red is from the US.",
+    "Plymouth Rock is from the US."
+   ],
+   "tip": "Native: Darag, Banaba, Paraoakan, Joloano, Bisaya."
+  },
+  {
+   "id": "af027",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Swine fever outbreaks are best prevented on farms through:",
+   "c": [
+    "Allowing visitors in pig pens",
+    "Feeding kitchen leftovers",
+    "Strict biosecurity measures",
+    "Buying pigs without health certificates"
+   ],
+   "a": 2,
+   "r": "Biosecurity (disinfection, restricted entry, quarantine) prevents disease entry.",
+   "w": [
+    "Visitors can carry pathogens.",
+    "Swill feeding can spread African swine fever.",
+    null,
+    "Certificates help ensure healthy stock."
+   ],
+   "tip": "Biosecurity = keep disease out."
+  },
+  {
+   "id": "af028",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "The most commonly farmed fish in Philippine fishponds is:",
+   "c": [
+    "Bangus (milkfish)",
+    "Tuna",
+    "Lapu-lapu (grouper) only",
+    "Salmon"
+   ],
+   "a": 0,
+   "r": "Bangus and tilapia are the major aquaculture fish.",
+   "w": [
+    null,
+    "Tuna is mainly caught at sea.",
+    "Grouper is farmed but in smaller volume.",
+    "Salmon is a cold-water species."
+   ],
+   "tip": "Bangus and tilapia lead Philippine aquaculture."
+  },
+  {
+   "id": "af029",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Raising fish in floating net enclosures in lakes or bays is:",
+   "c": [
+    "Hatchery operation",
+    "Pond culture",
+    "Rice-fish culture",
+    "Fish cage culture"
+   ],
+   "a": 3,
+   "r": "Cages are net enclosures that float in open water.",
+   "w": [
+    "Hatcheries produce fry.",
+    "Pond culture uses earthen ponds.",
+    "Rice-fish culture raises fish in rice paddies.",
+    null
+   ],
+   "tip": "Cage = floating; pen = fixed fence."
+  },
+  {
+   "id": "af030",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "The young of fish, collected or produced to stock ponds, are called:",
+   "c": [
+    "Adults",
+    "Spawners",
+    "Fry and fingerlings",
+    "Larvae of shrimp only"
+   ],
+   "a": 2,
+   "r": "Fry are newly hatched fish; fingerlings are slightly bigger.",
+   "w": [
+    "Adults are mature fish.",
+    "Spawners are breeding adults.",
+    null,
+    "Shrimp larvae are a different stage term."
+   ],
+   "tip": "Egg → larva → fry → fingerling → juvenile → adult."
+  },
+  {
+   "id": "af031",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Low dissolved oxygen in a fishpond is shown when fish:",
+   "c": [
+    "Gasp at the water surface in the early morning",
+    "Swim calmly at the bottom",
+    "Eat more than usual",
+    "Grow faster"
+   ],
+   "a": 0,
+   "r": "Oxygen is lowest at dawn; fish gulp air at the surface.",
+   "w": [
+    null,
+    "Calm bottom swimming is normal.",
+    "Fish eat less when oxygen is low.",
+    "Low oxygen slows growth."
+   ],
+   "tip": "Aerate or change water when fish gasp."
+  },
+  {
+   "id": "af032",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "The Philippine Fisheries Code is:",
+   "c": [
+    "RA 8435",
+    "RA 8550 as amended by RA 10654",
+    "RA 9003",
+    "RA 7586"
+   ],
+   "a": 1,
+   "r": "RA 8550 (1998), amended by RA 10654 (2015), governs fisheries and aquatic resources.",
+   "w": [
+    "RA 8435 is the Agriculture and Fisheries Modernization Act.",
+    null,
+    "RA 9003 is about solid waste.",
+    "RA 7586 is NIPAS."
+   ],
+   "tip": "Fisheries Code = RA 8550 / 10654."
+  },
+  {
+   "id": "af033",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Municipal waters under the Fisheries Code extend how far from the coastline?",
+   "c": [
+    "15 kilometers",
+    "5 kilometers",
+    "50 kilometers",
+    "200 nautical miles"
+   ],
+   "a": 0,
+   "r": "Municipal waters extend 15 km from the shoreline and are reserved mainly for small-scale fishers.",
+   "w": [
+    null,
+    "5 km is too short.",
+    "50 km is too far.",
+    "200 nautical miles is the Exclusive Economic Zone."
+   ],
+   "tip": "Municipal waters = 15 km."
+  },
+  {
+   "id": "af034",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Dynamite fishing is prohibited mainly because it:",
+   "c": [
+    "Catches too few fish",
+    "Destroys coral reefs and kills all marine life in the area",
+    "Is too expensive",
+    "Is too slow"
+   ],
+   "a": 1,
+   "r": "Blast fishing destroys habitats and kills juveniles and non-target species.",
+   "w": [
+    "It catches many fish but destructively.",
+    null,
+    "Cost is not the main reason.",
+    "Speed is not the reason."
+   ],
+   "tip": "Illegal: dynamite, cyanide, fine-mesh nets in municipal waters."
+  },
+  {
+   "id": "af035",
+   "t": "Agricultural engineering",
+   "d": "average",
+   "q": "The hand tractor commonly used in Philippine rice farms for plowing and harrowing is called:",
+   "c": [
+    "Thresher",
+    "Combine harvester",
+    "Kuliglig",
+    "Transplanter"
+   ],
+   "a": 2,
+   "r": "The kuliglig (two-wheel tractor) is widely used for land preparation.",
+   "w": [
+    "A thresher separates grain from straw.",
+    "A combine harvester cuts and threshes.",
+    null,
+    "A transplanter plants seedlings."
+   ],
+   "tip": "Kuliglig = two-wheel hand tractor."
+  },
+  {
+   "id": "af036",
+   "t": "Agricultural engineering",
+   "d": "average",
+   "q": "Drip irrigation is efficient because it:",
+   "c": [
+    "Uses only rainwater",
+    "Floods the entire field",
+    "Sprays water high into the air",
+    "Delivers water directly to plant roots with little waste"
+   ],
+   "a": 3,
+   "r": "Drip irrigation reduces evaporation and runoff.",
+   "w": [
+    "Drip systems can use any clean water source.",
+    "Flooding uses much more water.",
+    "Overhead sprinklers lose water to evaporation.",
+    null
+   ],
+   "tip": "Drip = water-saving, root zone."
+  },
+  {
+   "id": "af037",
+   "t": "Agricultural engineering",
+   "d": "average",
+   "q": "A farm lot measures 100 m by 50 m. What is its area in hectares?",
+   "c": [
+    "0.5 ha",
+    "5 ha",
+    "50 ha",
+    "0.05 ha"
+   ],
+   "a": 0,
+   "r": "100 × 50 = 5,000 m²; 1 ha = 10,000 m², so 0.5 ha.",
+   "w": [
+    null,
+    "This forgets to divide by 10,000 correctly.",
+    "This is far too large.",
+    "This divides by 100,000."
+   ],
+   "tip": "1 hectare = 10,000 m²."
+  },
+  {
+   "id": "af038",
+   "t": "Agricultural engineering",
+   "d": "average",
+   "q": "The machine that separates rice grains from the panicles (straw) is the:",
+   "c": [
+    "Dryer",
+    "Rice mill",
+    "Thresher",
+    "Seeder"
+   ],
+   "a": 2,
+   "r": "Threshing detaches the grain from the straw.",
+   "w": [
+    "A dryer reduces moisture.",
+    "A rice mill removes husk and bran.",
+    null,
+    "A seeder plants seeds."
+   ],
+   "tip": "Harvest → thresh → dry → mill."
+  },
+  {
+   "id": "af039",
+   "t": "Agricultural engineering",
+   "d": "average",
+   "q": "Palay should be dried to a moisture content of about _____ before storage.",
+   "c": [
+    "30%",
+    "14%",
+    "50%",
+    "5%"
+   ],
+   "a": 1,
+   "r": "About 14% moisture prevents mold and spoilage while keeping grain quality.",
+   "w": [
+    "30% is too wet; it will spoil.",
+    null,
+    "50% is freshly harvested level or more.",
+    "5% is overly dry and causes cracking."
+   ],
+   "tip": "Safe storage: ~14% MC."
+  },
+  {
+   "id": "af040",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "The Agriculture and Fisheries Modernization Act (AFMA) is:",
+   "c": [
+    "RA 10068",
+    "RA 8550",
+    "RA 6657",
+    "RA 8435"
+   ],
+   "a": 3,
+   "r": "RA 8435 (1997) aims to modernize agriculture and fisheries.",
+   "w": [
+    "RA 10068 is the Organic Agriculture Act.",
+    "RA 8550 is the Fisheries Code.",
+    "RA 6657 is CARP.",
+    null
+   ],
+   "tip": "AFMA = RA 8435."
+  },
+  {
+   "id": "af041",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "The Organic Agriculture Act of 2010 is:",
+   "c": [
+    "RA 8435",
+    "RA 10068",
+    "RA 9003",
+    "RA 11511"
+   ],
+   "a": 1,
+   "r": "RA 10068 promotes organic agriculture; RA 11511 later amended it.",
+   "w": [
+    "RA 8435 is AFMA.",
+    null,
+    "RA 9003 is about solid waste.",
+    "RA 11511 amended the organic law; it is not the original act."
+   ],
+   "tip": "Organic = RA 10068."
+  },
+  {
+   "id": "af042",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "A farmer's total revenue is ₱80,000 and total cost is ₱55,000. What is the net income?",
+   "c": [
+    "₱80,000",
+    "₱135,000",
+    "₱55,000",
+    "₱25,000"
+   ],
+   "a": 3,
+   "r": "Net income = revenue − cost = 80,000 − 55,000 = ₱25,000.",
+   "w": [
+    "This is the revenue.",
+    "This adds instead of subtracting.",
+    "This is the cost.",
+    null
+   ],
+   "tip": "Net income = TR − TC."
+  },
+  {
+   "id": "af043",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "Return on investment (ROI) for a net income of ₱25,000 on a cost of ₱50,000 is:",
+   "c": [
+    "200%",
+    "25%",
+    "50%",
+    "2%"
+   ],
+   "a": 2,
+   "r": "ROI = 25,000 ÷ 50,000 × 100 = 50%.",
+   "w": [
+    "This inverts the ratio.",
+    "This is the raw figure in thousands.",
+    null,
+    "This forgets to multiply by 100."
+   ],
+   "tip": "ROI = net income ÷ cost × 100."
+  },
+  {
+   "id": "af044",
+   "t": "Agricultural extension",
+   "d": "average",
+   "q": "Agricultural extension work mainly aims to:",
+   "c": [
+    "Bring research-based knowledge and technology to farmers",
+    "Sell farm equipment",
+    "Collect taxes from farmers",
+    "Buy all farm produce"
+   ],
+   "a": 0,
+   "r": "Extension workers educate farmers and help them adopt better practices.",
+   "w": [
+    null,
+    "Selling equipment is business.",
+    "Taxes are collected by the BIR.",
+    "Buying produce is trading."
+   ],
+   "tip": "Extension = education for farmers."
+  },
+  {
+   "id": "af045",
+   "t": "Agricultural extension",
+   "d": "average",
+   "q": "A field where farmers learn by observing and practicing improved methods throughout a cropping season is a:",
+   "c": [
+    "Lecture hall",
+    "Farmer Field School",
+    "Seed store",
+    "Supermarket"
+   ],
+   "a": 1,
+   "r": "Farmer Field Schools use season-long, hands-on learning.",
+   "w": [
+    "Lectures are less participatory.",
+    null,
+    "Seed stores sell inputs.",
+    "Supermarkets sell products."
+   ],
+   "tip": "FFS = learn in the field."
+  },
+  {
+   "id": "af046",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Photosynthesis in crops requires:",
+   "c": [
+    "Light, water and carbon dioxide",
+    "Oxygen and darkness",
+    "Only soil nutrients",
+    "Only water"
+   ],
+   "a": 0,
+   "r": "Plants use light energy to convert CO₂ and water into sugar.",
+   "w": [
+    null,
+    "Darkness stops photosynthesis.",
+    "Nutrients are needed but not the inputs of photosynthesis itself.",
+    "Water alone is not enough."
+   ],
+   "tip": "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂."
+  },
+  {
+   "id": "af047",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Mulching around plants helps to:",
+   "c": [
+    "Remove nutrients",
+    "Increase soil erosion",
+    "Attract pests",
+    "Conserve soil moisture and suppress weeds"
+   ],
+   "a": 3,
+   "r": "Mulch covers soil, reducing evaporation, weeds and erosion.",
+   "w": [
+    "Organic mulch adds nutrients over time.",
+    "Mulch reduces erosion.",
+    "Mulch does not attract pests in general.",
+    null
+   ],
+   "tip": "Mulch = cover the soil."
+  },
+  {
+   "id": "af048",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Contour farming on sloping land helps to:",
+   "c": [
+    "Speed up water flow downhill",
+    "Increase runoff",
+    "Reduce soil erosion",
+    "Remove topsoil"
+   ],
+   "a": 2,
+   "r": "Plowing and planting along contour lines slows water and keeps soil in place.",
+   "w": [
+    "It slows water.",
+    "It reduces runoff.",
+    null,
+    "It conserves topsoil."
+   ],
+   "tip": "SALT (Sloping Agricultural Land Technology) uses contour hedgerows."
+  },
+  {
+   "id": "af049",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Legumes like mungbean improve soil fertility because they:",
+   "c": [
+    "Absorb all nutrients",
+    "Host nitrogen-fixing bacteria in root nodules",
+    "Produce pesticides",
+    "Increase soil acidity greatly"
+   ],
+   "a": 1,
+   "r": "Rhizobium in legume nodules fixes atmospheric nitrogen.",
+   "w": [
+    "They add, not just absorb.",
+    null,
+    "They do not produce pesticides.",
+    "They do not greatly acidify soil."
+   ],
+   "tip": "Legumes = natural nitrogen."
+  },
+  {
+   "id": "af050",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Hydroponics is growing plants:",
+   "c": [
+    "Only in greenhouses with soil",
+    "In very rich soil",
+    "In nutrient solution without soil",
+    "In sand without water"
+   ],
+   "a": 2,
+   "r": "Hydroponics supplies nutrients through water.",
+   "w": [
+    "Soil is not used.",
+    "No soil is used.",
+    null,
+    "Water is essential."
+   ],
+   "tip": "Hydro = water; ponos = work."
+  },
+  {
+   "id": "af051",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Plant spacing in a 1 m × 1 m layout gives how many plants per hectare?",
+   "c": [
+    "10,000",
+    "1,000",
+    "100,000",
+    "100"
+   ],
+   "a": 0,
+   "r": "Each plant uses 1 m²; 10,000 m² ÷ 1 m² = 10,000 plants.",
+   "w": [
+    null,
+    "Too few.",
+    "Too many.",
+    "Far too few."
+   ],
+   "tip": "Plants/ha = 10,000 ÷ (row × hill spacing)."
+  },
+  {
+   "id": "af052",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Coconut is a major Philippine crop. The dried meat of the coconut used to extract oil is:",
+   "c": [
+    "Tuba",
+    "Coir",
+    "Nata de coco",
+    "Copra"
+   ],
+   "a": 3,
+   "r": "Copra is dried coconut kernel processed into coconut oil.",
+   "w": [
+    "Tuba is coconut sap wine.",
+    "Coir is fiber from the husk.",
+    "Nata de coco is fermented coconut water.",
+    null
+   ],
+   "tip": "Copra = oil; coir = fiber."
+  },
+  {
+   "id": "af053",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Flower induction in mango is commonly done by spraying:",
+   "c": [
+    "Lime",
+    "Urea only",
+    "Potassium nitrate",
+    "Salt water"
+   ],
+   "a": 2,
+   "r": "Potassium nitrate spraying induces off-season flowering in carabao mango, a Filipino innovation.",
+   "w": [
+    "Lime corrects soil acidity.",
+    "Urea is a nitrogen fertilizer.",
+    null,
+    "Salt water damages plants."
+   ],
+   "tip": "Mango + KNO₃ = flower induction."
+  },
+  {
+   "id": "af054",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Seed viability can be tested quickly by the:",
+   "c": [
+    "Water salinity test",
+    "Soil pH test",
+    "Leaf color chart",
+    "Rag doll germination test"
+   ],
+   "a": 3,
+   "r": "Seeds are rolled in moist cloth and the percentage that germinate is counted.",
+   "w": [
+    "Salinity tests check water.",
+    "Soil pH is about soil.",
+    "The leaf color chart guides nitrogen application.",
+    null
+   ],
+   "tip": "Germination % = germinated ÷ total × 100."
+  },
+  {
+   "id": "af055",
+   "t": "Crop science",
+   "d": "average",
+   "q": "In a germination test, 85 of 100 seeds sprouted. The germination rate is:",
+   "c": [
+    "85%",
+    "15%",
+    "100%",
+    "8.5%"
+   ],
+   "a": 0,
+   "r": "85 ÷ 100 × 100 = 85%.",
+   "w": [
+    null,
+    "15% is the non-germination rate.",
+    "Not all seeds sprouted.",
+    "This forgets to multiply by 100 properly."
+   ],
+   "tip": "Germination rate = sprouted ÷ total × 100."
+  },
+  {
+   "id": "af056",
+   "t": "Animal science",
+   "d": "average",
+   "q": "The native Philippine water buffalo used for farm work is the:",
+   "c": [
+    "Tamaraw",
+    "Carabao",
+    "Zebu",
+    "Brahman"
+   ],
+   "a": 1,
+   "r": "The carabao is the farmer's work animal.",
+   "w": [
+    "The tamaraw is a wild endangered species in Mindoro.",
+    null,
+    "Zebu are humped cattle.",
+    "Brahman is a cattle breed."
+   ],
+   "tip": "Philippine Carabao Center (RA 7307)."
+  },
+  {
+   "id": "af057",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Artificial insemination in livestock is used mainly to:",
+   "c": [
+    "Prevent all diseases",
+    "Increase feed intake",
+    "Improve genetics using semen from superior sires",
+    "Make animals grow wool"
+   ],
+   "a": 2,
+   "r": "AI spreads superior genetics widely and safely.",
+   "w": [
+    "It reduces some disease risks but does not prevent all.",
+    "It does not affect feed intake.",
+    null,
+    "It does not cause wool growth."
+   ],
+   "tip": "AI = genetic improvement."
+  },
+  {
+   "id": "af058",
+   "t": "Animal science",
+   "d": "average",
+   "q": "A goat breed known for high milk production is the:",
+   "c": [
+    "Saanen",
+    "Boer",
+    "Native goat",
+    "Kalahari Red"
+   ],
+   "a": 0,
+   "r": "Saanen goats are dairy breeds.",
+   "w": [
+    null,
+    "Boer goats are meat breeds.",
+    "Native goats are small, mainly for meat.",
+    "Kalahari Red is a meat breed."
+   ],
+   "tip": "Dairy: Saanen, Anglo-Nubian (dual). Meat: Boer."
+  },
+  {
+   "id": "af059",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Feed conversion ratio (FCR) of 2.0 means:",
+   "c": [
+    "1 kg of feed produces 2 kg of gain",
+    "2 kg of feed produces 1 kg of weight gain",
+    "The animal eats twice a day",
+    "The animal gains 2 kg per day"
+   ],
+   "a": 1,
+   "r": "FCR = feed consumed ÷ weight gained. Lower FCR is more efficient.",
+   "w": [
+    "This is the inverse.",
+    null,
+    "Feeding frequency is not FCR.",
+    "Daily gain is a different measure."
+   ],
+   "tip": "Lower FCR = better efficiency."
+  },
+  {
+   "id": "af060",
+   "t": "Animal science",
+   "d": "average",
+   "q": "A broiler flock ate 900 kg of feed and gained 500 kg total. The FCR is:",
+   "c": [
+    "2.5",
+    "0.56",
+    "400",
+    "1.8"
+   ],
+   "a": 3,
+   "r": "FCR = 900 ÷ 500 = 1.8.",
+   "w": [
+    "This is not the right ratio.",
+    "This divides gain by feed.",
+    "This subtracts.",
+    null
+   ],
+   "tip": "FCR = feed ÷ gain."
+  },
+  {
+   "id": "af061",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Newcastle disease is a viral disease that mainly affects:",
+   "c": [
+    "Fish",
+    "Pigs",
+    "Cattle",
+    "Poultry"
+   ],
+   "a": 3,
+   "r": "Newcastle disease causes respiratory and nervous signs in chickens; vaccination prevents it.",
+   "w": [
+    "Fish have other diseases.",
+    "Pigs have ASF and hog cholera.",
+    "Cattle have foot-and-mouth disease.",
+    null
+   ],
+   "tip": "Chickens: Newcastle, avian flu, coryza."
+  },
+  {
+   "id": "af062",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Deworming livestock regularly helps to:",
+   "c": [
+    "Increase parasites",
+    "Control internal parasites that reduce growth",
+    "Change the animal's breed",
+    "Replace vaccination"
+   ],
+   "a": 1,
+   "r": "Internal parasites steal nutrients and cause poor health.",
+   "w": [
+    "Deworming reduces parasites.",
+    null,
+    "It cannot change breed.",
+    "Vaccination is still needed for diseases."
+   ],
+   "tip": "Deworm on schedule."
+  },
+  {
+   "id": "af063",
+   "t": "Animal science",
+   "d": "average",
+   "q": "The housing system where hens are kept in cages for egg production is the:",
+   "c": [
+    "Deep litter for broilers",
+    "Free-range system",
+    "Cage system",
+    "Pasture system"
+   ],
+   "a": 2,
+   "r": "Cages make egg collection and management easier.",
+   "w": [
+    "Deep litter is commonly used for broilers.",
+    "Free-range lets birds roam.",
+    null,
+    "Pasture is for grazing animals."
+   ],
+   "tip": "Layers often in cages; broilers on litter."
+  },
+  {
+   "id": "af064",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Silage is:",
+   "c": [
+    "Fermented green forage stored for animal feed",
+    "Dried grain for humans",
+    "Manure fertilizer",
+    "A type of pesticide"
+   ],
+   "a": 0,
+   "r": "Silage preserves forage by anaerobic fermentation for use in the dry season.",
+   "w": [
+    null,
+    "Silage is animal feed.",
+    "It is not manure.",
+    "It is not a pesticide."
+   ],
+   "tip": "Silage = fermented forage; hay = dried forage."
+  },
+  {
+   "id": "af065",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Tilapia is popular in aquaculture because it:",
+   "c": [
+    "Eats only live fish",
+    "Lives only in the deep sea",
+    "Cannot be bred in captivity",
+    "Grows fast and tolerates varied conditions"
+   ],
+   "a": 3,
+   "r": "Tilapia is hardy, breeds easily and eats a wide variety of feeds.",
+   "w": [
+    "It is omnivorous.",
+    "Tilapia lives in freshwater and brackish water.",
+    "It breeds easily.",
+    null
+   ],
+   "tip": "Tilapia and bangus = top cultured fish."
+  },
+  {
+   "id": "af066",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Seaweed farming in the Philippines commonly grows:",
+   "c": [
+    "Rice",
+    "Kelp for sushi",
+    "Eucheuma and Kappaphycus (for carrageenan)",
+    "Mangroves"
+   ],
+   "a": 2,
+   "r": "The Philippines is a top producer of carrageenan seaweeds.",
+   "w": [
+    "Rice is not seaweed.",
+    "Kelp is a cold-water seaweed.",
+    null,
+    "Mangroves are trees."
+   ],
+   "tip": "Carrageenan = gelling agent from seaweed."
+  },
+  {
+   "id": "af067",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Fish are preserved with salt and fermented to make:",
+   "c": [
+    "Tinapa",
+    "Bagoong",
+    "Daing only",
+    "Canned sardines"
+   ],
+   "a": 1,
+   "r": "Bagoong is salted, fermented fish or shrimp.",
+   "w": [
+    "Tinapa is smoked.",
+    null,
+    "Daing is split and dried.",
+    "Canned sardines are heat-processed."
+   ],
+   "tip": "Bagoong = fermented; tinapa = smoked."
+  },
+  {
+   "id": "af068",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Closed fishing season is implemented to:",
+   "c": [
+    "Allow fish to spawn and replenish stocks",
+    "Increase catch during spawning",
+    "Raise fish prices",
+    "Allow illegal fishing"
+   ],
+   "a": 0,
+   "r": "Closed seasons protect breeding fish.",
+   "w": [
+    null,
+    "Catching during spawning harms stocks.",
+    "Price is not the aim.",
+    "It restricts fishing."
+   ],
+   "tip": "Sustainable fisheries."
+  },
+  {
+   "id": "af069",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "The government agency that provides crop insurance to farmers is the:",
+   "c": [
+    "GSIS",
+    "Land Bank",
+    "SSS",
+    "Philippine Crop Insurance Corporation (PCIC)"
+   ],
+   "a": 3,
+   "r": "PCIC insures crops, livestock and fisheries against losses.",
+   "w": [
+    "GSIS covers government workers.",
+    "Land Bank provides loans.",
+    "SSS covers private workers.",
+    null
+   ],
+   "tip": "PCIC = crop insurance."
+  },
+  {
+   "id": "af070",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "Rice Tariffication Law (RA 11203) replaced import quotas on rice with:",
+   "c": [
+    "Tariffs",
+    "Total import ban",
+    "Free rice distribution",
+    "Price ceilings only"
+   ],
+   "a": 0,
+   "r": "RA 11203 (2019) allowed rice imports subject to tariffs, with collections funding RCEF.",
+   "w": [
+    null,
+    "Imports are allowed.",
+    "It does not distribute free rice.",
+    "Price ceilings are separate."
+   ],
+   "tip": "RCEF = Rice Competitiveness Enhancement Fund."
+  },
+  {
+   "id": "af071",
+   "t": "Crop science",
+   "d": "average",
+   "q": "The part of the rice plant where grains form is the:",
+   "c": [
+    "Tiller",
+    "Panicle",
+    "Root",
+    "Leaf sheath"
+   ],
+   "a": 1,
+   "r": "The panicle is the flowering head that bears the grains.",
+   "w": [
+    "Tillers are side shoots.",
+    null,
+    "Roots absorb water and nutrients.",
+    "The leaf sheath wraps the stem."
+   ],
+   "tip": "Tillers → panicles → grains."
+  },
+  {
+   "id": "af072",
+   "t": "Crop science",
+   "d": "average",
+   "q": "The Leaf Color Chart (LCC) helps rice farmers decide when to apply:",
+   "c": [
+    "Irrigation",
+    "Pesticides",
+    "Nitrogen fertilizer",
+    "Herbicides"
+   ],
+   "a": 2,
+   "r": "Leaf greenness indicates nitrogen status.",
+   "w": [
+    "Irrigation depends on water levels.",
+    "Pest needs are based on monitoring.",
+    null,
+    "Herbicide use depends on weeds."
+   ],
+   "tip": "LCC = N management."
+  },
+  {
+   "id": "af073",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Alternate wetting and drying (AWD) in rice farming is a technique to:",
+   "c": [
+    "Save irrigation water",
+    "Increase flooding",
+    "Kill all weeds",
+    "Add fertilizer"
+   ],
+   "a": 0,
+   "r": "AWD lets the field dry periodically, saving water without reducing yield much.",
+   "w": [
+    null,
+    "It reduces continuous flooding.",
+    "It does not kill all weeds.",
+    "It is a water management technique."
+   ],
+   "tip": "AWD = water-saving."
+  },
+  {
+   "id": "af074",
+   "t": "Crop science",
+   "d": "average",
+   "q": "A fruit tree propagated by seed may not be true to type because:",
+   "c": [
+    "Seeds copy the parent exactly",
+    "Seeds are always sterile",
+    "Sexual reproduction mixes genes from two parents",
+    "Seeds lack DNA"
+   ],
+   "a": 2,
+   "r": "Seedlings can differ from the parent; asexual methods keep the variety.",
+   "w": [
+    "Seeds do not copy the parent exactly.",
+    "Seeds are generally viable.",
+    null,
+    "Seeds contain DNA."
+   ],
+   "tip": "Clone the variety = asexual propagation."
+  },
+  {
+   "id": "af075",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Pruning fruit trees is done mainly to:",
+   "c": [
+    "Kill the tree",
+    "Remove unwanted branches and improve light and fruiting",
+    "Increase pests",
+    "Stop flowering permanently"
+   ],
+   "a": 1,
+   "r": "Pruning shapes trees, removes diseased parts and improves yield.",
+   "w": [
+    "Proper pruning keeps trees healthy.",
+    null,
+    "Pruning reduces pest hiding places.",
+    "Pruning supports flowering."
+   ],
+   "tip": "Prune dead, diseased and crowded branches."
+  },
+  {
+   "id": "af076",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Vegetables like pechay and mustasa are classified as:",
+   "c": [
+    "Legumes",
+    "Root crops",
+    "Fruit vegetables",
+    "Leafy vegetables"
+   ],
+   "a": 3,
+   "r": "Their edible part is the leaf.",
+   "w": [
+    "Legumes include sitaw and mungbean.",
+    "Root crops include camote and carrots.",
+    "Fruit vegetables include tomato and eggplant.",
+    null
+   ],
+   "tip": "Classify by the edible part."
+  },
+  {
+   "id": "af077",
+   "t": "Crop science",
+   "d": "average",
+   "q": "Hardening off seedlings means:",
+   "c": [
+    "Gradually exposing them to outdoor conditions before transplanting",
+    "Freezing them",
+    "Removing all leaves",
+    "Applying heavy fertilizer"
+   ],
+   "a": 0,
+   "r": "Hardening reduces transplant shock.",
+   "w": [
+    null,
+    "Freezing kills seedlings.",
+    "Leaves are needed.",
+    "Heavy fertilizer can burn seedlings."
+   ],
+   "tip": "Hardening = gradual exposure."
+  },
+  {
+   "id": "af078",
+   "t": "Crop science",
+   "d": "average",
+   "q": "The best time to transplant seedlings is:",
+   "c": [
+    "At midnight with frost",
+    "Noon on a hot sunny day",
+    "During a typhoon",
+    "Late afternoon or on a cloudy day"
+   ],
+   "a": 3,
+   "r": "Cool conditions reduce wilting and transplant shock.",
+   "w": [
+    "Frost damages plants (and is rare in most of the Philippines).",
+    "Midday heat causes wilting.",
+    "Storms damage seedlings.",
+    null
+   ],
+   "tip": "Transplant when cool."
+  },
+  {
+   "id": "af079",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "Weeds reduce crop yield mainly because they:",
+   "c": [
+    "Add nitrogen to soil",
+    "Compete for light, water and nutrients",
+    "Attract only beneficial insects",
+    "Improve soil structure"
+   ],
+   "a": 1,
+   "r": "Weeds compete with crops and can host pests.",
+   "w": [
+    "Most weeds do not add nitrogen.",
+    null,
+    "Weeds can host pests too.",
+    "Weeds are not managed for soil structure."
+   ],
+   "tip": "Control weeds early."
+  },
+  {
+   "id": "af080",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "A plant disease caused by fungi often shows as:",
+   "c": [
+    "Rat damage",
+    "Insect bite holes",
+    "Leaf spots, mildew or rust",
+    "Wind breakage"
+   ],
+   "a": 2,
+   "r": "Fungal diseases commonly cause spots, powdery growth and rusts.",
+   "w": [
+    "Rat damage is chewing.",
+    "Holes are often from insects.",
+    null,
+    "Breakage is physical damage."
+   ],
+   "tip": "Fungi: spots, mildew, rust, rot."
+  },
+  {
+   "id": "af081",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "Fusarium wilt (Panama disease) is a serious disease of:",
+   "c": [
+    "Rice",
+    "Banana",
+    "Corn",
+    "Coconut"
+   ],
+   "a": 1,
+   "r": "Fusarium oxysporum f. sp. cubense, especially TR4, attacks banana (e.g., Cavendish).",
+   "w": [
+    "Rice diseases include blast and tungro.",
+    null,
+    "Corn diseases include downy mildew.",
+    "Coconut diseases include cadang-cadang."
+   ],
+   "tip": "Panama disease = banana."
+  },
+  {
+   "id": "af082",
+   "t": "Crop protection",
+   "d": "average",
+   "q": "Cadang-cadang is a disease of:",
+   "c": [
+    "Coconut",
+    "Banana",
+    "Mango",
+    "Abaca"
+   ],
+   "a": 0,
+   "r": "Cadang-cadang, caused by a viroid, kills coconut palms.",
+   "w": [
+    null,
+    "Banana has Panama disease and bunchy top.",
+    "Mango has anthracnose.",
+    "Abaca has bunchy top and mosaic."
+   ],
+   "tip": "Cadang-cadang = coconut viroid."
+  },
+  {
+   "id": "af083",
+   "t": "Agricultural engineering",
+   "d": "average",
+   "q": "A greenhouse is used to:",
+   "c": [
+    "Dry fish",
+    "Store harvested grain only",
+    "House livestock",
+    "Control temperature, humidity and protect crops"
+   ],
+   "a": 3,
+   "r": "Greenhouses create a controlled environment for growing plants.",
+   "w": [
+    "Fish drying uses racks or dryers.",
+    "Grain storage uses warehouses.",
+    "Livestock use barns or pens.",
+    null
+   ],
+   "tip": "Protected cultivation = greenhouse, net house."
+  },
+  {
+   "id": "af084",
+   "t": "Agricultural engineering",
+   "d": "average",
+   "q": "A small water impounding project (SWIP) helps farmers by:",
+   "c": [
+    "Producing fertilizer",
+    "Draining all farmland",
+    "Storing rainwater for irrigation in the dry season",
+    "Planting trees"
+   ],
+   "a": 2,
+   "r": "SWIPs collect runoff for irrigation and fish culture.",
+   "w": [
+    "They do not make fertilizer.",
+    "Drainage is a different purpose.",
+    null,
+    "They store water, not plant trees."
+   ],
+   "tip": "Rainwater harvesting for the dry season."
+  },
+  {
+   "id": "af085",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "Farmers forming a group to buy inputs and sell produce together typically organize a:",
+   "c": [
+    "Corporation for profit only",
+    "Cooperative",
+    "Sole proprietorship",
+    "Foreign company"
+   ],
+   "a": 1,
+   "r": "Cooperatives pool resources for better prices and services.",
+   "w": [
+    "A profit corporation is owned by shareholders.",
+    null,
+    "A sole proprietorship has one owner.",
+    "Foreign companies are not farmer groups."
+   ],
+   "tip": "Cooperatives registered with CDA (RA 9520)."
+  },
+  {
+   "id": "af086",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "Value adding in agriculture means:",
+   "c": [
+    "Increasing pesticide use",
+    "Selling at the farm gate only",
+    "Processing raw produce into higher-value products",
+    "Reducing quality"
+   ],
+   "a": 2,
+   "r": "Turning cassava into chips or mango into dried mango raises income.",
+   "w": [
+    "Pesticides are not value adding.",
+    "Farm gate selling is raw sale.",
+    null,
+    "Value adding improves value."
+   ],
+   "tip": "Raw → processed = more income."
+  },
+  {
+   "id": "af087",
+   "t": "Agricultural economics",
+   "d": "average",
+   "q": "Middlemen in the agricultural marketing chain often:",
+   "c": [
+    "Produce the crops",
+    "Always raise farm-gate prices",
+    "Eliminate transport costs",
+    "Reduce the share of the final price that farmers receive"
+   ],
+   "a": 3,
+   "r": "Many intermediaries can lower farmers' share; cooperatives and direct marketing help.",
+   "w": [
+    "Farmers produce the crops.",
+    "They do not always raise farm prices.",
+    "Transport costs still exist.",
+    null
+   ],
+   "tip": "Shorter chain = better farmer share."
+  },
+  {
+   "id": "af088",
+   "t": "Agricultural extension",
+   "d": "average",
+   "q": "A demonstration farm is used to:",
+   "c": [
+    "Show farmers the results of improved practices",
+    "Sell land",
+    "Store machinery",
+    "Raise taxes"
+   ],
+   "a": 0,
+   "r": "Seeing results encourages adoption of new technology.",
+   "w": [
+    null,
+    "It is not a land sale.",
+    "It is not for storage.",
+    "It is not for taxes."
+   ],
+   "tip": "Seeing is believing."
+  },
+  {
+   "id": "af089",
+   "t": "Agricultural extension",
+   "d": "average",
+   "q": "The Agricultural Training Institute (ATI) is the DA agency in charge of:",
+   "c": [
+    "Crop insurance",
+    "Training and extension services",
+    "Irrigation construction",
+    "Fish port management"
+   ],
+   "a": 1,
+   "r": "ATI handles extension and training for the Department of Agriculture.",
+   "w": [
+    "Crop insurance is PCIC.",
+    null,
+    "Irrigation is NIA.",
+    "Fish ports are PFDA."
+   ],
+   "tip": "ATI = training; NIA = irrigation; PCIC = insurance."
+  },
+  {
+   "id": "af090",
+   "t": "Agricultural extension",
+   "d": "average",
+   "q": "The agency that builds and manages national irrigation systems is the:",
+   "c": [
+    "BFAR",
+    "PAGASA",
+    "DPWH only",
+    "National Irrigation Administration (NIA)"
+   ],
+   "a": 3,
+   "r": "NIA develops and operates irrigation systems.",
+   "w": [
+    "BFAR handles fisheries.",
+    "PAGASA forecasts weather.",
+    "DPWH builds public works but NIA handles irrigation.",
+    null
+   ],
+   "tip": "NIA = irrigation."
+  },
+  {
+   "id": "af091",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "The government bureau in charge of fisheries and aquatic resources is the:",
+   "c": [
+    "BFAR",
+    "BPI",
+    "BAI",
+    "NFA"
+   ],
+   "a": 0,
+   "r": "The Bureau of Fisheries and Aquatic Resources manages fisheries.",
+   "w": [
+    null,
+    "BPI is for plants.",
+    "BAI is for animals.",
+    "NFA is for food grains."
+   ],
+   "tip": "BFAR fish; BPI plants; BAI animals."
+  },
+  {
+   "id": "af092",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Mangroves are important to fisheries because they:",
+   "c": [
+    "Kill fish larvae",
+    "Produce saltwater",
+    "Serve as nursery grounds for fish and crustaceans",
+    "Prevent fish from breeding"
+   ],
+   "a": 2,
+   "r": "Mangrove roots shelter juvenile fish and crabs.",
+   "w": [
+    "They protect larvae.",
+    "They do not produce saltwater.",
+    null,
+    "They support breeding."
+   ],
+   "tip": "Protect mangroves = protect fish stocks."
+  },
+  {
+   "id": "af093",
+   "t": "Fisheries",
+   "d": "average",
+   "q": "Fish spoil quickly mainly because of:",
+   "c": [
+    "Salt",
+    "Too much ice",
+    "Bacterial action and enzymes at warm temperatures",
+    "Low temperature"
+   ],
+   "a": 2,
+   "r": "Warmth speeds bacterial growth and enzymatic breakdown.",
+   "w": [
+    "Salt preserves fish.",
+    "Ice preserves fish.",
+    null,
+    "Low temperature slows spoilage."
+   ],
+   "tip": "Keep fish cold: 1 part ice to 1 part fish."
+  },
+  {
+   "id": "af094",
+   "t": "Animal science",
+   "d": "average",
+   "q": "The bird used in Philippine balut production is the:",
+   "c": [
+    "Duck (itik)",
+    "Chicken",
+    "Quail",
+    "Turkey"
+   ],
+   "a": 0,
+   "r": "Balut is a fertilized duck egg incubated about 16–18 days.",
+   "w": [
+    null,
+    "Chicken eggs are used for table eggs.",
+    "Quail eggs are eaten boiled.",
+    "Turkey eggs are rare."
+   ],
+   "tip": "Pateros is famous for balut and itik."
+  },
+  {
+   "id": "af095",
+   "t": "Animal science",
+   "d": "average",
+   "q": "Brooding of chicks requires providing:",
+   "c": [
+    "Cold water baths",
+    "Warmth, feed, water and proper ventilation",
+    "Darkness all day",
+    "No feed for one week"
+   ],
+   "a": 1,
+   "r": "Young chicks cannot regulate body temperature well.",
+   "w": [
+    "Cold baths harm chicks.",
+    null,
+    "Light helps chicks find feed.",
+    "Chicks need feed early."
+   ],
+   "tip": "Brooding = artificial mothering."
+  },
+  {
+   "id": "af096",
+   "t": "Safety",
+   "d": "average",
+   "q": "Proper disposal of empty pesticide containers is to:",
+   "c": [
+    "Throw them in rivers",
+    "Use them to store drinking water",
+    "Burn them in the backyard",
+    "Triple-rinse and dispose according to guidelines"
+   ],
+   "a": 3,
+   "r": "Triple rinsing and proper disposal prevent poisoning and pollution.",
+   "w": [
+    "Dumping pollutes waterways.",
+    "Reuse for water causes poisoning.",
+    "Burning releases toxic fumes.",
+    null
+   ],
+   "tip": "Never reuse pesticide containers."
+  },
+  {
+   "id": "af097",
+   "t": "Safety",
+   "d": "average",
+   "q": "Before operating farm machinery, the operator should:",
+   "c": [
+    "Let children operate it",
+    "Remove all safety guards",
+    "Check the machine and wear proper attire",
+    "Wear loose clothing"
+   ],
+   "a": 2,
+   "r": "Pre-operation checks and proper attire prevent accidents.",
+   "w": [
+    "Children should not operate machinery.",
+    "Guards protect against moving parts.",
+    null,
+    "Loose clothing can get caught."
+   ],
+   "tip": "Inspect, protect, operate."
+  },
+  {
+   "id": "af098",
+   "t": "Teaching agri-fishery",
+   "d": "average",
+   "q": "A school garden project where students plan, plant and sell vegetables mainly develops:",
+   "c": [
+    "Only memorization",
+    "Practical skills and entrepreneurship",
+    "Only reading skills",
+    "Competition among teachers"
+   ],
+   "a": 1,
+   "r": "Projects build technical, management and business skills.",
+   "w": [
+    "It goes beyond memorization.",
+    null,
+    "It develops more than reading.",
+    "It is not about teacher competition."
+   ],
+   "tip": "Project-based learning."
+  },
+  {
+   "id": "af099",
+   "t": "Teaching agri-fishery",
+   "d": "average",
+   "q": "The DepEd program that encourages schools to establish vegetable gardens for nutrition is:",
+   "c": [
+    "Gulayan sa Paaralan",
+    "Brigada Eskwela",
+    "Oplan Kalusugan sa DepEd",
+    "Alternative Learning System"
+   ],
+   "a": 0,
+   "r": "Gulayan sa Paaralan promotes school vegetable gardens to support feeding programs.",
+   "w": [
+    null,
+    "Brigada Eskwela is school preparation.",
+    "OK sa DepEd is a health program umbrella.",
+    "ALS is non-formal education."
+   ],
+   "tip": "Gulayan sa Paaralan = school gardens."
+  },
+  {
+   "id": "af100",
+   "t": "Teaching agri-fishery",
+   "d": "average",
+   "q": "Assessing a student's skill in grafting is best done through:",
+   "c": [
+    "Spelling quiz",
+    "True-false test",
+    "Essay on history of grafting",
+    "Performance assessment with a rubric"
+   ],
+   "a": 3,
+   "r": "Skills are best assessed by observing actual performance.",
+   "w": [
+    "Spelling is unrelated.",
+    "True-false tests measure knowledge.",
+    "An essay measures writing, not skill.",
+    null
+   ],
+   "tip": "Skills → performance tasks."
+  }
+ ]
+}
