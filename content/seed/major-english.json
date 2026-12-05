@@ -1,26 +1,2135 @@
 {
-"area":"major-english",
-"lessons":[
-{"id":"L-en1","t":"Language teaching approaches","pts":[
-"The Grammar-Translation Method teaches through grammar rules and translation, often using the mother tongue.",
-"The Direct Method uses only the target language, with demonstration and pictures, and no translation.",
-"The Audio-Lingual Method relies on drills, repetition and habit formation, based on behaviorism.",
-"Communicative Language Teaching focuses on real communication and meaning over form.",
-"Stephen Krashen's input hypothesis says learners acquire language through comprehensible input slightly above their level, called i plus one.",
-"Exam tip: No mother tongue at all means Direct Method. Drills and pattern practice mean Audio-Lingual."
-]}
-],
-"cards":[["Phoneme","Smallest sound unit that changes meaning."],["Morpheme","Smallest unit of meaning."],["i + 1","Krashen: input just above current level."],["Skimming","Reading quickly for the general idea."],["Scanning","Reading quickly for a specific detail."],["Metaphor","Direct comparison without like or as."]],
-"items":[
-{"id":"en001","t":"Linguistics","q":"The smallest unit of sound that can change the meaning of a word is a:","c":["Morpheme","Phoneme","Syllable","Grapheme"],"a":1,"r":"A phoneme is the smallest sound unit that distinguishes meaning, as in /p/ and /b/ in pat and bat.","w":["A morpheme is the smallest unit of meaning, not sound.",null,"A syllable is a larger unit built around a vowel sound.","A grapheme is a written letter or letter group."],"tip":"Phone = sound. Morph = meaning."},
-{"id":"en002","t":"Morphology","q":"How many morphemes are in the word “unhappiness”?","c":["1","2","3","4"],"a":2,"r":"un- (not) + happy (root) + -ness (state of) = 3 morphemes.","w":["The word clearly has parts that carry meaning.","This misses one affix.",null,"There are only three meaningful parts."],"tip":"Count prefix, root and suffix."},
-{"id":"en003","t":"Syntax","q":"“Although it rained, the game continued.” This is a ___ sentence.","c":["Simple","Compound","Complex","Compound-complex"],"a":2,"r":"It has one independent clause and one dependent clause (beginning with although), so it is complex.","w":["A simple sentence has only one clause.","A compound sentence joins two independent clauses.",null,"A compound-complex sentence needs at least two independent clauses."],"tip":"Subordinator such as although, because or when = complex."},
-{"id":"en004","t":"Figures of speech","q":"“The classroom was a zoo after recess.” This is an example of:","c":["Simile","Metaphor","Hyperbole","Personification"],"a":1,"r":"It directly compares the classroom to a zoo without like or as, so it is a metaphor.","w":["A simile uses like or as.",null,"Hyperbole is exaggeration; the main device here is the direct comparison.","Personification gives human traits to non-human things."],"tip":"No like/as = metaphor."},
-{"id":"en005","t":"Literature","q":"“Things Fall Apart” was written by:","c":["Wole Soyinka","Chinua Achebe","Ngũgĩ wa Thiong'o","Nadine Gordimer"],"a":1,"r":"Chinua Achebe of Nigeria wrote Things Fall Apart (1958).","w":["Soyinka is a Nigerian playwright and Nobel laureate.",null,"Ngũgĩ is a Kenyan novelist.","Gordimer is a South African novelist."],"tip":"Achebe = Okonkwo, Things Fall Apart."},
-{"id":"en006","t":"Language teaching","q":"A method that avoids the mother tongue and teaches only through the target language and demonstration is the:","c":["Grammar-Translation Method","Direct Method","Audio-Lingual Method","Silent Way"],"a":1,"r":"The Direct Method uses only the target language, with no translation.","w":["Grammar-Translation relies on the mother tongue.",null,"Audio-Lingual focuses on drills and repetition.","In the Silent Way the teacher talks very little and uses rods and charts."],"tip":"No translation at all = Direct Method."},
-{"id":"en007","t":"Language acquisition","q":"Krashen's “i + 1” refers to:","c":["Comprehensible input slightly above the learner's current level","Grammar drills","Translation exercises","Correcting every error"],"a":0,"r":"Learners acquire language best from input they mostly understand plus a bit more.","w":[null,"Drills are linked with Audio-Lingual teaching.","Translation is linked with Grammar-Translation.","Krashen warned that too much correction raises anxiety (the affective filter)."],"tip":"i = current level, +1 = a little beyond."},
-{"id":"en008","t":"Reading","q":"Skimming is used to:","c":["Find one specific detail","Get the general idea quickly","Memorize a text","Analyze an author's style"],"a":1,"r":"Skimming is fast reading for the main idea.","w":["Finding a specific detail is scanning.",null,"Memorizing needs slow, repeated reading.","Analyzing style needs close reading."],"tip":"Skim = gist. Scan = specific."},
-{"id":"en009","t":"Grammar","q":"If I ___ you, I would apologize right away.","c":["was","were","am","be"],"a":1,"r":"For unreal or hypothetical conditions, use the subjunctive “were” for all subjects.","w":["“Was” is common in speech but not correct for formal hypothetical statements.",null,"“Am” does not fit an unreal past condition.","“Be” is not used in this structure."],"tip":"If I were… I would…"},
-{"id":"en010","t":"Philippine literature","q":"“May Day Eve” was written by:","c":["Nick Joaquin","Jose Garcia Villa","Carlos Bulosan","Paz Marquez-Benitez"],"a":0,"r":"Nick Joaquin wrote May Day Eve, a story about a mirror ritual and memory.","w":[null,"Villa is known for comma poems.","Bulosan wrote America Is in the Heart.","Marquez-Benitez wrote Dead Stars."],"tip":"Joaquin = May Day Eve."}
-]
+ "area": "major-english",
+ "lessons": [
+  {
+   "id": "L-en1",
+   "t": "Language teaching approaches",
+   "pts": [
+    "The Grammar-Translation Method teaches through grammar rules and translation, often using the mother tongue.",
+    "The Direct Method uses only the target language, with demonstration and pictures, and no translation.",
+    "The Audio-Lingual Method relies on drills, repetition and habit formation, based on behaviorism.",
+    "Communicative Language Teaching focuses on real communication and meaning over form.",
+    "Stephen Krashen's input hypothesis says learners acquire language through comprehensible input slightly above their level, called i plus one.",
+    "Exam tip: No mother tongue at all means Direct Method. Drills and pattern practice mean Audio-Lingual."
+   ]
+  }
+ ],
+ "cards": [
+  [
+   "Phoneme",
+   "Smallest sound unit that changes meaning."
+  ],
+  [
+   "Morpheme",
+   "Smallest unit of meaning."
+  ],
+  [
+   "i + 1",
+   "Krashen: input just above current level."
+  ],
+  [
+   "Skimming",
+   "Reading quickly for the general idea."
+  ],
+  [
+   "Scanning",
+   "Reading quickly for a specific detail."
+  ],
+  [
+   "Metaphor",
+   "Direct comparison without like or as."
+  ]
+ ],
+ "items": [
+  {
+   "id": "en001",
+   "t": "Linguistics",
+   "q": "The smallest unit of sound that can change the meaning of a word is a:",
+   "c": [
+    "Morpheme",
+    "Phoneme",
+    "Syllable",
+    "Grapheme"
+   ],
+   "a": 1,
+   "r": "A phoneme is the smallest sound unit that distinguishes meaning, as in /p/ and /b/ in pat and bat.",
+   "w": [
+    "A morpheme is the smallest unit of meaning, not sound.",
+    null,
+    "A syllable is a larger unit built around a vowel sound.",
+    "A grapheme is a written letter or letter group."
+   ],
+   "tip": "Phone = sound. Morph = meaning."
+  },
+  {
+   "id": "en002",
+   "t": "Morphology",
+   "q": "How many morphemes are in the word “unhappiness”?",
+   "c": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "r": "un- (not) + happy (root) + -ness (state of) = 3 morphemes.",
+   "w": [
+    "The word clearly has parts that carry meaning.",
+    "This misses one affix.",
+    null,
+    "There are only three meaningful parts."
+   ],
+   "tip": "Count prefix, root and suffix."
+  },
+  {
+   "id": "en003",
+   "t": "Syntax",
+   "q": "“Although it rained, the game continued.” This is a ___ sentence.",
+   "c": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-complex"
+   ],
+   "a": 2,
+   "r": "It has one independent clause and one dependent clause (beginning with although), so it is complex.",
+   "w": [
+    "A simple sentence has only one clause.",
+    "A compound sentence joins two independent clauses.",
+    null,
+    "A compound-complex sentence needs at least two independent clauses."
+   ],
+   "tip": "Subordinator such as although, because or when = complex."
+  },
+  {
+   "id": "en004",
+   "t": "Figures of speech",
+   "q": "“The classroom was a zoo after recess.” This is an example of:",
+   "c": [
+    "Simile",
+    "Metaphor",
+    "Hyperbole",
+    "Personification"
+   ],
+   "a": 1,
+   "r": "It directly compares the classroom to a zoo without like or as, so it is a metaphor.",
+   "w": [
+    "A simile uses like or as.",
+    null,
+    "Hyperbole is exaggeration; the main device here is the direct comparison.",
+    "Personification gives human traits to non-human things."
+   ],
+   "tip": "No like/as = metaphor."
+  },
+  {
+   "id": "en005",
+   "t": "Literature",
+   "q": "“Things Fall Apart” was written by:",
+   "c": [
+    "Wole Soyinka",
+    "Chinua Achebe",
+    "Ngũgĩ wa Thiong'o",
+    "Nadine Gordimer"
+   ],
+   "a": 1,
+   "r": "Chinua Achebe of Nigeria wrote Things Fall Apart (1958).",
+   "w": [
+    "Soyinka is a Nigerian playwright and Nobel laureate.",
+    null,
+    "Ngũgĩ is a Kenyan novelist.",
+    "Gordimer is a South African novelist."
+   ],
+   "tip": "Achebe = Okonkwo, Things Fall Apart."
+  },
+  {
+   "id": "en006",
+   "t": "Language teaching",
+   "q": "A method that avoids the mother tongue and teaches only through the target language and demonstration is the:",
+   "c": [
+    "Grammar-Translation Method",
+    "Direct Method",
+    "Audio-Lingual Method",
+    "Silent Way"
+   ],
+   "a": 1,
+   "r": "The Direct Method uses only the target language, with no translation.",
+   "w": [
+    "Grammar-Translation relies on the mother tongue.",
+    null,
+    "Audio-Lingual focuses on drills and repetition.",
+    "In the Silent Way the teacher talks very little and uses rods and charts."
+   ],
+   "tip": "No translation at all = Direct Method."
+  },
+  {
+   "id": "en007",
+   "t": "Language acquisition",
+   "q": "Krashen's “i + 1” refers to:",
+   "c": [
+    "Comprehensible input slightly above the learner's current level",
+    "Grammar drills",
+    "Translation exercises",
+    "Correcting every error"
+   ],
+   "a": 0,
+   "r": "Learners acquire language best from input they mostly understand plus a bit more.",
+   "w": [
+    null,
+    "Drills are linked with Audio-Lingual teaching.",
+    "Translation is linked with Grammar-Translation.",
+    "Krashen warned that too much correction raises anxiety (the affective filter)."
+   ],
+   "tip": "i = current level, +1 = a little beyond."
+  },
+  {
+   "id": "en008",
+   "t": "Reading",
+   "q": "Skimming is used to:",
+   "c": [
+    "Find one specific detail",
+    "Get the general idea quickly",
+    "Memorize a text",
+    "Analyze an author's style"
+   ],
+   "a": 1,
+   "r": "Skimming is fast reading for the main idea.",
+   "w": [
+    "Finding a specific detail is scanning.",
+    null,
+    "Memorizing needs slow, repeated reading.",
+    "Analyzing style needs close reading."
+   ],
+   "tip": "Skim = gist. Scan = specific."
+  },
+  {
+   "id": "en009",
+   "t": "Grammar",
+   "q": "If I ___ you, I would apologize right away.",
+   "c": [
+    "was",
+    "were",
+    "am",
+    "be"
+   ],
+   "a": 1,
+   "r": "For unreal or hypothetical conditions, use the subjunctive “were” for all subjects.",
+   "w": [
+    "“Was” is common in speech but not correct for formal hypothetical statements.",
+    null,
+    "“Am” does not fit an unreal past condition.",
+    "“Be” is not used in this structure."
+   ],
+   "tip": "If I were… I would…"
+  },
+  {
+   "id": "en010",
+   "t": "Philippine literature",
+   "q": "“May Day Eve” was written by:",
+   "c": [
+    "Nick Joaquin",
+    "Jose Garcia Villa",
+    "Carlos Bulosan",
+    "Paz Marquez-Benitez"
+   ],
+   "a": 0,
+   "r": "Nick Joaquin wrote May Day Eve, a story about a mirror ritual and memory.",
+   "w": [
+    null,
+    "Villa is known for comma poems.",
+    "Bulosan wrote America Is in the Heart.",
+    "Marquez-Benitez wrote Dead Stars."
+   ],
+   "tip": "Joaquin = May Day Eve."
+  },
+  {
+   "id": "en011",
+   "t": "Phonology",
+   "d": "average",
+   "q": "Which pair of words is a minimal pair?",
+   "c": [
+    "book – look at",
+    "cat – cats",
+    "sit – sitting",
+    "ship – sheep"
+   ],
+   "a": 3,
+   "r": "A minimal pair differs in only one sound in the same position: /ɪ/ in ship versus /iː/ in sheep.",
+   "w": [
+    "These are not two single words of equal structure.",
+    "Cat and cats differ by an added morpheme (plural -s), not by swapping one sound.",
+    "Sitting adds a whole syllable (-ing), so the words differ by more than one sound.",
+    null
+   ],
+   "tip": "Minimal pair = same word except ONE sound (ship/sheep, pat/bat)."
+  },
+  {
+   "id": "en012",
+   "t": "Phonology",
+   "d": "average",
+   "q": "The final sound in the word “wanted” is pronounced as:",
+   "c": [
+    "/t/",
+    "/d/",
+    "/s/",
+    "/ɪd/"
+   ],
+   "a": 3,
+   "r": "After a /t/ or /d/ sound, the past tense -ed is pronounced as an extra syllable /ɪd/: want-ed.",
+   "w": [
+    "/t/ is used after voiceless sounds other than /t/, as in “walked.”",
+    "/d/ is used after voiced sounds other than /d/, as in “played.”",
+    "/s/ is never a pronunciation of the -ed ending.",
+    null
+   ],
+   "tip": "-ed rule: /ɪd/ after t or d; /t/ after voiceless; /d/ after voiced."
+  },
+  {
+   "id": "en013",
+   "t": "Morphology",
+   "d": "easy",
+   "q": "In the word “teacher,” the suffix -er is a:",
+   "c": [
+    "Derivational morpheme",
+    "Free morpheme",
+    "Inflectional morpheme",
+    "Bound root"
+   ],
+   "a": 0,
+   "r": "-er changes the verb “teach” into a noun “teacher,” so it derives a new word of a different class.",
+   "w": [
+    null,
+    "A free morpheme can stand alone; -er cannot.",
+    "Inflectional morphemes only add grammatical information (like -s or -ed) without changing word class.",
+    "-er is an affix, not a root."
+   ],
+   "tip": "Changes word class or meaning = derivational. Adds tense/number = inflectional."
+  },
+  {
+   "id": "en014",
+   "t": "Morphology",
+   "d": "average",
+   "q": "Which word is formed by blending?",
+   "c": [
+    "Babysit",
+    "Laser",
+    "Bus",
+    "Brunch"
+   ],
+   "a": 3,
+   "r": "Brunch blends parts of two words: breakfast + lunch.",
+   "w": [
+    "Babysit is a back-formation/compound, not a blend of word parts.",
+    "Laser is an acronym (light amplification by stimulated emission of radiation).",
+    "Bus is a clipping of omnibus.",
+    null
+   ],
+   "tip": "Blend = parts of two words fused (smog, brunch, motel)."
+  },
+  {
+   "id": "en015",
+   "t": "Syntax",
+   "d": "average",
+   "q": "“The students who passed the exam were awarded.” The underlined part “who passed the exam” is a/an:",
+   "c": [
+    "Adverb clause",
+    "Noun clause",
+    "Adjective clause",
+    "Independent clause"
+   ],
+   "a": 2,
+   "r": "“Who passed the exam” describes the noun “students,” so it is an adjective (relative) clause.",
+   "w": [
+    "An adverb clause modifies a verb, adjective or adverb and answers how, when, why.",
+    "A noun clause acts as a subject, object or complement.",
+    null,
+    "It cannot stand alone as a sentence."
+   ],
+   "tip": "Clauses starting with who, which, that after a noun = adjective clause."
+  },
+  {
+   "id": "en016",
+   "t": "Syntax",
+   "d": "average",
+   "q": "Which sentence is compound-complex?",
+   "c": [
+    "Because I studied, I passed, and my parents celebrated.",
+    "I studied hard, and I passed.",
+    "When I studied, I passed.",
+    "I studied and passed."
+   ],
+   "a": 0,
+   "r": "It has two independent clauses (I passed; my parents celebrated) and one dependent clause (Because I studied).",
+   "w": [
+    null,
+    "Two independent clauses only = compound.",
+    "One dependent + one independent = complex.",
+    "One clause with a compound verb = simple."
+   ],
+   "tip": "Compound-complex = at least 2 independent + at least 1 dependent clause."
+  },
+  {
+   "id": "en017",
+   "t": "Grammar",
+   "d": "easy",
+   "q": "Neither the principal nor the teachers ___ attending the seminar.",
+   "c": [
+    "is",
+    "was",
+    "are",
+    "has been"
+   ],
+   "a": 2,
+   "r": "With neither…nor, the verb agrees with the nearer subject, “teachers,” which is plural.",
+   "w": [
+    "“Is” would agree with “principal,” but the nearer subject is plural.",
+    "“Was” is singular and past.",
+    null,
+    "“Has been” is singular."
+   ],
+   "tip": "Either/or, neither/nor: the verb agrees with the subject closest to it."
+  },
+  {
+   "id": "en018",
+   "t": "Grammar",
+   "d": "average",
+   "q": "Choose the correct sentence.",
+   "c": [
+    "Each of the boys have a book.",
+    "Each of the boys were having a book.",
+    "Each of the boys are having a book.",
+    "Each of the boys has a book."
+   ],
+   "a": 3,
+   "r": "“Each” is the subject and is always singular, so it takes “has.”",
+   "w": [
+    "“Have” is plural; the subject is “each,” not “boys.”",
+    "“Were” is plural.",
+    "“Are” is plural and the progressive is wrong for possession.",
+    null
+   ],
+   "tip": "Each, every, either, neither, everyone = singular verb."
+  },
+  {
+   "id": "en019",
+   "t": "Grammar",
+   "d": "average",
+   "q": "By the time the guests arrive, we ___ the decorations.",
+   "c": [
+    "will have finished",
+    "finished",
+    "finish",
+    "have finished"
+   ],
+   "a": 0,
+   "r": "An action completed before a future point in time uses the future perfect: will have finished.",
+   "w": [
+    null,
+    "Simple past refers to the past, not the future.",
+    "Simple present does not show completion before a future time.",
+    "Present perfect links past to now, not to a future deadline."
+   ],
+   "tip": "“By the time + future” → future perfect (will have + past participle)."
+  },
+  {
+   "id": "en020",
+   "t": "Grammar",
+   "d": "average",
+   "q": "Which sentence is in the passive voice?",
+   "c": [
+    "The teacher checked the papers.",
+    "The teacher is checking the papers.",
+    "The papers were checked by the teacher.",
+    "The teacher has checked the papers."
+   ],
+   "a": 2,
+   "r": "The receiver of the action (papers) is the subject, and the verb is be + past participle.",
+   "w": [
+    "The doer is the subject, so it is active.",
+    "Active voice, progressive aspect.",
+    null,
+    "Active voice, perfect aspect."
+   ],
+   "tip": "Passive = form of BE + past participle, receiver as subject."
+  },
+  {
+   "id": "en021",
+   "t": "Grammar",
+   "d": "difficult",
+   "q": "Identify the error: “Walking along the beach, the sunset looked beautiful.”",
+   "c": [
+    "Wrong verb tense",
+    "Pronoun-antecedent disagreement",
+    "Faulty parallelism",
+    "Dangling modifier"
+   ],
+   "a": 3,
+   "r": "The sunset was not walking. The phrase has no logical subject to modify, so it dangles.",
+   "w": [
+    "The tense “looked” is fine.",
+    "There is no pronoun in the sentence.",
+    "There is no list or series to make parallel.",
+    null
+   ],
+   "tip": "An -ing opening phrase must describe the subject right after the comma."
+  },
+  {
+   "id": "en022",
+   "t": "Grammar",
+   "d": "average",
+   "q": "Which sentence shows correct parallel structure?",
+   "c": [
+    "She likes reading, writing, and swimming.",
+    "She likes reading, to write, and swims.",
+    "She likes to read, writing, and to swim.",
+    "She likes reading, write, and swimming."
+   ],
+   "a": 0,
+   "r": "All three items use the same -ing form.",
+   "w": [
+    null,
+    "Mixes gerund, infinitive and verb.",
+    "Mixes infinitive and gerund.",
+    "Mixes gerund and base verb."
+   ],
+   "tip": "Items in a series must share the same grammatical form."
+  },
+  {
+   "id": "en023",
+   "t": "Semantics",
+   "d": "average",
+   "q": "The relationship between “flower” and “rose” is:",
+   "c": [
+    "Synonymy",
+    "Antonymy",
+    "Homonymy",
+    "Hyponymy"
+   ],
+   "a": 3,
+   "r": "A rose is a kind of flower: rose is a hyponym of the superordinate term flower.",
+   "w": [
+    "Synonyms have the same meaning.",
+    "Antonyms have opposite meanings.",
+    "Homonyms share a form but have unrelated meanings.",
+    null
+   ],
+   "tip": "“Is a kind of” = hyponymy."
+  },
+  {
+   "id": "en024",
+   "t": "Semantics",
+   "d": "average",
+   "q": "“Bank” (of a river) and “bank” (financial institution) are examples of:",
+   "c": [
+    "Hyponyms",
+    "Synonyms",
+    "Homonyms",
+    "Antonyms"
+   ],
+   "a": 2,
+   "r": "They are spelled and pronounced the same but have unrelated meanings.",
+   "w": [
+    "Hyponyms show a kind-of relationship.",
+    "Synonyms are different words with the same meaning.",
+    null,
+    "Antonyms are opposites."
+   ],
+   "tip": "Same form, unrelated meanings = homonyms."
+  },
+  {
+   "id": "en025",
+   "t": "Pragmatics",
+   "d": "difficult",
+   "q": "A student says, “It's cold in here,” hoping the teacher will close the window. This is an example of a/an:",
+   "c": [
+    "Locutionary act only",
+    "Phatic expression",
+    "Direct speech act",
+    "Indirect speech act"
+   ],
+   "a": 3,
+   "r": "The sentence is a statement in form, but its intended function is a request, which makes it indirect.",
+   "w": [
+    "The locution is only the literal utterance; the item asks about the intended act.",
+    "Phatic talk maintains social contact, like small talk.",
+    "A direct request would be “Please close the window.”",
+    null
+   ],
+   "tip": "Form ≠ function (statement used as a request) = indirect speech act."
+  },
+  {
+   "id": "en026",
+   "t": "Sociolinguistics",
+   "d": "average",
+   "q": "Switching between English and Filipino within one conversation is called:",
+   "c": [
+    "Pidgin",
+    "Code-switching",
+    "Diglossia",
+    "Creole"
+   ],
+   "a": 1,
+   "r": "Code-switching is alternating between two languages or varieties in the same conversation.",
+   "w": [
+    "A pidgin is a simplified contact language with no native speakers.",
+    null,
+    "Diglossia is a community using two varieties for different social functions.",
+    "A creole is a pidgin that has become a native language."
+   ],
+   "tip": "Taglish in one conversation = code-switching."
+  },
+  {
+   "id": "en027",
+   "t": "Sociolinguistics",
+   "d": "average",
+   "q": "A pidgin that becomes the mother tongue of a community is called a:",
+   "c": [
+    "Dialect",
+    "Register",
+    "Creole",
+    "Lingua franca"
+   ],
+   "a": 2,
+   "r": "When children acquire a pidgin as their first language, it develops into a creole, like Chavacano.",
+   "w": [
+    "A dialect is a regional or social variety of one language.",
+    "A register is language used for a particular situation or field.",
+    null,
+    "A lingua franca is any shared language used between groups."
+   ],
+   "tip": "Pidgin + native speakers = creole (Chavacano)."
+  },
+  {
+   "id": "en028",
+   "t": "Literature",
+   "d": "average",
+   "q": "Who wrote “The Raven”?",
+   "c": [
+    "Edgar Allan Poe",
+    "Walt Whitman",
+    "Robert Frost",
+    "Emily Dickinson"
+   ],
+   "a": 0,
+   "r": "Edgar Allan Poe wrote the narrative poem “The Raven” (1845).",
+   "w": [
+    null,
+    "Whitman wrote “Leaves of Grass.”",
+    "Frost wrote “The Road Not Taken.”",
+    "Dickinson wrote “Because I could not stop for Death.”"
+   ],
+   "tip": "Poe = gothic, “Nevermore,” “The Tell-Tale Heart.”"
+  },
+  {
+   "id": "en029",
+   "t": "Literature",
+   "d": "average",
+   "q": "Which epic is from ancient Mesopotamia?",
+   "c": [
+    "The Iliad",
+    "The Ramayana",
+    "Beowulf",
+    "The Epic of Gilgamesh"
+   ],
+   "a": 3,
+   "r": "The Epic of Gilgamesh is from ancient Mesopotamia and is among the oldest surviving literary works.",
+   "w": [
+    "The Iliad is Greek, attributed to Homer.",
+    "The Ramayana is from India.",
+    "Beowulf is Old English (Anglo-Saxon).",
+    null
+   ],
+   "tip": "Gilgamesh = Mesopotamia; Ramayana/Mahabharata = India; Iliad/Odyssey = Greece."
+  },
+  {
+   "id": "en030",
+   "t": "Literature",
+   "d": "easy",
+   "q": "A 14-line poem in iambic pentameter is a:",
+   "c": [
+    "Haiku",
+    "Ode",
+    "Sonnet",
+    "Elegy"
+   ],
+   "a": 2,
+   "r": "A sonnet has 14 lines, traditionally in iambic pentameter.",
+   "w": [
+    "A haiku has 3 lines (5-7-5 syllables).",
+    "An ode is a formal lyric praising a subject; it has no fixed 14-line form.",
+    null,
+    "An elegy is a poem mourning the dead."
+   ],
+   "tip": "14 lines = sonnet (Petrarchan 8+6; Shakespearean 4+4+4+2)."
+  },
+  {
+   "id": "en031",
+   "t": "Literature",
+   "d": "average",
+   "q": "“Noli Me Tangere” was originally written in:",
+   "c": [
+    "Spanish",
+    "English",
+    "Tagalog",
+    "Latin"
+   ],
+   "a": 0,
+   "r": "Rizal wrote the novel in Spanish; it was published in Berlin in 1887.",
+   "w": [
+    null,
+    "English versions are later translations.",
+    "Tagalog versions are later translations.",
+    "Only the title is Latin (“Touch me not”)."
+   ],
+   "tip": "Noli (1887, Berlin) and Fili (1891, Ghent): both in Spanish."
+  },
+  {
+   "id": "en032",
+   "t": "Philippine literature",
+   "d": "average",
+   "q": "Who wrote “Dead Stars,” considered one of the first Filipino short stories in English?",
+   "c": [
+    "Nick Joaquin",
+    "Paz Marquez-Benitez",
+    "Jose Garcia Villa",
+    "Manuel Arguilla"
+   ],
+   "a": 1,
+   "r": "Paz Marquez-Benitez published “Dead Stars” in 1925.",
+   "w": [
+    "Nick Joaquin wrote “May Day Eve.”",
+    null,
+    "Villa is known for poetry like “Doveglion” and comma poems.",
+    "Arguilla wrote “How My Brother Leon Brought Home a Wife.”"
+   ],
+   "tip": "Dead Stars (1925) = Paz Marquez-Benitez."
+  },
+  {
+   "id": "en033",
+   "t": "Philippine literature",
+   "d": "average",
+   "q": "“How My Brother Leon Brought Home a Wife” was written by:",
+   "c": [
+    "Manuel Arguilla",
+    "Carlos Bulosan",
+    "N.V.M. Gonzalez",
+    "Bienvenido Santos"
+   ],
+   "a": 0,
+   "r": "Manuel Arguilla wrote it; it won first prize in the Commonwealth Literary Contest of 1940.",
+   "w": [
+    null,
+    "Bulosan wrote “America Is in the Heart.”",
+    "Gonzalez wrote “Children of the Ash-Covered Loam.”",
+    "Santos wrote “You Lovely People.”"
+   ],
+   "tip": "Leon, Maria and Baldo on the cart = Arguilla."
+  },
+  {
+   "id": "en034",
+   "t": "Literary devices",
+   "d": "easy",
+   "q": "“The wind whispered through the trees.” This is an example of:",
+   "c": [
+    "Simile",
+    "Personification",
+    "Hyperbole",
+    "Metonymy"
+   ],
+   "a": 1,
+   "r": "Whispering is a human action given to the wind.",
+   "w": [
+    "A simile uses like or as.",
+    null,
+    "Hyperbole is deliberate exaggeration.",
+    "Metonymy replaces a thing with something closely associated with it."
+   ],
+   "tip": "Human action given to a non-human thing = personification."
+  },
+  {
+   "id": "en035",
+   "t": "Literary devices",
+   "d": "average",
+   "q": "“The pen is mightier than the sword.” The words pen and sword are examples of:",
+   "c": [
+    "Apostrophe",
+    "Synecdoche",
+    "Metonymy",
+    "Oxymoron"
+   ],
+   "a": 2,
+   "r": "Pen stands for writing and sword for military force: things replaced by closely associated objects.",
+   "w": [
+    "Apostrophe addresses an absent person or thing.",
+    "Synecdoche uses a part for the whole (“all hands on deck”).",
+    null,
+    "An oxymoron joins contradictory words (“deafening silence”)."
+   ],
+   "tip": "Associated object stands for the idea = metonymy; part for whole = synecdoche."
+  },
+  {
+   "id": "en036",
+   "t": "Literary devices",
+   "d": "average",
+   "q": "“Jumbo shrimp” and “bittersweet” are examples of:",
+   "c": [
+    "Paradox",
+    "Pun",
+    "Irony",
+    "Oxymoron"
+   ],
+   "a": 3,
+   "r": "An oxymoron puts two contradictory words side by side.",
+   "w": [
+    "A paradox is a whole statement that seems contradictory but holds a truth.",
+    "A pun plays on multiple meanings of a word.",
+    "Irony is a contrast between expectation and reality.",
+    null
+   ],
+   "tip": "Two contradictory WORDS = oxymoron; contradictory STATEMENT = paradox."
+  },
+  {
+   "id": "en037",
+   "t": "Literature",
+   "d": "average",
+   "q": "Literary criticism that studies a text by itself, focusing on form, structure and language, is:",
+   "c": [
+    "Formalism",
+    "Marxist criticism",
+    "Reader-response",
+    "Historical criticism"
+   ],
+   "a": 0,
+   "r": "Formalism (New Criticism) does a close reading of the text itself, apart from author and history.",
+   "w": [
+    null,
+    "Marxist criticism looks at class and economic power.",
+    "Reader-response focuses on the reader's experience.",
+    "Historical criticism uses the period's context."
+   ],
+   "tip": "“Text alone, close reading” = Formalism/New Criticism."
+  },
+  {
+   "id": "en038",
+   "t": "Literature",
+   "d": "average",
+   "q": "Which approach would analyze a story by looking at how women are portrayed?",
+   "c": [
+    "Biographical criticism",
+    "Archetypal criticism",
+    "Feminist criticism",
+    "Formalism"
+   ],
+   "a": 2,
+   "r": "Feminist criticism examines gender roles and how women are represented.",
+   "w": [
+    "Biographical criticism uses the author's life.",
+    "Archetypal criticism looks for universal patterns and symbols.",
+    null,
+    "Formalism ignores social context."
+   ],
+   "tip": "Gender and portrayal of women = feminist criticism."
+  },
+  {
+   "id": "en039",
+   "t": "Literature",
+   "d": "average",
+   "q": "The hero's journey, the wise old man and the trickster are studied in which approach?",
+   "c": [
+    "Marxist criticism",
+    "Archetypal (mythological) criticism",
+    "Deconstruction",
+    "Formalism"
+   ],
+   "a": 1,
+   "r": "Archetypal criticism, drawing on Jung and Frye, finds recurring patterns and character types across myths and stories.",
+   "w": [
+    "Marxist criticism looks at class struggle.",
+    null,
+    "Deconstruction questions stable meanings in a text.",
+    "Formalism focuses on structure and language."
+   ],
+   "tip": "Universal patterns and symbols = archetypal."
+  },
+  {
+   "id": "en040",
+   "t": "Literature",
+   "d": "average",
+   "q": "Who wrote “Romeo and Juliet”?",
+   "c": [
+    "Christopher Marlowe",
+    "John Milton",
+    "Ben Jonson",
+    "William Shakespeare"
+   ],
+   "a": 3,
+   "r": "William Shakespeare wrote the tragedy around 1595.",
+   "w": [
+    "Marlowe wrote “Doctor Faustus.”",
+    "Milton wrote “Paradise Lost.”",
+    "Jonson wrote “Volpone.”",
+    null
+   ],
+   "tip": "Star-crossed lovers of Verona = Shakespeare."
+  },
+  {
+   "id": "en041",
+   "t": "Language teaching",
+   "d": "average",
+   "q": "Total Physical Response (TPR), where learners act out commands, was developed by:",
+   "c": [
+    "Caleb Gattegno",
+    "James Asher",
+    "Georgi Lozanov",
+    "Charles Curran"
+   ],
+   "a": 1,
+   "r": "James Asher developed TPR, linking language to physical movement.",
+   "w": [
+    "Gattegno developed the Silent Way (Cuisenaire rods).",
+    null,
+    "Lozanov developed Suggestopedia (relaxation, music).",
+    "Curran developed Community Language Learning (counseling-learning)."
+   ],
+   "tip": "TPR = Asher; Silent Way = Gattegno; Suggestopedia = Lozanov; CLL = Curran."
+  },
+  {
+   "id": "en042",
+   "t": "Language teaching",
+   "d": "average",
+   "q": "A method where the teacher speaks very little and uses colored rods to elicit language is the:",
+   "c": [
+    "Natural Approach",
+    "Direct Method",
+    "Audio-Lingual Method",
+    "Silent Way"
+   ],
+   "a": 3,
+   "r": "In the Silent Way (Gattegno), the teacher stays mostly silent so learners produce the language, using Cuisenaire rods and color charts.",
+   "w": [
+    "The Natural Approach (Krashen and Terrell) focuses on comprehensible input.",
+    "The Direct Method uses lots of teacher talk in the target language.",
+    "Audio-Lingual uses teacher-led drills and repetition.",
+    null
+   ],
+   "tip": "Colored rods + quiet teacher = Silent Way."
+  },
+  {
+   "id": "en043",
+   "t": "Language teaching",
+   "d": "average",
+   "q": "Lessons built around completing a meaningful task, such as planning a trip, follow:",
+   "c": [
+    "Audio-Lingual Method",
+    "Grammar-Translation Method",
+    "Task-Based Language Teaching",
+    "Suggestopedia"
+   ],
+   "a": 2,
+   "r": "Task-Based Language Teaching organizes learning around real-world tasks where language is used to get something done.",
+   "w": [
+    "Audio-Lingual centers on drills and habit formation.",
+    "Grammar-Translation centers on rules and translating texts.",
+    null,
+    "Suggestopedia centers on relaxation and music to lower anxiety."
+   ],
+   "tip": "Real-world task drives the lesson = TBLT."
+  },
+  {
+   "id": "en044",
+   "t": "Language acquisition",
+   "d": "average",
+   "q": "Krashen's Affective Filter Hypothesis states that learning is blocked when learners:",
+   "c": [
+    "Are anxious or unmotivated",
+    "Receive too much input",
+    "Study grammar rules",
+    "Use their first language"
+   ],
+   "a": 0,
+   "r": "High anxiety, low motivation and low self-confidence raise the affective filter and block comprehensible input.",
+   "w": [
+    null,
+    "Krashen argues for more comprehensible input, not less.",
+    "Grammar study relates to the Monitor Hypothesis, not the filter.",
+    "First-language use is not what the filter hypothesis describes."
+   ],
+   "tip": "Affective filter = emotions; lower anxiety, raise motivation."
+  },
+  {
+   "id": "en045",
+   "t": "Language acquisition",
+   "d": "average",
+   "q": "Chomsky proposed that humans are born with an innate ability for language called the:",
+   "c": [
+    "Zone of Proximal Development",
+    "Language Acquisition Device",
+    "Affective Filter",
+    "Critical Period Hypothesis"
+   ],
+   "a": 1,
+   "r": "Chomsky's Language Acquisition Device (LAD) is the inborn capacity that lets children acquire language.",
+   "w": [
+    "ZPD is Vygotsky's concept about learning with support.",
+    null,
+    "The affective filter is Krashen's concept about emotions.",
+    "The critical period hypothesis is Lenneberg's idea about an age window."
+   ],
+   "tip": "Innate language ability = Chomsky's LAD (Universal Grammar)."
+  },
+  {
+   "id": "en046",
+   "t": "Language acquisition",
+   "d": "average",
+   "q": "The idea that there is an ideal age window for acquiring a language, after which it becomes harder, is the:",
+   "c": [
+    "Critical Period Hypothesis",
+    "Input Hypothesis",
+    "Interaction Hypothesis",
+    "Output Hypothesis"
+   ],
+   "a": 0,
+   "r": "Lenneberg's Critical Period Hypothesis says language is acquired most naturally before puberty.",
+   "w": [
+    null,
+    "The Input Hypothesis (Krashen) is about comprehensible input.",
+    "The Interaction Hypothesis (Long) is about negotiating meaning.",
+    "The Output Hypothesis (Swain) is about producing language."
+   ],
+   "tip": "Age window for language = Critical Period (Lenneberg)."
+  },
+  {
+   "id": "en047",
+   "t": "Language acquisition",
+   "d": "difficult",
+   "q": "A learner says “I goed to school.” This error shows:",
+   "c": [
+    "Code-switching",
+    "Interference from the first language",
+    "Fossilization",
+    "Overgeneralization of a rule"
+   ],
+   "a": 3,
+   "r": "The learner applied the regular -ed past rule to an irregular verb, which is overgeneralization.",
+   "w": [
+    "Code-switching is alternating languages.",
+    "L1 interference comes from first-language patterns, not from an English rule.",
+    "Fossilization is an error that stays permanently despite instruction.",
+    null
+   ],
+   "tip": "Regular rule on irregular word (goed, mouses) = overgeneralization."
+  },
+  {
+   "id": "en048",
+   "t": "Reading",
+   "d": "easy",
+   "q": "Reading a text quickly to find a specific piece of information, like a date, is:",
+   "c": [
+    "Intensive reading",
+    "Skimming",
+    "Scanning",
+    "Extensive reading"
+   ],
+   "a": 2,
+   "r": "Scanning looks quickly for a specific detail.",
+   "w": [
+    "Intensive reading is slow, detailed study of a short text.",
+    "Skimming is for the general idea.",
+    null,
+    "Extensive reading is reading a lot for pleasure and fluency."
+   ],
+   "tip": "Specific detail = scan; main idea = skim."
+  },
+  {
+   "id": "en049",
+   "t": "Reading",
+   "d": "average",
+   "q": "A reading model where meaning is built mainly from the reader's background knowledge and predictions is:",
+   "c": [
+    "Bottom-up",
+    "Top-down",
+    "Interactive",
+    "Phonics-based"
+   ],
+   "a": 1,
+   "r": "Top-down reading starts from the reader's schema and predictions, then checks them against the text.",
+   "w": [
+    "Bottom-up starts from letters and words, building up to meaning.",
+    null,
+    "Interactive combines top-down and bottom-up.",
+    "Phonics is a decoding approach, which is bottom-up."
+   ],
+   "tip": "Schema and prediction first = top-down; letters first = bottom-up; both = interactive."
+  },
+  {
+   "id": "en050",
+   "t": "Reading",
+   "d": "average",
+   "q": "Activating what students already know before reading uses:",
+   "c": [
+    "Readability formulas",
+    "Behaviorism",
+    "Schema theory",
+    "Phonemic awareness"
+   ],
+   "a": 2,
+   "r": "Schema theory holds that understanding depends on connecting new information to existing knowledge structures.",
+   "w": [
+    "Readability formulas measure text difficulty.",
+    "Behaviorism explains learning by stimulus, response and reinforcement.",
+    null,
+    "Phonemic awareness is hearing and manipulating sounds."
+   ],
+   "tip": "Prior knowledge = schema; use KWL and anticipation guides."
+  },
+  {
+   "id": "en051",
+   "t": "Reading",
+   "d": "average",
+   "q": "In the KWL strategy, the letters stand for:",
+   "c": [
+    "Know, Want to know, Learned",
+    "Key words, Writing, Listening",
+    "Knowledge, Wonder, Look back",
+    "Know, Write, Link"
+   ],
+   "a": 0,
+   "r": "KWL asks what students Know, what they Want to know, and what they Learned.",
+   "w": [
+    null,
+    "These are not the KWL steps.",
+    "These are not the KWL steps.",
+    "These are not the KWL steps."
+   ],
+   "tip": "KWL (Donna Ogle): Know → Want → Learned."
+  },
+  {
+   "id": "en052",
+   "t": "Reading",
+   "d": "average",
+   "q": "A reader who can decode words but cannot understand what was read has difficulty with:",
+   "c": [
+    "Phonemic awareness",
+    "Phonics",
+    "Fluency",
+    "Comprehension"
+   ],
+   "a": 3,
+   "r": "Decoding is in place; the missing skill is making meaning, which is comprehension.",
+   "w": [
+    "Phonemic awareness is hearing sounds in spoken words.",
+    "Phonics is decoding, which the reader can already do.",
+    "Fluency is reading with speed, accuracy and expression.",
+    null
+   ],
+   "tip": "Can read the words but doesn't get it = comprehension problem."
+  },
+  {
+   "id": "en053",
+   "t": "Writing",
+   "d": "average",
+   "q": "The process approach to writing emphasizes:",
+   "c": [
+    "Copying model essays",
+    "A single error-free final copy",
+    "Drafting, revising and editing over several stages",
+    "Grammar drills before writing"
+   ],
+   "a": 2,
+   "r": "The process approach treats writing as stages: prewriting, drafting, revising, editing and publishing.",
+   "w": [
+    "Copying models is a controlled-writing technique.",
+    "Focusing only on the final product is the product approach.",
+    null,
+    "Drills before writing are not the core of the process approach."
+   ],
+   "tip": "Process = prewrite → draft → revise → edit → publish."
+  },
+  {
+   "id": "en054",
+   "t": "Writing",
+   "d": "easy",
+   "q": "The sentence that states the main idea of a paragraph is the:",
+   "c": [
+    "Transitional sentence",
+    "Supporting sentence",
+    "Concluding sentence",
+    "Topic sentence"
+   ],
+   "a": 3,
+   "r": "The topic sentence states the paragraph's main idea.",
+   "w": [
+    "Transitional sentences link ideas or paragraphs.",
+    "Supporting sentences give details and examples.",
+    "The concluding sentence wraps up the paragraph.",
+    null
+   ],
+   "tip": "Main idea of a paragraph = topic sentence."
+  },
+  {
+   "id": "en055",
+   "t": "Writing",
+   "d": "average",
+   "q": "An essay that tries to convince readers to accept a position is:",
+   "c": [
+    "Persuasive",
+    "Narrative",
+    "Descriptive",
+    "Expository"
+   ],
+   "a": 0,
+   "r": "Persuasive (argumentative) writing aims to convince with reasons and evidence.",
+   "w": [
+    null,
+    "Narrative writing tells a story.",
+    "Descriptive writing creates a picture with sensory details.",
+    "Expository writing explains or informs."
+   ],
+   "tip": "Convince = persuasive; inform = expository; story = narrative; picture = descriptive."
+  },
+  {
+   "id": "en056",
+   "t": "Writing",
+   "d": "average",
+   "q": "Using another writer's words or ideas without giving credit is:",
+   "c": [
+    "Paraphrasing",
+    "Plagiarism",
+    "Summarizing",
+    "Citing"
+   ],
+   "a": 1,
+   "r": "Plagiarism is presenting someone else's work as your own.",
+   "w": [
+    "Paraphrasing restates ideas in your own words, still with credit.",
+    null,
+    "Summarizing condenses main points, still with credit.",
+    "Citing is giving credit, the opposite of plagiarism."
+   ],
+   "tip": "Words or ideas without credit = plagiarism, even if paraphrased."
+  },
+  {
+   "id": "en057",
+   "t": "Speech",
+   "d": "average",
+   "q": "A speech delivered with little or no preparation is:",
+   "c": [
+    "Manuscript",
+    "Extemporaneous",
+    "Impromptu",
+    "Memorized"
+   ],
+   "a": 2,
+   "r": "An impromptu speech is given on the spot without preparation.",
+   "w": [
+    "Manuscript speech is read word for word.",
+    "Extemporaneous is prepared and outlined, then delivered with notes.",
+    null,
+    "Memorized speech is recited from memory."
+   ],
+   "tip": "No prep = impromptu; prepared outline = extemporaneous."
+  },
+  {
+   "id": "en058",
+   "t": "Speech",
+   "d": "average",
+   "q": "The rise and fall of the voice when speaking is called:",
+   "c": [
+    "Intonation",
+    "Stress",
+    "Juncture",
+    "Articulation"
+   ],
+   "a": 0,
+   "r": "Intonation is the pattern of pitch changes across an utterance.",
+   "w": [
+    null,
+    "Stress is the emphasis on a syllable or word.",
+    "Juncture is the pause or boundary between sounds or words.",
+    "Articulation is how clearly sounds are produced."
+   ],
+   "tip": "Pitch pattern = intonation; emphasis = stress; pause = juncture."
+  },
+  {
+   "id": "en059",
+   "t": "Speech",
+   "d": "average",
+   "q": "Changing the stress in “REcord” (noun) to “reCORD” (verb) shows that stress can:",
+   "c": [
+    "Change the spelling",
+    "Change a word's meaning or class",
+    "Add a syllable",
+    "Change the vowel letters"
+   ],
+   "a": 1,
+   "r": "In English, shifting stress can change a word's grammatical class and meaning.",
+   "w": [
+    "The spelling stays the same.",
+    null,
+    "The number of syllables stays the same.",
+    "The letters stay the same."
+   ],
+   "tip": "Noun = stress first (PREsent); verb = stress second (preSENT)."
+  },
+  {
+   "id": "en060",
+   "t": "Language assessment",
+   "d": "average",
+   "q": "A test that measures how well students achieved the objectives of a course is a/an:",
+   "c": [
+    "Diagnostic test",
+    "Aptitude test",
+    "Placement test",
+    "Achievement test"
+   ],
+   "a": 3,
+   "r": "Achievement tests measure what was learned in a course or unit.",
+   "w": [
+    "Diagnostic tests identify specific strengths and weaknesses.",
+    "Aptitude tests predict ability to learn a language.",
+    "Placement tests assign students to a level.",
+    null
+   ],
+   "tip": "Learned in the course = achievement; future ability = aptitude."
+  },
+  {
+   "id": "en061",
+   "t": "Language assessment",
+   "d": "average",
+   "q": "A test where students fill in every nth deleted word of a passage is a:",
+   "c": [
+    "True-false test",
+    "Dictation",
+    "Matching test",
+    "Cloze test"
+   ],
+   "a": 3,
+   "r": "A cloze test deletes words at regular intervals for learners to restore.",
+   "w": [
+    "True-false asks whether statements are correct.",
+    "Dictation has learners write what they hear.",
+    "Matching pairs items from two columns.",
+    null
+   ],
+   "tip": "Every nth word deleted = cloze."
+  },
+  {
+   "id": "en062",
+   "t": "Language assessment",
+   "d": "average",
+   "q": "Scoring an essay as a whole impression rather than by separate criteria uses a/an:",
+   "c": [
+    "Analytic rubric",
+    "Holistic rubric",
+    "Checklist",
+    "Answer key"
+   ],
+   "a": 1,
+   "r": "A holistic rubric gives one overall score based on the total impression.",
+   "w": [
+    "An analytic rubric scores separate criteria like content and organization.",
+    null,
+    "A checklist only marks whether features are present.",
+    "An answer key is for objective items."
+   ],
+   "tip": "One overall score = holistic; separate criteria = analytic."
+  },
+  {
+   "id": "en063",
+   "t": "Grammar",
+   "d": "average",
+   "q": "Choose the correct pronoun: “Between you and ___, the plan won't work.”",
+   "c": [
+    "myself",
+    "I",
+    "me",
+    "mine"
+   ],
+   "a": 2,
+   "r": "“Between” is a preposition, so it takes the object pronoun “me.”",
+   "w": [
+    "“Myself” is reflexive and needs a matching subject.",
+    "“I” is a subject pronoun.",
+    null,
+    "“Mine” is possessive."
+   ],
+   "tip": "After a preposition, use the object form: between you and ME."
+  },
+  {
+   "id": "en064",
+   "t": "Grammar",
+   "d": "average",
+   "q": "Which sentence uses the subjunctive correctly?",
+   "c": [
+    "The teacher requires that every student submit the essay.",
+    "The teacher requires that every student submits the essay.",
+    "The teacher requires that every student submitted the essay.",
+    "The teacher requires that every student will submit the essay."
+   ],
+   "a": 0,
+   "r": "After verbs of demand or requirement, the subjunctive uses the base form: submit.",
+   "w": [
+    null,
+    "“Submits” is indicative, not subjunctive.",
+    "“Submitted” is past tense.",
+    "“Will submit” is future indicative."
+   ],
+   "tip": "Require/insist/demand that + base verb (that he GO, that she BE)."
+  },
+  {
+   "id": "en065",
+   "t": "Grammar",
+   "d": "average",
+   "q": "Which word is a coordinating conjunction?",
+   "c": [
+    "unless",
+    "although",
+    "because",
+    "yet"
+   ],
+   "a": 3,
+   "r": "Yet is one of the FANBOYS coordinating conjunctions.",
+   "w": [
+    "Unless is subordinating.",
+    "Although is subordinating.",
+    "Because is subordinating.",
+    null
+   ],
+   "tip": "FANBOYS: for, and, nor, but, or, yet, so."
+  },
+  {
+   "id": "en066",
+   "t": "Vocabulary",
+   "d": "average",
+   "q": "“The speaker's remarks were TERSE.” TERSE most nearly means:",
+   "c": [
+    "Rude and offensive",
+    "Long and detailed",
+    "Brief and to the point",
+    "Unclear"
+   ],
+   "a": 2,
+   "r": "Terse means using few words; brief and direct.",
+   "w": [
+    "Terse speech can sound curt, but the word means brief.",
+    "That is the opposite of terse.",
+    null,
+    "Terse does not mean unclear."
+   ],
+   "tip": "Terse = concise; verbose = wordy."
+  },
+  {
+   "id": "en067",
+   "t": "Vocabulary",
+   "d": "average",
+   "q": "Which word is the antonym of “benevolent”?",
+   "c": [
+    "Generous",
+    "Malevolent",
+    "Kind",
+    "Charitable"
+   ],
+   "a": 1,
+   "r": "Benevolent means well-meaning and kind; malevolent means wishing harm.",
+   "w": [
+    "Generous is close in meaning to benevolent.",
+    null,
+    "Kind is a synonym.",
+    "Charitable is a synonym."
+   ],
+   "tip": "bene = good; male = bad."
+  },
+  {
+   "id": "en068",
+   "t": "Literature",
+   "d": "average",
+   "q": "“Things Fall Apart” and “No Longer at Ease” belong to which literature?",
+   "c": [
+    "African",
+    "Latin American",
+    "South Asian",
+    "Southeast Asian"
+   ],
+   "a": 0,
+   "r": "Both are novels by Nigerian writer Chinua Achebe.",
+   "w": [
+    null,
+    "Latin American examples are García Márquez and Borges.",
+    "South Asian examples are Tagore and Narayan.",
+    "Southeast Asian examples are Rizal and Pramoedya."
+   ],
+   "tip": "Achebe (Nigeria) = Afro-Asian literature, African."
+  },
+  {
+   "id": "en069",
+   "t": "Literature",
+   "d": "average",
+   "q": "Gabriel García Márquez is best known for which style?",
+   "c": [
+    "Imagism",
+    "Romanticism",
+    "Naturalism",
+    "Magical realism"
+   ],
+   "a": 3,
+   "r": "García Márquez's “One Hundred Years of Solitude” is a classic of magical realism.",
+   "w": [
+    "Imagism is associated with Pound and H.D.",
+    "Romanticism is associated with Wordsworth and Keats.",
+    "Naturalism is associated with Zola and Crane.",
+    null
+   ],
+   "tip": "Magical realism = García Márquez (Colombia)."
+  },
+  {
+   "id": "en070",
+   "t": "Literature",
+   "d": "average",
+   "q": "Rabindranath Tagore, the first non-European Nobel laureate in Literature, is from:",
+   "c": [
+    "India",
+    "China",
+    "Japan",
+    "Indonesia"
+   ],
+   "a": 0,
+   "r": "Tagore of India won the 1913 Nobel Prize for “Gitanjali.”",
+   "w": [
+    null,
+    "Chinese laureates came much later (Mo Yan, 2012).",
+    "Kawabata of Japan won in 1968.",
+    "No Indonesian writer has won it."
+   ],
+   "tip": "Gitanjali (1913) = Tagore, India."
+  },
+  {
+   "id": "en071",
+   "t": "Literature",
+   "d": "average",
+   "q": "Which literary period is associated with Wordsworth, Coleridge and an emphasis on nature and emotion?",
+   "c": [
+    "Victorian",
+    "Romantic",
+    "Neoclassical",
+    "Modernist"
+   ],
+   "a": 1,
+   "r": "The Romantic period (late 18th to mid-19th century) valued nature, emotion and imagination; “Lyrical Ballads” (1798) launched it in England.",
+   "w": [
+    "Victorian writers include Dickens and Tennyson.",
+    null,
+    "Neoclassical writers include Pope and Swift, who valued reason and order.",
+    "Modernists include Joyce, Woolf and Eliot."
+   ],
+   "tip": "Nature + emotion + Lyrical Ballads = Romantic."
+  },
+  {
+   "id": "en072",
+   "t": "Literature",
+   "d": "average",
+   "q": "“The Waste Land” is a major work of:",
+   "c": [
+    "Robert Browning",
+    "W.B. Yeats",
+    "T.S. Eliot",
+    "John Keats"
+   ],
+   "a": 2,
+   "r": "T.S. Eliot published “The Waste Land” in 1922, a landmark of Modernist poetry.",
+   "w": [
+    "Browning wrote “My Last Duchess.”",
+    "Yeats wrote “The Second Coming.”",
+    null,
+    "Keats wrote “Ode on a Grecian Urn.”"
+   ],
+   "tip": "The Waste Land (1922) = T.S. Eliot, Modernism."
+  },
+  {
+   "id": "en073",
+   "t": "Literature",
+   "d": "average",
+   "q": "A poem in which a single speaker talks to a silent listener, revealing character, is a:",
+   "c": [
+    "Dramatic monologue",
+    "Ballad",
+    "Elegy",
+    "Limerick"
+   ],
+   "a": 0,
+   "r": "A dramatic monologue, like Browning's “My Last Duchess,” reveals the speaker through what they say to a silent listener.",
+   "w": [
+    null,
+    "A ballad is a narrative song-like poem.",
+    "An elegy mourns the dead.",
+    "A limerick is a humorous five-line poem."
+   ],
+   "tip": "One speaker + silent listener = dramatic monologue."
+  },
+  {
+   "id": "en074",
+   "t": "Literature",
+   "d": "easy",
+   "q": "The turning point or highest point of tension in a story is the:",
+   "c": [
+    "Falling action",
+    "Exposition",
+    "Climax",
+    "Resolution"
+   ],
+   "a": 2,
+   "r": "The climax is the peak of conflict where the outcome turns.",
+   "w": [
+    "Falling action follows the climax.",
+    "Exposition introduces characters and setting.",
+    null,
+    "Resolution ties up the story."
+   ],
+   "tip": "Freytag's pyramid: exposition → rising action → climax → falling action → resolution."
+  },
+  {
+   "id": "en075",
+   "t": "Literature",
+   "d": "average",
+   "q": "A character who does not change throughout the story is a:",
+   "c": [
+    "Dynamic character",
+    "Static character",
+    "Round character",
+    "Foil"
+   ],
+   "a": 1,
+   "r": "A static character stays essentially the same from beginning to end.",
+   "w": [
+    "A dynamic character undergoes significant change.",
+    null,
+    "A round character is complex and fully developed; this is about depth, not change.",
+    "A foil contrasts with another character to highlight traits."
+   ],
+   "tip": "Static = no change; dynamic = changes; flat/round = depth."
+  },
+  {
+   "id": "en076",
+   "t": "Literature",
+   "d": "average",
+   "q": "A story told using “I” by a character in the story uses which point of view?",
+   "c": [
+    "Third person omniscient",
+    "Second person",
+    "Third person limited",
+    "First person"
+   ],
+   "a": 3,
+   "r": "First-person narration uses “I” from a character inside the story.",
+   "w": [
+    "Third person omniscient knows all characters' thoughts.",
+    "Second person uses “you.”",
+    "Third person limited uses he/she with one character's thoughts.",
+    null
+   ],
+   "tip": "I = first; you = second; he/she = third."
+  },
+  {
+   "id": "en077",
+   "t": "Literature",
+   "d": "average",
+   "q": "When the audience knows something a character does not, the irony is:",
+   "c": [
+    "Dramatic irony",
+    "Verbal irony",
+    "Situational irony",
+    "Cosmic irony"
+   ],
+   "a": 0,
+   "r": "Dramatic irony happens when the audience has knowledge the character lacks, as when we know Juliet is alive and Romeo does not.",
+   "w": [
+    null,
+    "Verbal irony is saying the opposite of what is meant.",
+    "Situational irony is when events turn out opposite to what is expected.",
+    "Cosmic irony suggests fate or the gods toying with people."
+   ],
+   "tip": "Audience knows more than the character = dramatic irony."
+  },
+  {
+   "id": "en078",
+   "t": "Philippine literature",
+   "d": "average",
+   "q": "Who wrote “America Is in the Heart”?",
+   "c": [
+    "Nick Joaquin",
+    "Jose Garcia Villa",
+    "F. Sionil Jose",
+    "Carlos Bulosan"
+   ],
+   "a": 3,
+   "r": "Carlos Bulosan wrote this semi-autobiographical account of Filipino migrant workers in the U.S. (1946).",
+   "w": [
+    "Nick Joaquin wrote “The Woman Who Had Two Navels.”",
+    "Villa is known mainly for poetry.",
+    "F. Sionil Jose wrote the Rosales Saga.",
+    null
+   ],
+   "tip": "Filipino migrant life in America = Bulosan."
+  },
+  {
+   "id": "en079",
+   "t": "Philippine literature",
+   "d": "average",
+   "q": "The Rosales Saga, which includes “Po-on” and “Mass,” was written by:",
+   "c": [
+    "N.V.M. Gonzalez",
+    "F. Sionil Jose",
+    "Bienvenido Santos",
+    "Edith Tiempo"
+   ],
+   "a": 1,
+   "r": "F. Sionil Jose wrote the five-novel Rosales Saga about Philippine society across generations.",
+   "w": [
+    "Gonzalez wrote about Mindoro rural life.",
+    null,
+    "Santos wrote about Filipino expatriates (“You Lovely People”).",
+    "Edith Tiempo is a poet and novelist (“His Native Coast”)."
+   ],
+   "tip": "Rosales Saga = F. Sionil Jose."
+  },
+  {
+   "id": "en080",
+   "t": "Philippine literature",
+   "d": "average",
+   "q": "“The Woman Who Had Two Navels” is a novel by:",
+   "c": [
+    "Gilda Cordero-Fernando",
+    "Kerima Polotan",
+    "Nick Joaquin",
+    "Estrella Alfon"
+   ],
+   "a": 2,
+   "r": "Nick Joaquin wrote this novel (1961), exploring Filipino identity and its Spanish past.",
+   "w": [
+    "Cordero-Fernando wrote short stories like “People in the War.”",
+    "Polotan wrote “The Hand of the Enemy.”",
+    null,
+    "Alfon wrote “Magnificence.”"
+   ],
+   "tip": "Joaquin = Spanish-colonial past, “May Day Eve,” Two Navels."
+  },
+  {
+   "id": "en081",
+   "t": "Research",
+   "d": "average",
+   "q": "A research design that describes a situation as it exists, without manipulating variables, is:",
+   "c": [
+    "Experimental",
+    "Descriptive",
+    "Quasi-experimental",
+    "Action research"
+   ],
+   "a": 1,
+   "r": "Descriptive research describes existing conditions, often with surveys or observation.",
+   "w": [
+    "Experimental research manipulates a variable with random assignment.",
+    null,
+    "Quasi-experimental manipulates a variable without random assignment.",
+    "Action research solves a problem in the researcher's own setting."
+   ],
+   "tip": "Describe what IS = descriptive; manipulate a variable = experimental."
+  },
+  {
+   "id": "en082",
+   "t": "Research",
+   "d": "average",
+   "q": "In “The effect of reading aloud on vocabulary scores,” reading aloud is the:",
+   "c": [
+    "Independent variable",
+    "Dependent variable",
+    "Control variable",
+    "Extraneous variable"
+   ],
+   "a": 0,
+   "r": "Reading aloud is the factor manipulated to see its effect, so it is the independent variable.",
+   "w": [
+    null,
+    "Vocabulary scores are the dependent variable, the outcome measured.",
+    "Control variables are kept constant.",
+    "Extraneous variables are unwanted influences."
+   ],
+   "tip": "Cause = independent; effect being measured = dependent."
+  },
+  {
+   "id": "en083",
+   "t": "Research",
+   "d": "average",
+   "q": "Which citation style is commonly used in education and the social sciences?",
+   "c": [
+    "IEEE",
+    "MLA",
+    "Chicago (notes)",
+    "APA"
+   ],
+   "a": 3,
+   "r": "APA (American Psychological Association) style is standard in education, psychology and the social sciences.",
+   "w": [
+    "IEEE is used in engineering.",
+    "MLA is common in literature and the humanities.",
+    "Chicago notes are common in history.",
+    null
+   ],
+   "tip": "Education/social science = APA; literature = MLA."
+  },
+  {
+   "id": "en084",
+   "t": "Campus journalism",
+   "d": "average",
+   "q": "The opening of a news story that gives the most important facts is the:",
+   "c": [
+    "Byline",
+    "Headline",
+    "Lead",
+    "Dateline"
+   ],
+   "a": 2,
+   "r": "The lead (lede) is the first paragraph, usually answering who, what, when, where, why and how.",
+   "w": [
+    "The byline names the writer.",
+    "The headline is the title above the story.",
+    null,
+    "The dateline gives the place and date of the story."
+   ],
+   "tip": "First paragraph with the 5Ws and H = lead."
+  },
+  {
+   "id": "en085",
+   "t": "Campus journalism",
+   "d": "average",
+   "q": "News writing that arranges facts from most important to least important follows the:",
+   "c": [
+    "Chronological order",
+    "Inverted pyramid",
+    "Hourglass structure",
+    "Narrative arc"
+   ],
+   "a": 1,
+   "r": "The inverted pyramid puts the most important information first so editors can cut from the bottom.",
+   "w": [
+    "Chronological order follows time sequence.",
+    null,
+    "The hourglass starts with key facts, then turns to a chronological account.",
+    "A narrative arc builds to a climax."
+   ],
+   "tip": "Most important first = inverted pyramid."
+  },
+  {
+   "id": "en086",
+   "t": "Campus journalism",
+   "d": "average",
+   "q": "The law that protects campus journalism in the Philippines is:",
+   "c": [
+    "Republic Act 10533",
+    "Republic Act 7836",
+    "Republic Act 7079",
+    "Republic Act 4670"
+   ],
+   "a": 2,
+   "r": "RA 7079, the Campus Journalism Act of 1991, promotes and protects campus journalism.",
+   "w": [
+    "RA 10533 is the Enhanced Basic Education Act (K to 12).",
+    "RA 7836 is the Philippine Teachers Professionalization Act.",
+    null,
+    "RA 4670 is the Magna Carta for Public School Teachers."
+   ],
+   "tip": "Campus Journalism Act = RA 7079 (1991)."
+  },
+  {
+   "id": "en087",
+   "t": "Technical writing",
+   "d": "average",
+   "q": "A business letter where all parts begin at the left margin uses the:",
+   "c": [
+    "Indented style",
+    "Modified block style",
+    "Semi-block style",
+    "Full block style"
+   ],
+   "a": 3,
+   "r": "In full block style every part, including date and closing, is flush left.",
+   "w": [
+    "Indented style indents paragraphs and some parts.",
+    "Modified block puts the date and closing near the center.",
+    "Semi-block is modified block with indented paragraphs.",
+    null
+   ],
+   "tip": "Everything at the left margin = full block."
+  },
+  {
+   "id": "en088",
+   "t": "Technical writing",
+   "d": "average",
+   "q": "The main goal of technical writing is to be:",
+   "c": [
+    "Clear, accurate and concise",
+    "Creative and figurative",
+    "Persuasive and emotional",
+    "Long and detailed"
+   ],
+   "a": 0,
+   "r": "Technical writing communicates information clearly and precisely so readers can understand or act on it.",
+   "w": [
+    null,
+    "Figurative language belongs to creative writing.",
+    "Emotional appeal belongs to persuasive writing.",
+    "Length is not a goal; conciseness is."
+   ],
+   "tip": "Technical = clear, accurate, concise, objective."
+  },
+  {
+   "id": "en089",
+   "t": "Grammar",
+   "d": "average",
+   "q": "Which sentence uses the correct form?",
+   "c": [
+    "She is one of the students who is always early.",
+    "She is one of the students who are always early.",
+    "She is one of the student who are always early.",
+    "She is one of the student who is always early."
+   ],
+   "a": 1,
+   "r": "“Who” refers to “students” (plural), so the verb is “are.”",
+   "w": [
+    "“Who” refers to the plural “students,” not to “she.”",
+    null,
+    "“One of the” needs a plural noun: students.",
+    "Both the noun and verb are wrong."
+   ],
+   "tip": "“One of the ___ who” → plural noun, plural verb."
+  },
+  {
+   "id": "en090",
+   "t": "Grammar",
+   "d": "average",
+   "q": "Which sentence correctly uses an apostrophe?",
+   "c": [
+    "The children toy's are in the box.",
+    "The childrens' toys are in the box.",
+    "The childrens toys are in the box.",
+    "The children's toys are in the box."
+   ],
+   "a": 3,
+   "r": "Children is already plural, so add 's for possession: children's.",
+   "w": [
+    "The apostrophe is misplaced on the plural “toys.”",
+    "Childrens is not a word; the apostrophe goes before s.",
+    "The possessive needs an apostrophe.",
+    null
+   ],
+   "tip": "Irregular plural (children, men) + 's for possession."
+  },
+  {
+   "id": "en091",
+   "t": "Syntax",
+   "d": "average",
+   "q": "“To err is human.” The phrase “To err” functions as the:",
+   "c": [
+    "Subject",
+    "Predicate",
+    "Object",
+    "Adverb"
+   ],
+   "a": 0,
+   "r": "The infinitive phrase “To err” is the subject of the verb “is.”",
+   "w": [
+    null,
+    "The predicate is “is human.”",
+    "There is no object in this sentence.",
+    "It does not modify a verb."
+   ],
+   "tip": "Infinitive at the start before the verb = subject."
+  },
+  {
+   "id": "en092",
+   "t": "Semantics",
+   "d": "average",
+   "q": "The emotional or cultural meaning associated with a word, beyond its dictionary meaning, is its:",
+   "c": [
+    "Etymology",
+    "Denotation",
+    "Connotation",
+    "Morphology"
+   ],
+   "a": 2,
+   "r": "Connotation is the associated or emotional meaning; for example, “home” suggests warmth.",
+   "w": [
+    "Etymology is a word's origin.",
+    "Denotation is the literal dictionary meaning.",
+    null,
+    "Morphology is word structure."
+   ],
+   "tip": "Dictionary meaning = denotation; feeling/association = connotation."
+  },
+  {
+   "id": "en093",
+   "t": "Language teaching",
+   "d": "average",
+   "q": "In a PPP lesson, the stages are:",
+   "c": [
+    "Preview, Predict, Prove",
+    "Planning, Performing, Polishing",
+    "Presentation, Practice, Production",
+    "Prepare, Present, Publish"
+   ],
+   "a": 2,
+   "r": "PPP moves from teacher Presentation, to controlled Practice, to freer Production.",
+   "w": [
+    "These are not the PPP stages.",
+    "These are not the PPP stages.",
+    null,
+    "These are not the PPP stages."
+   ],
+   "tip": "PPP = Presentation → Practice → Production."
+  },
+  {
+   "id": "en094",
+   "t": "Language teaching",
+   "d": "average",
+   "q": "Giving learners support that is gradually removed as they become independent is called:",
+   "c": [
+    "Scaffolding",
+    "Drilling",
+    "Tracking",
+    "Streaming"
+   ],
+   "a": 0,
+   "r": "Scaffolding, based on Vygotsky's ideas, gives temporary support within the learner's ZPD.",
+   "w": [
+    null,
+    "Drilling is repetitive practice.",
+    "Tracking groups students by ability across classes.",
+    "Streaming is another term for ability grouping."
+   ],
+   "tip": "Temporary support, then fade out = scaffolding."
+  },
+  {
+   "id": "en095",
+   "t": "Language teaching",
+   "d": "average",
+   "q": "Content and Language Integrated Learning (CLIL) means:",
+   "c": [
+    "Teaching grammar before content",
+    "Teaching a subject through a second language",
+    "Teaching only literature",
+    "Teaching through translation"
+   ],
+   "a": 1,
+   "r": "CLIL teaches subject content, such as science, through a target language, developing both at once.",
+   "w": [
+    "CLIL integrates content and language rather than sequencing them.",
+    null,
+    "CLIL is not limited to literature.",
+    "CLIL uses the target language, not translation."
+   ],
+   "tip": "Learn science/math THROUGH English = CLIL."
+  },
+  {
+   "id": "en096",
+   "t": "Reading",
+   "d": "average",
+   "q": "Questions that require students to judge or evaluate a text's ideas target which level of comprehension?",
+   "c": [
+    "Lexical",
+    "Literal",
+    "Inferential",
+    "Critical"
+   ],
+   "a": 3,
+   "r": "Critical comprehension involves evaluating and judging the text, such as its accuracy or fairness.",
+   "w": [
+    "Lexical refers to vocabulary, not a comprehension level.",
+    "Literal comprehension recalls facts stated directly.",
+    "Inferential comprehension reads between the lines.",
+    null
+   ],
+   "tip": "Literal = on the lines; inferential = between; critical = beyond (judge)."
+  },
+  {
+   "id": "en097",
+   "t": "Vocabulary",
+   "d": "average",
+   "q": "Using the surrounding words to figure out an unfamiliar word's meaning is using:",
+   "c": [
+    "Phonics",
+    "Structural analysis",
+    "Context clues",
+    "Dictionary skills"
+   ],
+   "a": 2,
+   "r": "Context clues are hints in the nearby text, such as definitions, examples or contrasts.",
+   "w": [
+    "Phonics is sound-letter decoding.",
+    "Structural analysis uses prefixes, roots and suffixes.",
+    null,
+    "Dictionary skills involve looking the word up."
+   ],
+   "tip": "Meaning from surrounding words = context clues."
+  },
+  {
+   "id": "en098",
+   "t": "Literary devices",
+   "d": "average",
+   "q": "“Peter Piper picked a peck of pickled peppers” mainly shows:",
+   "c": [
+    "Assonance",
+    "Alliteration",
+    "Onomatopoeia",
+    "Rhyme"
+   ],
+   "a": 1,
+   "r": "Alliteration repeats initial consonant sounds, here /p/.",
+   "w": [
+    "Assonance repeats vowel sounds.",
+    null,
+    "Onomatopoeia imitates sounds (buzz, bang).",
+    "Rhyme repeats ending sounds."
+   ],
+   "tip": "Same starting consonant = alliteration; same vowel = assonance."
+  },
+  {
+   "id": "en099",
+   "t": "Literary devices",
+   "d": "average",
+   "q": "A reference to a well-known person, place or event from history or literature is a/an:",
+   "c": [
+    "Allusion",
+    "Allegory",
+    "Analogy",
+    "Anecdote"
+   ],
+   "a": 0,
+   "r": "An allusion briefly refers to something well known, such as calling someone “a Judas.”",
+   "w": [
+    null,
+    "An allegory is a whole story with a symbolic meaning.",
+    "An analogy compares two things to explain one.",
+    "An anecdote is a short personal story."
+   ],
+   "tip": "Brief reference to something famous = allusion."
+  },
+  {
+   "id": "en100",
+   "t": "Literature",
+   "d": "average",
+   "q": "Which work is an allegory about animals taking over a farm, symbolizing the Russian Revolution?",
+   "c": [
+    "The Old Man and the Sea",
+    "Lord of the Flies",
+    "Brave New World",
+    "Animal Farm"
+   ],
+   "a": 3,
+   "r": "George Orwell's “Animal Farm” (1945) allegorizes the Russian Revolution and Stalinism.",
+   "w": [
+    "Hemingway's novella is about an old fisherman.",
+    "Golding's “Lord of the Flies” is about boys stranded on an island.",
+    "Huxley's “Brave New World” is a dystopia about controlled society.",
+    null
+   ],
+   "tip": "Animal Farm (Orwell) = allegory of the Russian Revolution."
+  }
+ ]
 }
