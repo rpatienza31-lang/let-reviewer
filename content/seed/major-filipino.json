@@ -1,0 +1,2107 @@
+{
+ "area": "major-filipino",
+ "lessons": [],
+ "cards": [],
+ "items": [
+  {
+   "id": "fil001",
+   "t": "Kasaysayan ng wikang pambansa",
+   "d": "average",
+   "q": "Sino ang tinaguriang “Ama ng Wikang Pambansa”?",
+   "c": [
+    "Andres Bonifacio",
+    "Jose Rizal",
+    "Lope K. Santos",
+    "Manuel L. Quezon"
+   ],
+   "a": 3,
+   "r": "Si Pangulong Manuel L. Quezon ang nanguna sa pagtatatag ng wikang pambansa batay sa Tagalog noong 1937.",
+   "w": [
+    "Si Bonifacio ang “Ama ng Katipunan.”",
+    "Si Rizal ay pambansang bayani, hindi Ama ng Wikang Pambansa.",
+    "Si Lope K. Santos ang “Ama ng Balarilang Pilipino.”",
+    null
+   ],
+   "tip": "Quezon = Ama ng Wikang Pambansa; Lope K. Santos = Ama ng Balarila."
+  },
+  {
+   "id": "fil002",
+   "t": "Kasaysayan ng wikang pambansa",
+   "d": "average",
+   "q": "Anong batas ang nagtatag ng Surian ng Wikang Pambansa noong 1936?",
+   "c": [
+    "Batas Republika Blg. 7104",
+    "Batas Komonwelt Blg. 184",
+    "Kautusang Tagapagpaganap Blg. 134",
+    "Proklamasyon Blg. 1041"
+   ],
+   "a": 1,
+   "r": "Ang Batas Komonwelt Blg. 184 (1936) ang lumikha ng Surian ng Wikang Pambansa.",
+   "w": [
+    "Ang RA 7104 (1991) ang lumikha ng Komisyon sa Wikang Filipino.",
+    null,
+    "Ang EO 134 (1937) ang nagpahayag na Tagalog ang batayan ng wikang pambansa.",
+    "Ang Proklamasyon 1041 (1997) ang nagtakda ng Buwan ng Wika tuwing Agosto."
+   ],
+   "tip": "CA 184 = SWP (1936); EO 134 = Tagalog ang batayan (1937); RA 7104 = KWF (1991)."
+  },
+  {
+   "id": "fil003",
+   "t": "Kasaysayan ng wikang pambansa",
+   "d": "average",
+   "q": "Ayon sa Saligang Batas ng 1987, Artikulo XIV, Seksyon 6, ang wikang pambansa ng Pilipinas ay:",
+   "c": [
+    "Tagalog",
+    "Pilipino",
+    "Filipino",
+    "Ingles at Filipino"
+   ],
+   "a": 2,
+   "r": "Sinasabi ng 1987 Konstitusyon: “Ang wikang pambansa ng Pilipinas ay Filipino.”",
+   "w": [
+    "Ang Tagalog ang naging batayan, hindi ang pangalan ng wikang pambansa sa 1987.",
+    "Ang “Pilipino” ang tawag mula 1959 (Kautusang Pangkagawaran Blg. 7) hanggang 1987.",
+    null,
+    "Ang Ingles at Filipino ay mga opisyal na wika, ngunit Filipino lamang ang pambansang wika."
+   ],
+   "tip": "Tagalog (1937 batayan) → Pilipino (1959) → Filipino (1987)."
+  },
+  {
+   "id": "fil004",
+   "t": "Kasaysayan ng wikang pambansa",
+   "d": "average",
+   "q": "Anong ahensya ang kasalukuyang nangangasiwa sa pagpapaunlad ng wikang Filipino?",
+   "c": [
+    "Komisyon sa Wikang Filipino",
+    "Surian ng Wikang Pambansa",
+    "Linangan ng mga Wika sa Pilipinas",
+    "Pambansang Komisyon para sa Kultura at Sining"
+   ],
+   "a": 0,
+   "r": "Ang Komisyon sa Wikang Filipino (KWF), itinatag ng RA 7104 noong 1991, ang kasalukuyang ahensya.",
+   "w": [
+    null,
+    "Ang SWP ang naunang ahensya (1936).",
+    "Ang LWP ang pumalit sa SWP bago itinatag ang KWF.",
+    "Ang NCCA ay para sa kultura at sining sa pangkalahatan."
+   ],
+   "tip": "SWP → LWP → KWF."
+  },
+  {
+   "id": "fil005",
+   "t": "Ponolohiya",
+   "d": "average",
+   "q": "Ano ang tawag sa pinakamaliit na yunit ng tunog na nagpapabago ng kahulugan ng salita?",
+   "c": [
+    "Diptonggo",
+    "Morpema",
+    "Pantig",
+    "Ponema"
+   ],
+   "a": 3,
+   "r": "Ang ponema ay pinakamaliit na yunit ng tunog na may kakayahang magpabago ng kahulugan, gaya ng /b/ at /p/ sa “baso” at “paso.”",
+   "w": [
+    "Ang diptonggo ay pinagsamang patinig at malapatinig (aw, ay, oy).",
+    "Ang morpema ay pinakamaliit na yunit ng kahulugan.",
+    "Ang pantig ay bahagi ng salita na binibigkas nang isang bugso.",
+    null
+   ],
+   "tip": "Ponema = tunog; morpema = kahulugan."
+  },
+  {
+   "id": "fil006",
+   "t": "Ponolohiya",
+   "d": "average",
+   "q": "Alin ang halimbawa ng pares minimal?",
+   "c": [
+    "aso – asong",
+    "bata – batang",
+    "pala – bala",
+    "ulo – ulu-ulo"
+   ],
+   "a": 2,
+   "r": "Ang pala at bala ay magkaiba lamang sa isang ponema (/p/ at /b/) sa parehong posisyon, at magkaiba ang kahulugan.",
+   "w": [
+    "Ang -ng ay pang-angkop na idinagdag.",
+    "Ang -ng ay pang-angkop, hindi pagpapalit ng isang ponema.",
+    null,
+    "Ito ay pag-uulit ng salita, hindi pares minimal."
+   ],
+   "tip": "Pares minimal = isang ponema lang ang pinagkaiba, magkaiba ang kahulugan."
+  },
+  {
+   "id": "fil007",
+   "t": "Ponolohiya",
+   "d": "average",
+   "q": "Alin sa mga salita ang may diptonggo?",
+   "c": [
+    "bata",
+    "bahay",
+    "lupa",
+    "kita"
+   ],
+   "a": 1,
+   "r": "Ang “bahay” ay nagtatapos sa /ay/, isang diptonggo.",
+   "w": [
+    "Walang patinig na sinusundan ng w o y sa iisang pantig.",
+    null,
+    "Walang diptonggo sa lupa.",
+    "Walang diptonggo sa kita."
+   ],
+   "tip": "Diptonggo: aw, ay, ey, iw, oy, uy (patinig + w/y sa isang pantig)."
+  },
+  {
+   "id": "fil008",
+   "t": "Ponolohiya",
+   "d": "average",
+   "q": "Ang “tsinelas” at “dyip” ay may tunog na tinatawag na:",
+   "c": [
+    "Klaster",
+    "Diptonggo",
+    "Pares minimal",
+    "Impit"
+   ],
+   "a": 0,
+   "r": "Ang klaster (kambal-katinig) ay dalawang magkasunod na katinig sa iisang pantig, gaya ng ts at dy.",
+   "w": [
+    null,
+    "Ang diptonggo ay patinig na sinusundan ng w o y.",
+    "Ang pares minimal ay dalawang salita na magkaiba sa isang ponema.",
+    "Ang impit ay glottal stop."
+   ],
+   "tip": "Kambal-katinig sa iisang pantig = klaster (tren, plato, dyip)."
+  },
+  {
+   "id": "fil009",
+   "t": "Morpolohiya",
+   "d": "average",
+   "q": "Ilang morpema ang nasa salitang “pinakamaganda”?",
+   "c": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "a": 3,
+   "r": "pinaka- (panlapi) + ma- (panlapi) + ganda (salitang-ugat) = 3 morpema.",
+   "w": [
+    "Tatlo lamang ang makabuluhang yunit.",
+    "May dalawang panlaping magkasunod: pinaka- at ma-.",
+    "Hindi ito iisang morpema dahil may mga panlapi.",
+    null
+   ],
+   "tip": "Hatiin sa salitang-ugat at bawat panlapi."
+  },
+  {
+   "id": "fil010",
+   "t": "Morpolohiya",
+   "d": "average",
+   "q": "Anong uri ng panlapi ang “-um-” sa salitang “sumulat”?",
+   "c": [
+    "Gitlapi",
+    "Unlapi",
+    "Hulapi",
+    "Kabilaan"
+   ],
+   "a": 0,
+   "r": "Ang -um- ay isinisingit sa loob ng salitang-ugat (s-um-ulat), kaya gitlapi.",
+   "w": [
+    null,
+    "Ang unlapi ay nasa unahan (mag-, nag-).",
+    "Ang hulapi ay nasa hulihan (-an, -in).",
+    "Ang kabilaan ay sabay sa unahan at hulihan (ka-…-an)."
+   ],
+   "tip": "Unlapi = una; gitlapi = gitna; hulapi = huli; kabilaan = una + huli."
+  },
+  {
+   "id": "fil011",
+   "t": "Morpolohiya",
+   "d": "average",
+   "q": "Ang “kalayaan” ay binubuo ng salitang-ugat at anong uri ng panlapi?",
+   "c": [
+    "Unlapi",
+    "Kabilaan",
+    "Gitlapi",
+    "Laguhan"
+   ],
+   "a": 1,
+   "r": "ka- + laya + -an: may panlapi sa unahan at hulihan, kaya kabilaan.",
+   "w": [
+    "Hindi lamang sa unahan ang panlapi.",
+    null,
+    "Walang panlaping nasa gitna.",
+    "Ang laguhan ay may unlapi, gitlapi at hulapi (pagsumikapan)."
+   ],
+   "tip": "ka-…-an = kabilaan."
+  },
+  {
+   "id": "fil012",
+   "t": "Morpolohiya",
+   "d": "difficult",
+   "q": "Sa salitang “pambansa” (pang- + bansa), anong pagbabagong morpoponemiko ang naganap?",
+   "c": [
+    "Pagkakaltas ng ponema",
+    "Metatesis",
+    "Asimilasyon",
+    "Paglilipat-diin"
+   ],
+   "a": 2,
+   "r": "Ang -ng ng pang- ay naging -m dahil sa kasunod na /b/: asimilasyon.",
+   "w": [
+    "Ang pagkakaltas ay pagkawala ng ponema (takip-an → takpan).",
+    "Ang metatesis ay paglilipat ng posisyon ng ponema (lipad + -in- → linipad → nilipad).",
+    null,
+    "Ang paglilipat-diin ay pagbabago ng diin."
+   ],
+   "tip": "pang- → pam- bago ang p/b; pan- bago ang d/l/r/s/t = asimilasyon."
+  },
+  {
+   "id": "fil013",
+   "t": "Morpolohiya",
+   "d": "difficult",
+   "q": "Ang “takip + -an → takpan” ay halimbawa ng:",
+   "c": [
+    "Pagkakaltas ng ponema",
+    "Asimilasyon",
+    "Metatesis",
+    "Pagpapalit ng ponema"
+   ],
+   "a": 0,
+   "r": "Nawala ang patinig na /i/ sa takip nang lagyan ng -an, kaya pagkakaltas (syncope).",
+   "w": [
+    null,
+    "Ang asimilasyon ay pagbabago ng ponema dahil sa katabing tunog.",
+    "Ang metatesis ay paglilipat ng posisyon ng mga ponema.",
+    "Walang ponemang pinalitan; may nawala."
+   ],
+   "tip": "May nawalang ponema = pagkakaltas."
+  },
+  {
+   "id": "fil014",
+   "t": "Sintaks",
+   "d": "easy",
+   "q": "Sa pangungusap na “Nagluto ng adobo ang nanay,” ano ang paksa?",
+   "c": [
+    "ng adobo",
+    "nagluto",
+    "ang nanay",
+    "adobo"
+   ],
+   "a": 2,
+   "r": "Ang paksa ay ang pinag-uusapan, na karaniwang tinutukoy ng “ang”: ang nanay.",
+   "w": [
+    "Ang “ng adobo” ay layon, bahagi ng panaguri.",
+    "Ang “nagluto” ay bahagi ng panaguri.",
+    null,
+    "Ang adobo ay layon ng pandiwa."
+   ],
+   "tip": "Hanapin ang “ang/si” = paksa."
+  },
+  {
+   "id": "fil015",
+   "t": "Sintaks",
+   "d": "average",
+   "q": "Anong ayos ng pangungusap ang “Ang mga bata ay naglalaro sa parke”?",
+   "c": [
+    "Karaniwang ayos",
+    "Di-karaniwang ayos",
+    "Pangungusap na walang paksa",
+    "Tambalang pangungusap"
+   ],
+   "a": 1,
+   "r": "Nauna ang paksa at may “ay,” kaya di-karaniwang ayos.",
+   "w": [
+    "Ang karaniwang ayos ay nauuna ang panaguri: “Naglalaro sa parke ang mga bata.”",
+    null,
+    "May paksa ito: ang mga bata.",
+    "Iisa lamang ang sugnay nito."
+   ],
+   "tip": "Paksa + ay + panaguri = di-karaniwan; panaguri + paksa = karaniwan."
+  },
+  {
+   "id": "fil016",
+   "t": "Sintaks",
+   "d": "average",
+   "q": "Anong uri ng pangungusap ayon sa kayarian ang “Nag-aral siya nang mabuti kaya pumasa siya”?",
+   "c": [
+    "Langkapan",
+    "Payak",
+    "Hugnayan",
+    "Tambalan"
+   ],
+   "a": 3,
+   "r": "May dalawang sugnay na makapag-iisa na pinag-ugnay ng “kaya,” kaya tambalan.",
+   "w": [
+    "Ang langkapan ay may dalawa o higit pang sugnay na makapag-iisa at isang di-makapag-iisa.",
+    "Ang payak ay may iisang sugnay na makapag-iisa.",
+    "Ang hugnayan ay may isang sugnay na makapag-iisa at isang di-makapag-iisa.",
+    null
+   ],
+   "tip": "Payak (1) · Tambalan (2 malaya) · Hugnayan (1 malaya + 1 di-malaya) · Langkapan (2 malaya + 1 di-malaya)."
+  },
+  {
+   "id": "fil017",
+   "t": "Sintaks",
+   "d": "average",
+   "q": "Ang “Umuulan!” ay halimbawa ng pangungusap na:",
+   "c": [
+    "Walang paksa (penomenal)",
+    "May paksa at panaguri",
+    "Tambalan",
+    "Hugnayan"
+   ],
+   "a": 0,
+   "r": "Ang pangungusap na tumutukoy sa kalikasan o panahon, gaya ng “Umuulan,” ay pangungusap na walang paksa na penomenal.",
+   "w": [
+    null,
+    "Walang tahasang paksa ang pangungusap.",
+    "Iisa lamang ang sugnay.",
+    "Walang sugnay na di-makapag-iisa."
+   ],
+   "tip": "Penomenal (Umuulan), eksistensyal (May bisita), padamdam (Aray!) = walang paksa."
+  },
+  {
+   "id": "fil018",
+   "t": "Bahagi ng pananalita",
+   "d": "easy",
+   "q": "Sa “Masipag ang batang iyon,” anong bahagi ng pananalita ang “masipag”?",
+   "c": [
+    "Pangngalan",
+    "Pandiwa",
+    "Pang-abay",
+    "Pang-uri"
+   ],
+   "a": 3,
+   "r": "Ang “masipag” ay naglalarawan sa pangngalang “bata,” kaya pang-uri.",
+   "w": [
+    "Hindi ito pangalan ng tao, bagay o lugar.",
+    "Hindi ito nagsasaad ng kilos.",
+    "Hindi ito naglalarawan sa pandiwa, pang-uri o kapwa pang-abay.",
+    null
+   ],
+   "tip": "Naglalarawan sa pangngalan/panghalip = pang-uri."
+  },
+  {
+   "id": "fil019",
+   "t": "Bahagi ng pananalita",
+   "d": "average",
+   "q": "Sa “Mabilis tumakbo ang kabayo,” ang “mabilis” ay:",
+   "c": [
+    "Pang-uring panlarawan",
+    "Pang-abay na pamaraan",
+    "Pang-abay na pamanahon",
+    "Pandiwa"
+   ],
+   "a": 1,
+   "r": "Inilalarawan ng “mabilis” kung paano tumakbo, kaya pang-abay na pamaraan.",
+   "w": [
+    "Hindi pangngalan ang inilalarawan nito kundi pandiwa.",
+    null,
+    "Hindi ito tumutukoy sa panahon.",
+    "Ang pandiwa ay “tumakbo.”"
+   ],
+   "tip": "Paano ginawa = pamaraan; kailan = pamanahon; saan = panlunan."
+  },
+  {
+   "id": "fil020",
+   "t": "Pandiwa",
+   "d": "average",
+   "q": "Ano ang aspekto ng pandiwang “kakain” sa “Kakain kami mamaya”?",
+   "c": [
+    "Imperpektibo",
+    "Perpektibo",
+    "Kontemplatibo",
+    "Perpektibong katatapos"
+   ],
+   "a": 2,
+   "r": "Ang kontemplatibo ay kilos na hindi pa nagaganap: kakain.",
+   "w": [
+    "Ang imperpektibo ay nagaganap o ginagawa: kumakain.",
+    "Ang perpektibo ay naganap na: kumain.",
+    null,
+    "Ang perpektibong katatapos ay kagaganap lamang: kakakain."
+   ],
+   "tip": "Kumain (perpektibo) · Kumakain (imperpektibo) · Kakain (kontemplatibo) · Kakakain (katatapos)."
+  },
+  {
+   "id": "fil021",
+   "t": "Pandiwa",
+   "d": "difficult",
+   "q": "Sa “Ipinambili niya ng gatas ang pera,” anong pokus ng pandiwa?",
+   "c": [
+    "Pokus sa tagaganap",
+    "Pokus sa gamit (instrumental)",
+    "Pokus sa layon",
+    "Pokus sa tagatanggap"
+   ],
+   "a": 1,
+   "r": "Ang paksa (ang pera) ang ginamit sa kilos, at ang panlaping ipinang- ay nagpapakita ng pokus sa gamit.",
+   "w": [
+    "Ang tagaganap (niya) ay hindi ang paksa.",
+    null,
+    "Ang layon (gatas) ay hindi ang paksa.",
+    "Walang tagatanggap na paksa."
+   ],
+   "tip": "ipang-/ipinang- = gamit; i-/-in = layon; -um-/mag- = tagaganap; i-/ipag- para sa = tagatanggap."
+  },
+  {
+   "id": "fil022",
+   "t": "Pandiwa",
+   "d": "average",
+   "q": "Sa “Bumili ng aklat si Ana,” anong pokus ng pandiwa?",
+   "c": [
+    "Pokus sa tagaganap",
+    "Pokus sa layon",
+    "Pokus sa ganapan",
+    "Pokus sa sanhi"
+   ],
+   "a": 0,
+   "r": "Ang paksa (si Ana) ang gumagawa ng kilos, at ang -um- ay panlapi ng pokus sa tagaganap.",
+   "w": [
+    null,
+    "Ang aklat ay hindi ang paksa.",
+    "Walang lugar na paksa.",
+    "Walang sanhi na paksa."
+   ],
+   "tip": "Ang gumagawa ang paksa = pokus sa tagaganap (aktor)."
+  },
+  {
+   "id": "fil023",
+   "t": "Bahagi ng pananalita",
+   "d": "average",
+   "q": "Alin ang pangatnig na panlinaw?",
+   "c": [
+    "o",
+    "ngunit",
+    "kapag",
+    "kaya"
+   ],
+   "a": 3,
+   "r": "Ang “kaya” (pati “kung gayon”) ay ginagamit upang linawin o ipakita ang bunga.",
+   "w": [
+    "Ang “o” ay pamukod (pagpili).",
+    "Ang “ngunit” ay paninsay (salungat).",
+    "Ang “kapag” ay panubali (kondisyon).",
+    null
+   ],
+   "tip": "ngunit/subalit = paninsay; kung/kapag = panubali; o/ni = pamukod."
+  },
+  {
+   "id": "fil024",
+   "t": "Semantika",
+   "d": "average",
+   "q": "Ang “nagbibilang ng poste” ay nangangahulugang:",
+   "c": [
+    "Mahusay sa matematika",
+    "Masipag magtrabaho",
+    "Walang trabaho",
+    "Inhinyero"
+   ],
+   "a": 2,
+   "r": "Isang idyoma ang “nagbibilang ng poste” na tumutukoy sa taong walang trabaho.",
+   "w": [
+    "Hindi literal ang idyoma.",
+    "Kabaligtaran ito ng kahulugan.",
+    null,
+    "Hindi literal ang idyoma."
+   ],
+   "tip": "Idyoma = di-literal na pahayag (balat-sibuyas, ilaw ng tahanan)."
+  },
+  {
+   "id": "fil025",
+   "t": "Semantika",
+   "d": "average",
+   "q": "Ang “balat-sibuyas” ay tumutukoy sa taong:",
+   "c": [
+    "Maputi ang balat",
+    "Madaling masaktan ang damdamin",
+    "Mahilig magluto",
+    "Mapagbiro"
+   ],
+   "a": 1,
+   "r": "Idyoma ito para sa taong maramdamin o madaling masaktan.",
+   "w": [
+    "Hindi literal ang kahulugan.",
+    null,
+    "Hindi ito tungkol sa pagluluto.",
+    "Hindi ito tungkol sa pagbibiro."
+   ],
+   "tip": "Balat-sibuyas = maramdamin; makapal ang mukha = walang hiya."
+  },
+  {
+   "id": "fil026",
+   "t": "Gamit ng salita",
+   "d": "average",
+   "q": "Alin ang wastong gamit ng “nang”?",
+   "c": [
+    "Ang bahay nang kaibigan ko ay malaki.",
+    "Bumili siya nang tinapay.",
+    "Tumakbo siya nang mabilis.",
+    "Kumain nang kanin ang bata."
+   ],
+   "a": 2,
+   "r": "Ginagamit ang “nang” bago ang pang-abay na pamaraan: tumakbo nang mabilis.",
+   "w": [
+    "Dapat “ng” dahil pananda ng pagmamay-ari.",
+    "Dapat “ng” dahil pananda ng layon: bumili ng tinapay.",
+    null,
+    "Dapat “ng” dahil pananda ng layon."
+   ],
+   "tip": "“ng” = pananda ng pangngalan (layon, may-ari); “nang” = pang-abay, “noong,” “upang.”"
+  },
+  {
+   "id": "fil027",
+   "t": "Gamit ng salita",
+   "d": "average",
+   "q": "Alin ang wastong pangungusap?",
+   "c": [
+    "Pahirin mo ng pintura ang dingding.",
+    "Pahirin mo ng mantikilya ang tinapay.",
+    "Pahiran mo ang luha mo.",
+    "Pahiran mo ng mantikilya ang tinapay."
+   ],
+   "a": 3,
+   "r": "Ang “pahiran” ay paglalagay ng bagay; ang “pahirin” ay pag-aalis. Kaya pahiran ng mantikilya.",
+   "w": [
+    "Dapat “pahiran” ng pintura dahil inilalagay ito.",
+    "Ang pahirin ay pag-aalis, hindi paglalagay.",
+    "Dapat “pahirin” ang luha dahil inaalis ito.",
+    null
+   ],
+   "tip": "Pahiran/walisan = lagyan; pahirin/walisin = alisin."
+  },
+  {
+   "id": "fil028",
+   "t": "Gamit ng salita",
+   "d": "average",
+   "q": "Alin ang MALING gamit ng “din” o “rin”?",
+   "c": [
+    "Ikaw din ay masaya.",
+    "Siya rin ay pupunta.",
+    "Kami rin ay kakain.",
+    "Pumunta sila sa bukid din."
+   ],
+   "a": 0,
+   "r": "Ang “ikaw” ay nagtatapos sa malapatinig na /w/, kaya “rin” ang dapat: Ikaw rin ay masaya.",
+   "w": [
+    null,
+    "Tama: “siya” ay nagtatapos sa patinig, kaya “rin.”",
+    "Tama: “kami” ay nagtatapos sa patinig, kaya “rin.”",
+    "Tama: “bukid” ay nagtatapos sa katinig, kaya “din.”"
+   ],
+   "tip": "Patinig o w/y bago = rin/raw/rito; katinig bago = din/daw/dito."
+  },
+  {
+   "id": "fil029",
+   "t": "Retorika",
+   "d": "average",
+   "q": "Anong uri ng tayutay ang “Ang buhay ay parang gulong, minsan nasa itaas, minsan nasa ibaba”?",
+   "c": [
+    "Pagwawangis (metapora)",
+    "Pagtutulad (simile)",
+    "Pagbibigay-katauhan",
+    "Pagmamalabis"
+   ],
+   "a": 1,
+   "r": "Gumamit ng “parang” sa paghahambing, kaya pagtutulad.",
+   "w": [
+    "Ang pagwawangis ay tuwirang paghahambing nang walang “parang” o “tulad.”",
+    null,
+    "Walang katangiang pantao na ibinigay sa bagay.",
+    "Walang eksaherasyon."
+   ],
+   "tip": "May “parang/tulad/kawangis” = pagtutulad; wala = pagwawangis."
+  },
+  {
+   "id": "fil030",
+   "t": "Retorika",
+   "d": "average",
+   "q": "“Bumaha ng luha sa burol.” Anong tayutay ito?",
+   "c": [
+    "Pag-uyam",
+    "Pagtutulad",
+    "Pagpapalit-tawag",
+    "Pagmamalabis (hyperbole)"
+   ],
+   "a": 3,
+   "r": "Pinalabis ang dami ng luha na para bang bumaha, kaya pagmamalabis.",
+   "w": [
+    "Ang pag-uyam ay pangungutya gamit ang papuri.",
+    "Walang “parang” o “tulad.”",
+    "Ang pagpapalit-tawag ay paggamit ng kaugnay na salita para sa isang bagay (metonimya).",
+    null
+   ],
+   "tip": "Labis na paglalarawan = pagmamalabis (hayperbole)."
+  },
+  {
+   "id": "fil031",
+   "t": "Retorika",
+   "d": "average",
+   "q": "“Sumasayaw ang mga dahon sa ihip ng hangin.” Anong tayutay ito?",
+   "c": [
+    "Pagbibigay-katauhan",
+    "Pagtutulad",
+    "Pagmamalabis",
+    "Pagtawag"
+   ],
+   "a": 0,
+   "r": "Binigyan ng kilos ng tao (sumasayaw) ang mga dahon.",
+   "w": [
+    null,
+    "Walang “parang” o “tulad.”",
+    "Hindi labis na paglalarawan.",
+    "Ang pagtawag (apostrophe) ay pakikipag-usap sa wala o di-buhay."
+   ],
+   "tip": "Kilos o katangian ng tao sa bagay = pagbibigay-katauhan (personipikasyon)."
+  },
+  {
+   "id": "fil032",
+   "t": "Sosyolinggwistika",
+   "d": "average",
+   "q": "Ang wikang ginagamit ng isang partikular na pangkat batay sa propesyon, gaya ng mga doktor o abogado, ay tinatawag na:",
+   "c": [
+    "Idyolek",
+    "Dayalek",
+    "Register",
+    "Etnolek"
+   ],
+   "a": 2,
+   "r": "Ang register ay barayti ng wika na ginagamit sa isang tiyak na larangan o sitwasyon.",
+   "w": [
+    "Ang idyolek ay natatanging paraan ng pagsasalita ng isang indibidwal.",
+    "Ang dayalek ay barayti batay sa heograpiya.",
+    null,
+    "Ang etnolek ay barayti ng isang pangkat-etniko."
+   ],
+   "tip": "Lugar = dayalek; indibidwal = idyolek; propesyon/larangan = register; etnikong pangkat = etnolek."
+  },
+  {
+   "id": "fil033",
+   "t": "Sosyolinggwistika",
+   "d": "average",
+   "q": "Ang natatanging paraan ng pagsasalita ng isang tao, gaya ng kilalang linya ng isang brodkaster, ay:",
+   "c": [
+    "Dayalek",
+    "Sosyolek",
+    "Idyolek",
+    "Pidgin"
+   ],
+   "a": 2,
+   "r": "Ang idyolek ay personal na estilo ng isang indibidwal sa paggamit ng wika.",
+   "w": [
+    "Ang dayalek ay barayti batay sa lugar.",
+    "Ang sosyolek ay barayti ng isang pangkat panlipunan.",
+    null,
+    "Ang pidgin ay wikang nabuo ng mga taong walang iisang wika."
+   ],
+   "tip": "Idyo = sarili."
+  },
+  {
+   "id": "fil034",
+   "t": "Sosyolinggwistika",
+   "d": "average",
+   "q": "Ang Chavacano sa Zamboanga, na nagmula sa paghahalo ng Espanyol at katutubong wika at may katutubong tagapagsalita na, ay halimbawa ng:",
+   "c": [
+    "Creole",
+    "Pidgin",
+    "Register",
+    "Jargon"
+   ],
+   "a": 0,
+   "r": "Ang creole ay pidgin na naging unang wika ng isang komunidad.",
+   "w": [
+    null,
+    "Ang pidgin ay walang katutubong tagapagsalita.",
+    "Ang register ay wika ng isang larangan.",
+    "Ang jargon ay espesyal na bokabularyo ng isang propesyon."
+   ],
+   "tip": "Pidgin + katutubong tagapagsalita = creole (Chavacano)."
+  },
+  {
+   "id": "fil035",
+   "t": "Pagsasaling-wika",
+   "d": "average",
+   "q": "Ayon kay Eugene Nida, ang pagsasaling nakatuon sa natural na pagtanggap ng mambabasa at hindi sa salita-sa-salitang katumbas ay:",
+   "c": [
+    "Formal equivalence",
+    "Dynamic equivalence",
+    "Literal na salin",
+    "Adaptasyon"
+   ],
+   "a": 1,
+   "r": "Ang dynamic equivalence ay naglalayong maging natural ang salin at magkaroon ng parehong epekto sa mambabasa.",
+   "w": [
+    "Ang formal equivalence ay mas tapat sa anyo at estruktura ng orihinal.",
+    null,
+    "Ang literal na salin ay salita-sa-salita.",
+    "Ang adaptasyon ay malayang pagbabago ng akda para sa ibang kultura."
+   ],
+   "tip": "Nida: formal = anyo; dynamic = epekto/kahulugan."
+  },
+  {
+   "id": "fil036",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Sino ang may-akda ng “Florante at Laura”?",
+   "c": [
+    "Severino Reyes",
+    "Jose Rizal",
+    "Jose Corazon de Jesus",
+    "Francisco Balagtas"
+   ],
+   "a": 3,
+   "r": "Isinulat ni Francisco Balagtas (Baltazar) ang awit na “Florante at Laura” (1838).",
+   "w": [
+    "Si Severino Reyes ang sumulat ng “Walang Sugat” at mga kuwento ni Lola Basyang.",
+    "Si Rizal ang sumulat ng Noli at Fili.",
+    "Si Jose Corazon de Jesus (Huseng Batute) ay makata ng balagtasan.",
+    null
+   ],
+   "tip": "Florante at Laura = Balagtas, awit (12 pantig)."
+  },
+  {
+   "id": "fil037",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ilang pantig mayroon ang bawat taludtod ng awit?",
+   "c": [
+    "7",
+    "8",
+    "12",
+    "5"
+   ],
+   "a": 2,
+   "r": "Ang awit ay may 12 pantig bawat taludtod at karaniwang binibigkas nang mabagal.",
+   "w": [
+    "Ang tanaga ay may 7 pantig bawat taludtod.",
+    "Ang korido ay may 8 pantig.",
+    null,
+    "Ang haiku ay may 5-7-5 na pantig."
+   ],
+   "tip": "Awit = 12 pantig, mabagal (Florante at Laura); korido = 8 pantig, mabilis (Ibong Adarna)."
+  },
+  {
+   "id": "fil038",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Ibong Adarna” ay halimbawa ng anong anyo ng panitikan?",
+   "c": [
+    "Awit",
+    "Korido",
+    "Epiko",
+    "Dalit"
+   ],
+   "a": 1,
+   "r": "Ang Ibong Adarna ay korido: tulang pasalaysay na may 8 pantig bawat taludtod.",
+   "w": [
+    "Ang awit ay may 12 pantig.",
+    null,
+    "Ang epiko ay tungkol sa kabayanihan ng isang bayani na may kapangyarihang supernatural, gaya ng Biag ni Lam-ang.",
+    "Ang dalit ay tulang papuri sa Diyos o sa Birhen."
+   ],
+   "tip": "Ibong Adarna = korido (8 pantig)."
+  },
+  {
+   "id": "fil039",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Biag ni Lam-ang” ay epiko ng mga:",
+   "c": [
+    "Ilokano",
+    "Ifugao",
+    "Maranao",
+    "Bisaya"
+   ],
+   "a": 0,
+   "r": "Ang Biag ni Lam-ang ay epikong Ilokano.",
+   "w": [
+    null,
+    "Ang Hudhud at Alim ay epikong Ifugao.",
+    "Ang Darangan ay epikong Maranao.",
+    "Ang Hinilawod ay epiko ng Panay (Bisaya)."
+   ],
+   "tip": "Biag ni Lam-ang = Ilokano; Hudhud = Ifugao; Darangan = Maranao; Hinilawod = Panay."
+  },
+  {
+   "id": "fil040",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang tanaga ay tulang may:",
+   "c": [
+    "Walong pantig bawat taludtod at walang tugma",
+    "Tatlong taludtod na may 5-7-5 na pantig",
+    "Labing-apat na taludtod",
+    "Apat na taludtod na may tig-pipitong pantig"
+   ],
+   "a": 3,
+   "r": "Ang tanaga ay katutubong tula na may apat na taludtod, pitong pantig bawat taludtod, at karaniwang may tugma.",
+   "w": [
+    "Hindi ito ang anyo ng tanaga.",
+    "Ito ang haiku.",
+    "Ito ang soneto.",
+    null
+   ],
+   "tip": "Tanaga = 4 taludtod × 7 pantig, may tugmaan."
+  },
+  {
+   "id": "fil041",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang tagisan ng talino sa pamamagitan ng pagtatalo nang patula ay:",
+   "c": [
+    "Sarswela",
+    "Duplo",
+    "Karagatan",
+    "Balagtasan"
+   ],
+   "a": 3,
+   "r": "Ang balagtasan ay patulang debate na ipinangalan kay Balagtas; unang ginanap noong 1924.",
+   "w": [
+    "Ang sarswela ay dulang may awit at sayaw.",
+    "Ang duplo ay patulang laro sa lamay, na pinagmulan ng balagtasan.",
+    "Ang karagatan ay larong patula batay sa alamat ng singsing na nahulog sa dagat.",
+    null
+   ],
+   "tip": "Balagtasan (1924) — unang hari: Jose Corazon de Jesus."
+  },
+  {
+   "id": "fil042",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Sino ang tinaguriang “Ama ng Maikling Kuwentong Tagalog”?",
+   "c": [
+    "Amado V. Hernandez",
+    "Lope K. Santos",
+    "Deogracias A. Rosario",
+    "Genoveva Edroza-Matute"
+   ],
+   "a": 2,
+   "r": "Si Deogracias A. Rosario ang kinikilalang Ama ng Maikling Kuwentong Tagalog.",
+   "w": [
+    "Si Amado V. Hernandez ang “Makata ng mga Manggagawa.”",
+    "Si Lope K. Santos ang may-akda ng “Banaag at Sikat.”",
+    null,
+    "Si Genoveva Edroza-Matute ay kilala sa “Kwento ni Mabuti.”"
+   ],
+   "tip": "Deogracias Rosario = Ama ng Maikling Kuwentong Tagalog."
+  },
+  {
+   "id": "fil043",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang nobelang “Banaag at Sikat,” na tumalakay sa sosyalismo at kalagayan ng manggagawa, ay isinulat ni:",
+   "c": [
+    "Valeriano Hernandez Peña",
+    "Lope K. Santos",
+    "Faustino Aguilar",
+    "Lazaro Francisco"
+   ],
+   "a": 1,
+   "r": "Isinulat ni Lope K. Santos ang “Banaag at Sikat” (1906).",
+   "w": [
+    "Si Hernandez Peña ang sumulat ng “Nena at Neneng.”",
+    null,
+    "Si Faustino Aguilar ang sumulat ng “Pinaglahuan.”",
+    "Si Lazaro Francisco ang sumulat ng “Maganda pa ang Daigdig.”"
+   ],
+   "tip": "Banaag at Sikat = Lope K. Santos."
+  },
+  {
+   "id": "fil044",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang nobelang “Mga Ibong Mandaragit” ay isinulat ni:",
+   "c": [
+    "Amado V. Hernandez",
+    "Lualhati Bautista",
+    "Edgardo M. Reyes",
+    "Liwayway Arceo"
+   ],
+   "a": 0,
+   "r": "Isinulat ni Amado V. Hernandez ang “Mga Ibong Mandaragit” (1969).",
+   "w": [
+    null,
+    "Si Lualhati Bautista ang sumulat ng “Dekada '70” at “Bata, Bata, Paano Ka Ginawa?”",
+    "Si Edgardo M. Reyes ang sumulat ng “Sa mga Kuko ng Liwanag.”",
+    "Si Liwayway Arceo ang sumulat ng “Canal de la Reina.”"
+   ],
+   "tip": "Mga Ibong Mandaragit = Amado V. Hernandez."
+  },
+  {
+   "id": "fil045",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Dekada '70” ay nobela ni:",
+   "c": [
+    "Efren Abueg",
+    "Edgardo M. Reyes",
+    "Rogelio Sikat",
+    "Lualhati Bautista"
+   ],
+   "a": 3,
+   "r": "Isinulat ni Lualhati Bautista ang “Dekada '70” tungkol sa isang pamilya sa panahon ng Batas Militar.",
+   "w": [
+    "Si Efren Abueg ay kilalang manunulat ng maikling kuwento at kritiko.",
+    "Si Edgardo M. Reyes ang sumulat ng “Sa mga Kuko ng Liwanag.”",
+    "Si Rogelio Sikat ang sumulat ng “Impeng Negro.”",
+    null
+   ],
+   "tip": "Dekada '70 = Lualhati Bautista."
+  },
+  {
+   "id": "fil046",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Impeng Negro” ay maikling kuwento ni:",
+   "c": [
+    "Rogelio Sikat",
+    "Genoveva Edroza-Matute",
+    "Pedro Dandan",
+    "Liwayway Arceo"
+   ],
+   "a": 0,
+   "r": "Isinulat ni Rogelio Sikat ang “Impeng Negro,” tungkol sa diskriminasyon sa isang batang maitim ang balat.",
+   "w": [
+    null,
+    "Si Edroza-Matute ang sumulat ng “Kwento ni Mabuti.”",
+    "Si Pedro Dandan ay manunulat ng maikling kuwento sa Liwayway.",
+    "Si Liwayway Arceo ang sumulat ng “Uhaw ang Tigang na Lupa.”"
+   ],
+   "tip": "Impeng Negro = Rogelio Sikat."
+  },
+  {
+   "id": "fil047",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang sarswela ay dula na:",
+   "c": [
+    "Naglalarawan ng labanan ng Kristiyano at Moro",
+    "Tungkol sa buhay at pagpapakasakit ni Kristo",
+    "May awit, sayaw at diyalogo",
+    "Ginagampanan ng mga anino"
+   ],
+   "a": 2,
+   "r": "Ang sarswela ay dulang may musika, awit at sayaw, karaniwang tungkol sa pag-ibig o isyung panlipunan.",
+   "w": [
+    "Ito ang komedya o moro-moro.",
+    "Ito ang senakulo.",
+    null,
+    "Ito ang carillo o dula ng anino."
+   ],
+   "tip": "Sarswela = awit+sayaw; senakulo = pasyon ni Kristo; moro-moro = Kristiyano vs Moro."
+  },
+  {
+   "id": "fil048",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Walang Sugat,” isang sarswela, ay isinulat ni:",
+   "c": [
+    "Aurelio Tolentino",
+    "Severino Reyes",
+    "Juan Abad",
+    "Patricio Mariano"
+   ],
+   "a": 1,
+   "r": "Isinulat ni Severino Reyes ang “Walang Sugat” (1902).",
+   "w": [
+    "Si Tolentino ang sumulat ng “Kahapon, Ngayon at Bukas.”",
+    null,
+    "Si Juan Abad ang sumulat ng “Tanikalang Ginto.”",
+    "Si Patricio Mariano ay nobelista at mandudula ng panahong iyon."
+   ],
+   "tip": "Walang Sugat = Severino Reyes (Lola Basyang)."
+  },
+  {
+   "id": "fil049",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang mga dulang “Kahapon, Ngayon at Bukas” at “Tanikalang Ginto” ay itinuring na:",
+   "c": [
+    "Dulang panrelihiyon",
+    "Senakulo",
+    "Komedya",
+    "Dulang makabayan (seditious plays)"
+   ],
+   "a": 3,
+   "r": "Ang mga ito ay dulang laban sa pananakop ng Amerikano, kaya tinawag na seditious plays at ipinagbawal.",
+   "w": [
+    "Hindi ito panrelihiyon kundi makabayan.",
+    "Ang senakulo ay tungkol sa pasyon ni Kristo.",
+    "Ang komedya ay labanan ng Kristiyano at Moro.",
+    null
+   ],
+   "tip": "Panahon ng Amerikano: dulang makabayan (Tolentino, Abad)."
+  },
+  {
+   "id": "fil050",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Anong panahon ng panitikan ang tinaguriang “Gintong Panahon ng Panitikang Tagalog,” dahil ipinagbawal ang Ingles?",
+   "c": [
+    "Panahon ng Kastila",
+    "Panahon ng Hapon",
+    "Panahon ng Amerikano",
+    "Panahon ng Propaganda"
+   ],
+   "a": 1,
+   "r": "Sa Panahon ng Hapon (1942–1945), ipinagbawal ang paggamit ng Ingles kaya umunlad ang panitikang Tagalog, lalo na ang haiku, tanaga at maikling kuwento.",
+   "w": [
+    "Sa Panahon ng Kastila, panrelihiyon ang nangingibabaw.",
+    null,
+    "Sa Panahon ng Amerikano, umusbong ang panitikang Ingles.",
+    "Ang Propaganda ay nasa wikang Kastila."
+   ],
+   "tip": "Panahon ng Hapon = Gintong Panahon ng Panitikang Tagalog."
+  },
+  {
+   "id": "fil051",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang pahayagan ng Kilusang Propaganda sa Espanya ay ang:",
+   "c": [
+    "La Solidaridad",
+    "Kalayaan",
+    "Diariong Tagalog",
+    "Liwayway"
+   ],
+   "a": 0,
+   "r": "Ang La Solidaridad (1889) ang opisyal na pahayagan ng Propaganda; unang patnugot si Graciano Lopez Jaena.",
+   "w": [
+    null,
+    "Ang Kalayaan ay pahayagan ng Katipunan.",
+    "Ang Diariong Tagalog ay itinatag ni Marcelo H. del Pilar sa Maynila (1882).",
+    "Ang Liwayway ay magasing Tagalog noong panahon ng Amerikano."
+   ],
+   "tip": "La Solidaridad = Propaganda; Kalayaan = Katipunan."
+  },
+  {
+   "id": "fil052",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Pag-ibig sa Tinubuang Lupa” ay isinulat ni:",
+   "c": [
+    "Marcelo H. del Pilar",
+    "Emilio Jacinto",
+    "Andres Bonifacio",
+    "Apolinario Mabini"
+   ],
+   "a": 2,
+   "r": "Isinulat ni Andres Bonifacio ang tulang “Pag-ibig sa Tinubuang Lupa.”",
+   "w": [
+    "Si del Pilar ang sumulat ng “Dasalan at Tocsohan.”",
+    "Si Jacinto ang sumulat ng “Kartilya ng Katipunan” at “Liwanag at Dilim.”",
+    null,
+    "Si Mabini ang sumulat ng “El Verdadero Decálogo.”"
+   ],
+   "tip": "Pag-ibig sa Tinubuang Lupa = Bonifacio."
+  },
+  {
+   "id": "fil053",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Sino ang tinaguriang “Utak ng Katipunan”?",
+   "c": [
+    "Emilio Jacinto",
+    "Andres Bonifacio",
+    "Apolinario Mabini",
+    "Jose Rizal"
+   ],
+   "a": 0,
+   "r": "Si Emilio Jacinto, may-akda ng Kartilya ng Katipunan, ang tinaguriang Utak ng Katipunan.",
+   "w": [
+    null,
+    "Si Bonifacio ang Supremo at Ama ng Katipunan.",
+    "Si Mabini ang “Utak ng Rebolusyon.”",
+    "Si Rizal ay hindi kasapi ng Katipunan."
+   ],
+   "tip": "Utak ng Katipunan = Jacinto; Utak ng Rebolusyon = Mabini."
+  },
+  {
+   "id": "fil054",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Noli Me Tangere” ay inihandog ni Rizal sa:",
+   "c": [
+    "Mga kabataan",
+    "GOMBURZA",
+    "Kanyang ina",
+    "Inang Bayan"
+   ],
+   "a": 3,
+   "r": "Inihandog ni Rizal ang Noli “sa aking Inang Bayan.”",
+   "w": [
+    "Ang tulang “Sa Kabataang Pilipino” ang para sa kabataan.",
+    "Ang El Filibusterismo ang inihandog sa GOMBURZA.",
+    "Hindi sa kanyang ina inihandog ang nobela.",
+    null
+   ],
+   "tip": "Noli → Inang Bayan; Fili → GOMBURZA."
+  },
+  {
+   "id": "fil055",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Sa “Noli Me Tangere,” sino ang kasintahan ni Crisostomo Ibarra?",
+   "c": [
+    "Sisa",
+    "Maria Clara",
+    "Doña Victorina",
+    "Juli"
+   ],
+   "a": 1,
+   "r": "Si Maria Clara ang kasintahan ni Ibarra.",
+   "w": [
+    "Si Sisa ang ina nina Basilio at Crispin.",
+    null,
+    "Si Doña Victorina ang asawa ni Don Tiburcio.",
+    "Si Juli ay tauhan sa El Filibusterismo."
+   ],
+   "tip": "Ibarra–Maria Clara; Sisa = ina nina Basilio at Crispin."
+  },
+  {
+   "id": "fil056",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Sa “El Filibusterismo,” si Simoun ay ang nagbalatkayong:",
+   "c": [
+    "Basilio",
+    "Elias",
+    "Crisostomo Ibarra",
+    "Isagani"
+   ],
+   "a": 2,
+   "r": "Si Simoun ay si Crisostomo Ibarra na nagbalik bilang mayamang mag-aalahas na naghihiganti.",
+   "w": [
+    "Si Basilio ay estudyanteng medisina sa Fili.",
+    "Namatay si Elias sa Noli.",
+    null,
+    "Si Isagani ay makatang kasintahan ni Paulita."
+   ],
+   "tip": "Simoun = Ibarra."
+  },
+  {
+   "id": "fil057",
+   "t": "Panitikan",
+   "d": "easy",
+   "q": "Ang maikling salaysay na may aral at karaniwang hayop ang tauhan ay:",
+   "c": [
+    "Pabula",
+    "Alamat",
+    "Parabula",
+    "Mito"
+   ],
+   "a": 0,
+   "r": "Ang pabula ay kuwentong may hayop na tauhan na nagtuturo ng aral.",
+   "w": [
+    null,
+    "Ang alamat ay nagpapaliwanag ng pinagmulan ng isang bagay o lugar.",
+    "Ang parabula ay kuwentong may aral na hango sa Banal na Kasulatan.",
+    "Ang mito ay tungkol sa mga diyos at diyosa."
+   ],
+   "tip": "Hayop = pabula; pinagmulan = alamat; Bibliya = parabula; diyos = mito."
+  },
+  {
+   "id": "fil058",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “bugtong” ay:",
+   "c": [
+    "Kasabihang nagbibigay ng aral",
+    "Patulang palaisipan na may nakatagong sagot",
+    "Awit sa pagpapatulog ng bata",
+    "Tulang pumupuri sa Diyos"
+   ],
+   "a": 1,
+   "r": "Ang bugtong ay maikling patula o pahayag na may palaisipang dapat hulaan.",
+   "w": [
+    "Ito ang salawikain.",
+    null,
+    "Ito ang oyayi o hele.",
+    "Ito ang dalit."
+   ],
+   "tip": "Bugtong = hulaan; salawikain = aral; oyayi = pampatulog."
+  },
+  {
+   "id": "fil059",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang awiting-bayan na inaawit sa pagpapatulog ng bata ay:",
+   "c": [
+    "Soliranin",
+    "Kundiman",
+    "Oyayi",
+    "Diona"
+   ],
+   "a": 2,
+   "r": "Ang oyayi (hele) ay awit sa pagpapatulog ng sanggol.",
+   "w": [
+    "Ang soliranin ay awit ng mga mangingisda o mananagwan.",
+    "Ang kundiman ay awit ng pag-ibig.",
+    null,
+    "Ang diona ay awit sa kasal."
+   ],
+   "tip": "Oyayi = pampatulog; kundiman = pag-ibig; soliranin = pagsagwan; diona = kasal."
+  },
+  {
+   "id": "fil060",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Sino ang sumulat ng maikling kuwentong “Kwento ni Mabuti,” na tungkol sa isang guro?",
+   "c": [
+    "Fanny Garcia",
+    "Liwayway Arceo",
+    "Lualhati Bautista",
+    "Genoveva Edroza-Matute"
+   ],
+   "a": 3,
+   "r": "Si Genoveva Edroza-Matute ang sumulat ng “Kwento ni Mabuti,” na nagwagi ng Palanca.",
+   "w": [
+    "Si Fanny Garcia ay kontemporaryong manunulat ng maikling kuwento.",
+    "Si Arceo ang sumulat ng “Canal de la Reina.”",
+    "Si Bautista ay nobelista ng “Dekada '70.”",
+    null
+   ],
+   "tip": "Kwento ni Mabuti = Genoveva Edroza-Matute."
+  },
+  {
+   "id": "fil061",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Sa mga Kuko ng Liwanag” ay nobela ni:",
+   "c": [
+    "Amado V. Hernandez",
+    "Edgardo M. Reyes",
+    "Ricky Lee",
+    "Jun Cruz Reyes"
+   ],
+   "a": 1,
+   "r": "Isinulat ni Edgardo M. Reyes ang “Sa mga Kuko ng Liwanag,” na ginawang pelikulang “Maynila sa mga Kuko ng Liwanag.”",
+   "w": [
+    "Si Amado V. Hernandez ang sumulat ng “Mga Ibong Mandaragit.”",
+    null,
+    "Si Ricky Lee ay kilalang manunulat ng pelikula at ng “Para kay B.”",
+    "Si Jun Cruz Reyes ang sumulat ng “Tutubi, Tutubi, 'Wag Kang Magpahuli sa Mamang Salbahe.”"
+   ],
+   "tip": "Sa mga Kuko ng Liwanag = Edgardo M. Reyes."
+  },
+  {
+   "id": "fil062",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang teoryang pampanitikan na tumitingin sa akda bilang salamin ng tunay na buhay at lipunan ay:",
+   "c": [
+    "Klasisismo",
+    "Romantisismo",
+    "Realismo",
+    "Eksistensyalismo"
+   ],
+   "a": 2,
+   "r": "Ang realismo ay naglalarawan ng buhay ayon sa tunay na kalagayan, kasama ang kahirapan at katiwalian.",
+   "w": [
+    "Ang klasisismo ay nakatuon sa kaayusan at katwiran.",
+    "Ang romantisismo ay nakatuon sa damdamin at imahinasyon.",
+    null,
+    "Ang eksistensyalismo ay nakatuon sa kalayaan ng tao na pumili at magbigay-kahulugan sa sariling buhay."
+   ],
+   "tip": "Tunay na buhay = realismo; damdamin = romantisismo; malayang pagpili = eksistensyalismo."
+  },
+  {
+   "id": "fil063",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang teoryang nakatuon sa pagsusuri ng kalagayan at pagtrato sa kababaihan sa akda ay:",
+   "c": [
+    "Formalismo",
+    "Marxismo",
+    "Humanismo",
+    "Feminismo"
+   ],
+   "a": 3,
+   "r": "Ang feminismo ay sumusuri sa representasyon at karanasan ng kababaihan.",
+   "w": [
+    "Ang formalismo ay nakatuon sa anyo at estruktura ng akda.",
+    "Ang marxismo ay tungkol sa tunggalian ng uri at ekonomiya.",
+    "Ang humanismo ay nakatuon sa tao bilang sentro ng mundo.",
+    null
+   ],
+   "tip": "Kababaihan = feminismo; uri sa lipunan = marxismo."
+  },
+  {
+   "id": "fil064",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang teoryang Marxismo sa panitikan ay nakatuon sa:",
+   "c": [
+    "Tunggalian ng mga uri sa lipunan",
+    "Damdamin ng may-akda",
+    "Estruktura ng tula",
+    "Mga simbolo at arketipo"
+   ],
+   "a": 0,
+   "r": "Sinusuri ng Marxismo ang tunggalian ng mayaman at mahirap, at ang kapangyarihang pang-ekonomiya.",
+   "w": [
+    null,
+    "Ang pagtuon sa damdamin ay romantisismo.",
+    "Ang estruktura ay formalismo.",
+    "Ang arketipo ay teoryang arketipal."
+   ],
+   "tip": "Marxismo = mayaman vs mahirap, kapangyarihan."
+  },
+  {
+   "id": "fil065",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang saknong na may apat na taludtod ay tinatawag na:",
+   "c": [
+    "Couplet",
+    "Quatrain (kwatreyn)",
+    "Tercet",
+    "Sestet"
+   ],
+   "a": 1,
+   "r": "Ang kwatreyn ay saknong na may apat na taludtod.",
+   "w": [
+    "Ang couplet ay may dalawa.",
+    null,
+    "Ang tercet ay may tatlo.",
+    "Ang sestet ay may anim."
+   ],
+   "tip": "2 = couplet; 3 = tercet; 4 = kwatreyn; 6 = sestet; 8 = oktaba."
+  },
+  {
+   "id": "fil066",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “sukat” sa tula ay tumutukoy sa:",
+   "c": [
+    "Kahulugan ng tula",
+    "Pagkakapareho ng tunog sa dulo ng taludtod",
+    "Bilang ng saknong",
+    "Bilang ng pantig sa bawat taludtod"
+   ],
+   "a": 3,
+   "r": "Ang sukat ay bilang ng pantig sa bawat taludtod.",
+   "w": [
+    "Ang kahulugan ay ang mensahe o talinghaga.",
+    "Ito ang tugma.",
+    "Ang saknong ay pangkat ng taludtod.",
+    null
+   ],
+   "tip": "Sukat = bilang ng pantig; tugma = magkaparehong tunog sa dulo."
+  },
+  {
+   "id": "fil067",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang tulang walang sukat at walang tugma ay tinatawag na:",
+   "c": [
+    "Tanaga",
+    "Soneto",
+    "Malayang taludturan",
+    "Awit"
+   ],
+   "a": 2,
+   "r": "Ang malayang taludturan (free verse) ay walang tiyak na sukat at tugma; pinasikat ni Alejandro G. Abadilla sa Filipino.",
+   "w": [
+    "Ang tanaga ay may 7 pantig at tugma.",
+    "Ang soneto ay may 14 na taludtod at karaniwang may sukat at tugma.",
+    null,
+    "Ang awit ay may 12 pantig at tugma."
+   ],
+   "tip": "Malayang taludturan = Alejandro G. Abadilla (“Ako ang Daigdig”)."
+  },
+  {
+   "id": "fil068",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang tulang “Ako ang Daigdig” ay isinulat ni:",
+   "c": [
+    "Alejandro G. Abadilla",
+    "Jose Corazon de Jesus",
+    "Lope K. Santos",
+    "Florentino Collantes"
+   ],
+   "a": 0,
+   "r": "Isinulat ni Alejandro G. Abadilla ang “Ako ang Daigdig,” isang halimbawa ng malayang taludturan.",
+   "w": [
+    null,
+    "Si de Jesus ay kilala sa “Isang Punong Kahoy” at balagtasan.",
+    "Si Lope K. Santos ay nobelista at balarilista.",
+    "Si Collantes ay makata ng balagtasan."
+   ],
+   "tip": "Ako ang Daigdig = A.G. Abadilla."
+  },
+  {
+   "id": "fil069",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Isang Punong Kahoy” ay tula ni:",
+   "c": [
+    "Amado V. Hernandez",
+    "Jose Corazon de Jesus",
+    "Virgilio Almario",
+    "Teodoro Agoncillo"
+   ],
+   "a": 1,
+   "r": "Isinulat ni Jose Corazon de Jesus (Huseng Batute) ang “Isang Punong Kahoy.”",
+   "w": [
+    "Si Hernandez ang sumulat ng “Isang Dipang Langit.”",
+    null,
+    "Si Almario (Rio Alma) ay kontemporaryong makata at Pambansang Alagad ng Sining.",
+    "Si Agoncillo ay mananalaysay."
+   ],
+   "tip": "Huseng Batute = Jose Corazon de Jesus."
+  },
+  {
+   "id": "fil070",
+   "t": "Panitikan",
+   "d": "average",
+   "q": "Ang “Isang Dipang Langit” ay isinulat ni Amado V. Hernandez habang siya ay:",
+   "c": [
+    "Nakabilanggo",
+    "Nasa ibang bansa",
+    "Nagtuturo",
+    "Nasa digmaan"
+   ],
+   "a": 0,
+   "r": "Isinulat ito ni Hernandez habang nakakulong dahil sa pagkakaugnay sa kilusang manggagawa.",
+   "w": [
+    null,
+    "Hindi ito isinulat sa ibang bansa.",
+    "Hindi ito tungkol sa pagtuturo.",
+    "Hindi ito isinulat sa digmaan."
+   ],
+   "tip": "Isang Dipang Langit = tula ng bilanggo (Amado V. Hernandez)."
+  },
+  {
+   "id": "fil071",
+   "t": "Ortograpiya",
+   "d": "average",
+   "q": "Ayon sa Ortograpiyang Pambansa (KWF), ilang titik mayroon ang makabagong alpabetong Filipino?",
+   "c": [
+    "26",
+    "20",
+    "28",
+    "31"
+   ],
+   "a": 2,
+   "r": "Ang alpabetong Filipino ay may 28 titik: ang 26 ng alpabetong Ingles kasama ang Ñ at NG.",
+   "w": [
+    "Ang 26 ay alpabetong Ingles.",
+    "Ang 20 titik ay ang Abakada ni Lope K. Santos.",
+    null,
+    "Ang 31 ay ang Pinagyamang Alpabeto (1976)."
+   ],
+   "tip": "Abakada = 20; Pinagyamang Alpabeto = 31; Alpabetong Filipino (1987) = 28."
+  },
+  {
+   "id": "fil072",
+   "t": "Ortograpiya",
+   "d": "average",
+   "q": "Ilang titik ang Abakada na ipinakilala ni Lope K. Santos?",
+   "c": [
+    "17",
+    "28",
+    "26",
+    "20"
+   ],
+   "a": 3,
+   "r": "Ang Abakada ay may 20 titik: 5 patinig at 15 katinig.",
+   "w": [
+    "Ang 17 ay walang kaugnayan sa Abakada; ang Baybayin ay may 17 simbolo (3 patinig, 14 katinig).",
+    "Ang 28 ay makabagong alpabeto.",
+    "Ang 26 ay alpabetong Ingles.",
+    null
+   ],
+   "tip": "Abakada: 20 titik (a, b, k, d, e, g, h, i, l, m, n, ng, o, p, r, s, t, u, w, y)."
+  },
+  {
+   "id": "fil073",
+   "t": "Ortograpiya",
+   "d": "average",
+   "q": "Ang sinaunang sistema ng pagsulat ng mga Pilipino bago dumating ang Kastila ay:",
+   "c": [
+    "Alibata ng Kastila",
+    "Abakada",
+    "Baybayin",
+    "Romanisadong alpabeto"
+   ],
+   "a": 2,
+   "r": "Ang Baybayin ay katutubong sistema ng pagsulat na pantig-pantig ang yunit (abugida).",
+   "w": [
+    "Walang 'alibata ng Kastila'; ang 'alibata' ay katawagang ibinigay ni Paul Versoza sa Baybayin noong 1914.",
+    "Ang Abakada ay ipinakilala noong 1940.",
+    null,
+    "Ang romanisadong alpabeto ay dala ng Kastila."
+   ],
+   "tip": "Baybayin = katutubong pagsulat; bawat simbolo ay isang pantig."
+  },
+  {
+   "id": "fil074",
+   "t": "Ortograpiya",
+   "d": "average",
+   "q": "Alin ang wastong baybay ng hiram na salitang “psychology” sa Filipino ayon sa karaniwang panuntunan ng pagbaybay ayon sa bigkas?",
+   "c": [
+    "Psaykolohiya",
+    "Sikolohiya",
+    "Saykoloji",
+    "Psikolohiya"
+   ],
+   "a": 1,
+   "r": "Ang “sikolohiya” ay hiram mula sa Kastila (psicología) at binabaybay ayon sa bigkas.",
+   "w": [
+    "Hindi binibigkas ang 'p' sa simula.",
+    null,
+    "Hindi ito tamang anyo sa Filipino.",
+    "Hindi binibigkas ang 'p'."
+   ],
+   "tip": "Hiram na salita: unahin ang katumbas sa Filipino/Kastila, baybayin ayon sa bigkas."
+  },
+  {
+   "id": "fil075",
+   "t": "Ortograpiya",
+   "d": "average",
+   "q": "Alin ang wastong gamit ng gitling?",
+   "c": [
+    "Mag-aaral",
+    "Pag aaral",
+    "Magaaral (bilang 'estudyante')",
+    "Nag-lakad"
+   ],
+   "a": 0,
+   "r": "Ginagamitan ng gitling kapag ang panlaping nagtatapos sa katinig ay sinusundan ng salitang-ugat na nagsisimula sa patinig: mag-aaral.",
+   "w": [
+    null,
+    "Dapat may gitling: pag-aaral.",
+    "Kailangan ng gitling para malinaw ang bigkas at kahulugan.",
+    "Walang gitling kapag katinig ang simula ng salitang-ugat: naglakad."
+   ],
+   "tip": "Gitling: panlaping nagtatapos sa katinig + salitang-ugat na nagsisimula sa patinig (mag-ama, pag-asa)."
+  },
+  {
+   "id": "fil076",
+   "t": "Ortograpiya",
+   "d": "average",
+   "q": "Alin ang wastong pagsulat ng oras at petsa sa Filipino?",
+   "c": [
+    "ika-lima ng Hunyo",
+    "ika 5 ng Hunyo",
+    "ikalima ng hunyo (maliit ang h)",
+    "ika-5 ng Hunyo"
+   ],
+   "a": 3,
+   "r": "Ginigitlingan ang “ika-” kapag sinusundan ng numero: ika-5. Malaking titik ang buwan.",
+   "w": [
+    "Kapag isinulat nang salita, walang gitling: ikalima.",
+    "Kailangan ng gitling sa pagitan ng ika at numero.",
+    "Malaking titik ang simula ng pangalan ng buwan.",
+    null
+   ],
+   "tip": "ika- + numero = may gitling (ika-5); ika + salita = walang gitling (ikalima)."
+  },
+  {
+   "id": "fil077",
+   "t": "Pagtuturo",
+   "d": "average",
+   "q": "Ang apat na makrong kasanayang pangwika ay:",
+   "c": [
+    "Pakikinig, panonood, pagbasa, pagguhit",
+    "Pagbasa, pagsulat, pagbilang, pag-iisip",
+    "Pakikinig, pagsasalita, pagbasa, pagsulat",
+    "Pagsasalita, pag-awit, pagsulat, pagbasa"
+   ],
+   "a": 2,
+   "r": "Ang tradisyonal na apat na makrong kasanayan ay pakikinig, pagsasalita, pagbasa at pagsulat. Idinagdag ng K–12 ang panonood bilang ikalima.",
+   "w": [
+    "Hindi bahagi ng makrong kasanayan ang pagguhit.",
+    "Ang pagbilang ay hindi kasanayang pangwika.",
+    null,
+    "Hindi bahagi ang pag-awit."
+   ],
+   "tip": "Makro: pakikinig, pagsasalita, pagbasa, pagsulat (+ panonood sa K–12)."
+  },
+  {
+   "id": "fil078",
+   "t": "Pagtuturo",
+   "d": "average",
+   "q": "Ang paraan ng pagtuturo na nagsisimula sa mga halimbawa bago ibigay ang tuntunin ay:",
+   "c": [
+    "Panayam",
+    "Pabuod (deduktibo)",
+    "Tradisyonal na pagsasaulo",
+    "Pasaklaw (induktibo)"
+   ],
+   "a": 3,
+   "r": "Sa pamaraang induktibo, sinusuri muna ang mga halimbawa hanggang mabuo ng mag-aaral ang tuntunin.",
+   "w": [
+    "Ang panayam ay pagbibigay ng impormasyon ng guro.",
+    "Ang deduktibo ay nagsisimula sa tuntunin bago ang halimbawa.",
+    "Ang pagsasaulo ay hindi nagsisimula sa halimbawa.",
+    null
+   ],
+   "tip": "Induktibo: halimbawa → tuntunin. Deduktibo: tuntunin → halimbawa."
+  },
+  {
+   "id": "fil079",
+   "t": "Pagtuturo",
+   "d": "average",
+   "q": "Sa pagtuturo ng wika, ang dulog na nakatuon sa paggamit ng wika sa tunay na sitwasyon ng komunikasyon ay:",
+   "c": [
+    "Communicative Language Teaching",
+    "Grammar-Translation Method",
+    "Audio-Lingual Method",
+    "Direct Method"
+   ],
+   "a": 0,
+   "r": "Ang CLT ay nakatuon sa kakayahang komunikatibo at paggamit ng wika sa makabuluhang konteksto.",
+   "w": [
+    null,
+    "Ang Grammar-Translation ay nakatuon sa tuntunin at pagsasalin.",
+    "Ang Audio-Lingual ay nakatuon sa pag-uulit at drill.",
+    "Ang Direct Method ay nagtuturo sa target na wika nang walang pagsasalin, pero hindi ito nakatuon sa komunikatibong gawain."
+   ],
+   "tip": "Tunay na komunikasyon = CLT; drill = Audio-Lingual."
+  },
+  {
+   "id": "fil080",
+   "t": "Pagtuturo",
+   "d": "average",
+   "q": "Ang kakayahang gamitin ang wika nang angkop sa sitwasyon, kausap at layunin ay tinatawag na kakayahang:",
+   "c": [
+    "Gramatikal",
+    "Sosyolinggwistiko",
+    "Diskorsal",
+    "Istratedyik"
+   ],
+   "a": 1,
+   "r": "Ang sosyolinggwistikong kakayahan ay angkop na paggamit ng wika ayon sa konteksto (sino, saan, kailan, bakit).",
+   "w": [
+    "Ang gramatikal ay kaalaman sa tuntunin ng wika.",
+    null,
+    "Ang diskorsal ay pag-uugnay ng mga pahayag para makabuo ng makabuluhang teksto.",
+    "Ang istratedyik ay paggamit ng paraan para malampasan ang suliranin sa komunikasyon."
+   ],
+   "tip": "Canale at Swain: gramatikal, sosyolinggwistiko, diskorsal, istratedyik."
+  },
+  {
+   "id": "fil081",
+   "t": "Pagtuturo",
+   "d": "average",
+   "q": "Ang paggamit ng kumpas, ibang salita o paliwanag kapag hindi maalala ang tamang salita ay halimbawa ng kakayahang:",
+   "c": [
+    "Lingguwistiko",
+    "Gramatikal",
+    "Diskorsal",
+    "Istratedyik"
+   ],
+   "a": 3,
+   "r": "Ang kakayahang istratedyik ay paggamit ng berbal at di-berbal na estratehiya upang mapunan ang kakulangan sa komunikasyon.",
+   "w": [
+    "Ang lingguwistiko ay kaalaman sa estruktura ng wika.",
+    "Ang gramatikal ay tungkol sa tuntunin.",
+    "Ang diskorsal ay tungkol sa kaugnayan ng mga pangungusap.",
+    null
+   ],
+   "tip": "Lusot sa problema sa komunikasyon = istratedyik."
+  },
+  {
+   "id": "fil082",
+   "t": "Pagbasa",
+   "d": "average",
+   "q": "Ang mabilisang pagbasa upang makuha ang pangkalahatang ideya ng teksto ay:",
+   "c": [
+    "Skimming",
+    "Scanning",
+    "Kritikal na pagbasa",
+    "Malakas na pagbasa"
+   ],
+   "a": 0,
+   "r": "Ang skimming ay mabilis na pagbasa para sa kabuuang diwa.",
+   "w": [
+    null,
+    "Ang scanning ay paghahanap ng tiyak na impormasyon.",
+    "Ang kritikal na pagbasa ay masusing pagsusuri at pagtataya.",
+    "Ang malakas na pagbasa ay pagbigkas nang may tinig."
+   ],
+   "tip": "Skimming = pangkalahatang ideya; scanning = tiyak na detalye."
+  },
+  {
+   "id": "fil083",
+   "t": "Pagbasa",
+   "d": "average",
+   "q": "Ang paghahanap ng tiyak na petsa o pangalan sa isang teksto nang hindi binabasa ang kabuuan ay:",
+   "c": [
+    "Previewing",
+    "Skimming",
+    "Scanning",
+    "Re-reading"
+   ],
+   "a": 2,
+   "r": "Ang scanning ay paghahanap ng tiyak na impormasyon.",
+   "w": [
+    "Ang previewing ay pagtingin muna sa pamagat, subtitle at larawan bago bumasa.",
+    "Ang skimming ay para sa kabuuang diwa.",
+    null,
+    "Ang re-reading ay muling pagbasa para sa mas malalim na pag-unawa."
+   ],
+   "tip": "Scanning = hanap ng detalye."
+  },
+  {
+   "id": "fil084",
+   "t": "Pagbasa",
+   "d": "average",
+   "q": "Sa teorya ng iskema sa pagbasa, ang pag-unawa ay nakasalalay sa:",
+   "c": [
+    "Bilis ng pagbasa",
+    "Dating kaalaman at karanasan ng mambabasa",
+    "Haba ng teksto",
+    "Laki ng titik"
+   ],
+   "a": 1,
+   "r": "Ayon sa teoryang iskema, iniuugnay ng mambabasa ang bagong impormasyon sa kanyang dating kaalaman upang makabuo ng pag-unawa.",
+   "w": [
+    "Hindi bilis ang batayan ng teoryang iskema.",
+    null,
+    "Hindi haba ng teksto ang sentro nito.",
+    "Hindi laki ng titik ang batayan."
+   ],
+   "tip": "Iskema = dating kaalaman ng mambabasa."
+  },
+  {
+   "id": "fil085",
+   "t": "Pagbasa",
+   "d": "average",
+   "q": "Ang teoryang pagbasa na nagsisimula sa pagkilala ng titik, salita at pangungusap tungo sa kabuuang kahulugan ay:",
+   "c": [
+    "Iskema",
+    "Top-down",
+    "Interaktibo",
+    "Bottom-up"
+   ],
+   "a": 3,
+   "r": "Sa bottom-up, nagsisimula ang pag-unawa sa maliliit na yunit ng teksto paakyat sa kahulugan.",
+   "w": [
+    "Ang iskema ay tungkol sa dating kaalaman, na kaugnay ng top-down.",
+    "Ang top-down ay nagsisimula sa kaalaman at hinuha ng mambabasa.",
+    "Ang interaktibo ay kombinasyon ng bottom-up at top-down.",
+    null
+   ],
+   "tip": "Bottom-up = mula teksto; top-down = mula mambabasa; interaktibo = pareho."
+  },
+  {
+   "id": "fil086",
+   "t": "Pagsulat",
+   "d": "average",
+   "q": "Ang tekstong naglalayong kumbinsihin ang mambabasa na tanggapin ang isang pananaw ay:",
+   "c": [
+    "Tekstong deskriptibo",
+    "Tekstong persuweysib",
+    "Tekstong naratibo",
+    "Tekstong prosidyural"
+   ],
+   "a": 1,
+   "r": "Ang tekstong persuweysib ay nanghihikayat o nangungumbinsi.",
+   "w": [
+    "Ang deskriptibo ay naglalarawan.",
+    null,
+    "Ang naratibo ay nagsasalaysay ng pangyayari.",
+    "Ang prosidyural ay nagbibigay ng hakbang sa paggawa."
+   ],
+   "tip": "Hikayat = persuweysib; larawan = deskriptibo; kuwento = naratibo; hakbang = prosidyural."
+  },
+  {
+   "id": "fil087",
+   "t": "Pagsulat",
+   "d": "average",
+   "q": "Ang tekstong nagpapaliwanag ng isang konsepto gamit ang datos at impormasyon, nang walang kinikilingan, ay:",
+   "c": [
+    "Tekstong naratibo",
+    "Tekstong argumentatibo",
+    "Tekstong impormatibo",
+    "Tekstong persuweysib"
+   ],
+   "a": 2,
+   "r": "Ang tekstong impormatibo (ekspositori) ay naglalahad ng impormasyon nang obhetibo.",
+   "w": [
+    "Ang naratibo ay nagsasalaysay.",
+    "Ang argumentatibo ay nagtatanggol ng posisyon gamit ang ebidensya.",
+    null,
+    "Ang persuweysib ay nanghihikayat, kadalasang gumagamit ng damdamin."
+   ],
+   "tip": "Impormatibo = paliwanag, obhetibo."
+  },
+  {
+   "id": "fil088",
+   "t": "Pagsulat",
+   "d": "average",
+   "q": "Sa sanaysay, ang bahaging naglalaman ng pangunahing paksa at umaakit sa mambabasa ay ang:",
+   "c": [
+    "Panimula",
+    "Katawan",
+    "Wakas",
+    "Talasanggunian"
+   ],
+   "a": 0,
+   "r": "Ang panimula ang naglalahad ng paksa at umaakit sa interes ng mambabasa.",
+   "w": [
+    null,
+    "Ang katawan ang nagpapaliwanag at nagpapalawak ng paksa.",
+    "Ang wakas ang nagbubuod o nag-iiwan ng kaisipan.",
+    "Ang talasanggunian ay listahan ng pinagkunan."
+   ],
+   "tip": "Sanaysay: panimula–katawan–wakas."
+  },
+  {
+   "id": "fil089",
+   "t": "Pagsulat",
+   "d": "average",
+   "q": "Ang sanaysay na personal, magaan ang tono at nagpapakita ng pananaw ng may-akda ay:",
+   "c": [
+    "Talumpati",
+    "Pormal na sanaysay",
+    "Pananaliksik",
+    "Di-pormal (pamilyar) na sanaysay"
+   ],
+   "a": 3,
+   "r": "Ang di-pormal na sanaysay ay personal at parang nakikipag-usap sa mambabasa.",
+   "w": [
+    "Ang talumpati ay binibigkas sa harap ng madla.",
+    "Ang pormal na sanaysay ay seryoso, obhetibo at maingat ang pananalita.",
+    "Ang pananaliksik ay sistematikong pag-aaral, hindi sanaysay na personal.",
+    null
+   ],
+   "tip": "Di-pormal = personal, magaan; pormal = obhetibo, seryoso."
+  },
+  {
+   "id": "fil090",
+   "t": "Pananaliksik",
+   "d": "average",
+   "q": "Sa isang papel-pananaliksik, ang bahaging naglalaman ng mga kaugnay na pag-aaral at literatura ay karaniwang nasa:",
+   "c": [
+    "Kabanata 4",
+    "Kabanata 1",
+    "Kabanata 2",
+    "Kabanata 5"
+   ],
+   "a": 2,
+   "r": "Sa karaniwang format, ang Kabanata 2 ay Mga Kaugnay na Literatura at Pag-aaral.",
+   "w": [
+    "Ang Kabanata 4 ay Presentasyon, Pagsusuri at Interpretasyon ng Datos.",
+    "Ang Kabanata 1 ay Ang Suliranin at Kaligiran nito.",
+    null,
+    "Ang Kabanata 5 ay Lagom, Kongklusyon at Rekomendasyon."
+   ],
+   "tip": "1 Suliranin; 2 RRL; 3 Metodolohiya; 4 Datos; 5 Lagom at Rekomendasyon."
+  },
+  {
+   "id": "fil091",
+   "t": "Pananaliksik",
+   "d": "average",
+   "q": "Ang paggamit ng ideya o pahayag ng iba nang hindi kinikilala ang pinagmulan ay:",
+   "c": [
+    "Plagiarismo",
+    "Paraphrasing",
+    "Pagsisipi",
+    "Pagbubuod"
+   ],
+   "a": 0,
+   "r": "Ang plagiarismo ay pag-angkin sa gawa o ideya ng iba nang walang pagkilala.",
+   "w": [
+    null,
+    "Ang paraphrasing ay muling pagpapahayag sa sariling salita, na dapat pa ring may pagkilala sa pinagkunan.",
+    "Ang pagsisipi ay paggamit ng eksaktong salita na may panipi at pagkilala.",
+    "Ang pagbubuod ay pagpapaikli ng ideya, na may pagkilala rin sa pinagmulan."
+   ],
+   "tip": "Walang pagkilala = plagiarismo, kahit isinalin o binago ang salita."
+  },
+  {
+   "id": "fil092",
+   "t": "Pananaliksik",
+   "d": "average",
+   "q": "Ang disenyo ng pananaliksik na gumagamit ng sarbey upang ilarawan ang kalagayan ng isang populasyon ay:",
+   "c": [
+    "Eksperimental",
+    "Deskriptibo",
+    "Historikal",
+    "Etnograpiko"
+   ],
+   "a": 1,
+   "r": "Ang deskriptibong pananaliksik ay naglalarawan ng kasalukuyang kalagayan, kadalasang gamit ang sarbey.",
+   "w": [
+    "Ang eksperimental ay may manipulasyon ng baryabol at kontrol na grupo.",
+    null,
+    "Ang historikal ay pag-aaral ng nakaraan gamit ang dokumento.",
+    "Ang etnograpiko ay malalim na pag-aaral ng kultura sa pamamagitan ng pakikisalamuha."
+   ],
+   "tip": "Sarbey ng kalagayan = deskriptibo; manipulasyon = eksperimental."
+  },
+  {
+   "id": "fil093",
+   "t": "Pagtataya",
+   "d": "average",
+   "q": "Sa pagtataya ng sanaysay ng mag-aaral, ang kasangkapang naglalaman ng pamantayan at antas ng kahusayan ay:",
+   "c": [
+    "Rubrik",
+    "Talaan ng ispesipikasyon",
+    "Anekdotal na tala",
+    "Checklist ng pagdalo"
+   ],
+   "a": 0,
+   "r": "Ang rubrik ay may pamantayan (hal. nilalaman, organisasyon, gramatika) at deskripsyon ng bawat antas.",
+   "w": [
+    null,
+    "Ang talaan ng ispesipikasyon ay plano ng pagsusulit ayon sa layunin at bilang ng aytem.",
+    "Ang anekdotal na tala ay obserbasyon sa kilos ng mag-aaral.",
+    "Ang checklist ng pagdalo ay para sa attendance."
+   ],
+   "tip": "Pagmamarka ng sulatin/performans = rubrik."
+  },
+  {
+   "id": "fil094",
+   "t": "Pagtataya",
+   "d": "average",
+   "q": "Ang pagtatayang isinasagawa habang nagaganap ang pagtuturo upang malaman kung kailangang baguhin ang aralin ay:",
+   "c": [
+    "Sumatibo",
+    "Formatibo",
+    "Diyagnostiko",
+    "Placement"
+   ],
+   "a": 1,
+   "r": "Ang pagtatayang formatibo ay ginagawa habang nagtuturo at ginagamit para ayusin ang pagtuturo.",
+   "w": [
+    "Ang sumatibo ay sa dulo ng yunit o markahan.",
+    null,
+    "Ang diyagnostiko ay bago magturo para malaman ang kalakasan at kahinaan.",
+    "Ang placement ay para sa paglalagay ng mag-aaral sa angkop na antas."
+   ],
+   "tip": "Habang = formatibo; dulo = sumatibo; bago = diyagnostiko."
+  },
+  {
+   "id": "fil095",
+   "t": "Pagtuturo",
+   "d": "average",
+   "q": "Ang Cloze test ay pagsusulit kung saan:",
+   "c": [
+    "Pinagtatapat ang dalawang hanay",
+    "Pinipili ang tamang sagot sa apat na pagpipilian",
+    "May mga salitang tinanggal sa talata na dapat punan ng mag-aaral",
+    "Isinusulat ang sariling sanaysay"
+   ],
+   "a": 2,
+   "r": "Sa Cloze test, tinatanggal ang bawat ikalimang salita (o iba pang pattern) at pinupunan ng mag-aaral gamit ang konteksto.",
+   "w": [
+    "Ito ang matching type.",
+    "Ito ang multiple choice.",
+    null,
+    "Ito ang pagsulat ng sanaysay."
+   ],
+   "tip": "Cloze = punan ang tinanggal na salita gamit ang konteksto."
+  },
+  {
+   "id": "fil096",
+   "t": "Kasaysayan ng Wika",
+   "d": "average",
+   "q": "Anong batas ang nagtakda na ang Agosto ay Buwan ng Wikang Pambansa?",
+   "c": [
+    "Konstitusyong 1987, Art. XIV",
+    "Batas Komonwelt Blg. 184",
+    "Kautusang Tagapagpaganap Blg. 134",
+    "Proklamasyon Blg. 1041 (1997)"
+   ],
+   "a": 3,
+   "r": "Ang Proklamasyon Blg. 1041 ni Pang. Fidel Ramos (1997) ang nagtakda na buong Agosto ay Buwan ng Wikang Pambansa.",
+   "w": [
+    "Ang Artikulo XIV ng Konstitusyon ang nagsabing Filipino ang wikang pambansa.",
+    "Ang Batas Komonwelt 184 ang lumikha ng Surian ng Wikang Pambansa.",
+    "Ang EO 134 ang nagpahayag na Tagalog ang batayan ng wikang pambansa.",
+    null
+   ],
+   "tip": "Proklamasyon 1041 (1997) = Agosto, Buwan ng Wika."
+  },
+  {
+   "id": "fil097",
+   "t": "Kasaysayan ng Wika",
+   "d": "average",
+   "q": "Ang ahensiyang pampamahalaan na kasalukuyang nangangasiwa sa pagpapaunlad ng wikang Filipino ay ang:",
+   "c": [
+    "Komisyon sa Wikang Filipino",
+    "Surian ng Wikang Pambansa",
+    "Linangan ng mga Wika sa Pilipinas",
+    "Pambansang Komisyon para sa Kultura at Sining"
+   ],
+   "a": 0,
+   "r": "Itinatag ng RA 7104 (1991) ang Komisyon sa Wikang Filipino (KWF).",
+   "w": [
+    null,
+    "Ang SWP ang unang ahensiya (1937), pinalitan na.",
+    "Ang LWP ang naging pangalan ng ahensiya bago ang KWF.",
+    "Ang NCCA ay para sa kultura at sining sa pangkalahatan."
+   ],
+   "tip": "SWP (1937) → LWP (1987) → KWF (RA 7104, 1991)."
+  },
+  {
+   "id": "fil098",
+   "t": "Gramatika",
+   "d": "average",
+   "q": "Alin ang pangungusap na nasa tinig na balintiyak (pokus sa layon)?",
+   "c": [
+    "Nagbasa si Ana sa silid.",
+    "Bumasa si Ana ng aklat.",
+    "Binasa ni Ana ang aklat.",
+    "Si Ana ay bumabasa."
+   ],
+   "a": 2,
+   "r": "Sa “Binasa ni Ana ang aklat,” ang paksa (ang aklat) ang tumatanggap ng kilos, kaya pokus sa layon.",
+   "w": [
+    "Ito ay pokus sa aktor.",
+    "Ito ay pokus sa aktor: si Ana ang paksa.",
+    null,
+    "Ito ay pokus sa aktor, nasa di-karaniwang ayos."
+   ],
+   "tip": "Paksa ang tagaganap = tahasan/aktor; paksa ang tumatanggap = balintiyak/layon."
+  },
+  {
+   "id": "fil099",
+   "t": "Gramatika",
+   "d": "average",
+   "q": "Alin ang pangungusap na nasa karaniwang ayos?",
+   "c": [
+    "Ang mga bata ay naglalaro sa parke.",
+    "Naglalaro ang mga bata sa parke.",
+    "Si Maria ay guro.",
+    "Ang bahay ay malaki."
+   ],
+   "a": 1,
+   "r": "Nasa karaniwang ayos ang pangungusap kapag nauuna ang panaguri (naglalaro) bago ang paksa (ang mga bata). Ang iba ay may “ay” at nauuna ang paksa, kaya di-karaniwang ayos.",
+   "w": [
+    "May 'ay' at nauna ang paksa: di-karaniwang ayos.",
+    null,
+    "May 'ay': di-karaniwang ayos.",
+    "May 'ay': di-karaniwang ayos."
+   ],
+   "tip": "Karaniwan: panaguri → paksa. Di-karaniwan: paksa + ay + panaguri."
+  },
+  {
+   "id": "fil100",
+   "t": "Gramatika",
+   "d": "average",
+   "q": "Ang pangungusap na “Kumain ka na ba?” ay pangungusap na:",
+   "c": [
+    "Padamdam",
+    "Pasalaysay",
+    "Pautos",
+    "Patanong"
+   ],
+   "a": 3,
+   "r": "Ito ay nagtatanong at nagtatapos sa tandang pananong.",
+   "w": [
+    "Ang padamdam ay nagpapahayag ng matinding damdamin.",
+    "Ang pasalaysay ay nagsasabi ng impormasyon.",
+    "Ang pautos ay nag-uutos o nakikiusap.",
+    null
+   ],
+   "tip": "Uri ayon sa gamit: pasalaysay, patanong, pautos/pakiusap, padamdam."
+  }
+ ]
+}
