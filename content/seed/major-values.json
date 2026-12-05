@@ -1,0 +1,2107 @@
+{
+ "area": "major-values",
+ "lessons": [],
+ "cards": [],
+ "items": [
+  {
+   "id": "val001",
+   "t": "Ethics",
+   "d": "average",
+   "q": "The branch of philosophy that studies right and wrong human conduct is:",
+   "c": [
+    "Aesthetics",
+    "Logic",
+    "Epistemology",
+    "Ethics"
+   ],
+   "a": 3,
+   "r": "Ethics (moral philosophy) studies what is morally right and good.",
+   "w": [
+    "Aesthetics studies beauty and art.",
+    "Logic studies correct reasoning.",
+    "Epistemology studies knowledge.",
+    null
+   ],
+   "tip": "Ethics = morality; epistemology = knowledge; metaphysics = reality."
+  },
+  {
+   "id": "val002",
+   "t": "Ethics",
+   "d": "average",
+   "q": "The ethical theory that judges an action by whether it produces the greatest happiness for the greatest number is:",
+   "c": [
+    "Utilitarianism",
+    "Deontology",
+    "Virtue ethics",
+    "Egoism"
+   ],
+   "a": 0,
+   "r": "Utilitarianism (Bentham, Mill) focuses on consequences that maximize overall happiness.",
+   "w": [
+    null,
+    "Deontology focuses on duty and rules, regardless of consequences.",
+    "Virtue ethics focuses on good character.",
+    "Egoism focuses on self-interest."
+   ],
+   "tip": "Utilitarian = consequences; deontology = duty; virtue = character."
+  },
+  {
+   "id": "val003",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Immanuel Kant's categorical imperative states that one should act only according to a rule that:",
+   "c": [
+    "Is approved by the majority",
+    "Brings you the most pleasure",
+    "You would want to become a universal law",
+    "Leads to the best outcome for yourself"
+   ],
+   "a": 2,
+   "r": "Kant's deontology says moral rules must be universalizable and treat people as ends, not merely as means.",
+   "w": [
+    "Majority approval is not Kant's test.",
+    "Seeking pleasure is hedonism.",
+    null,
+    "Self-interest is egoism."
+   ],
+   "tip": "Kant: universalize your maxim; treat persons as ends."
+  },
+  {
+   "id": "val004",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Aristotle taught that virtue is found in:",
+   "c": [
+    "Following divine commands only",
+    "The golden mean between excess and deficiency",
+    "Maximizing pleasure",
+    "Obeying the law at all times"
+   ],
+   "a": 1,
+   "r": "For Aristotle, courage, for example, is the mean between rashness and cowardice.",
+   "w": [
+    "Divine command theory is a different view.",
+    null,
+    "Maximizing pleasure is hedonism or utilitarianism.",
+    "Legalism is not Aristotle's virtue theory."
+   ],
+   "tip": "Golden mean: courage between rashness and cowardice."
+  },
+  {
+   "id": "val005",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Which theory holds that morality depends on the culture one belongs to?",
+   "c": [
+    "Kantian ethics",
+    "Natural law",
+    "Utilitarianism",
+    "Cultural relativism"
+   ],
+   "a": 3,
+   "r": "Cultural relativism says there is no universal standard; right and wrong depend on culture.",
+   "w": [
+    "Kant held that moral law is universal.",
+    "Natural law holds that moral principles are universal and grounded in human nature.",
+    "Utilitarianism uses a universal happiness principle.",
+    null
+   ],
+   "tip": "Relativism vs. universal theories like natural law."
+  },
+  {
+   "id": "val006",
+   "t": "Ethics",
+   "d": "average",
+   "q": "According to natural law ethics associated with Thomas Aquinas, the first principle is:",
+   "c": [
+    "Maximize pleasure",
+    "Do good and avoid evil",
+    "Obey the state",
+    "Follow your feelings"
+   ],
+   "a": 1,
+   "r": "Aquinas taught that the first precept of natural law is “good is to be done and pursued, and evil avoided.”",
+   "w": [
+    "Pleasure maximization is hedonism.",
+    null,
+    "Obedience to the state is not the first principle.",
+    "Feelings are not the first principle."
+   ],
+   "tip": "Natural law: do good, avoid evil."
+  },
+  {
+   "id": "val007",
+   "t": "Moral development",
+   "d": "average",
+   "q": "In Kohlberg's theory, a child who obeys rules to avoid punishment is at the:",
+   "c": [
+    "Postconventional level",
+    "Conventional level",
+    "Preconventional level",
+    "Formal operational stage"
+   ],
+   "a": 2,
+   "r": "The preconventional level is based on punishment and reward.",
+   "w": [
+    "The postconventional level is based on universal principles.",
+    "The conventional level is based on approval and law and order.",
+    null,
+    "Formal operational is a Piaget cognitive stage."
+   ],
+   "tip": "Pre (punishment/reward) → Conventional (approval/law) → Post (principles)."
+  },
+  {
+   "id": "val008",
+   "t": "Moral development",
+   "d": "average",
+   "q": "A student says, “I follow the rules because good students do that and my teacher will like me.” This reflects Kohlberg's:",
+   "c": [
+    "Good boy–good girl orientation (Stage 3)",
+    "Punishment-obedience (Stage 1)",
+    "Social contract (Stage 5)",
+    "Universal ethical principles (Stage 6)"
+   ],
+   "a": 0,
+   "r": "Stage 3 focuses on gaining approval and being seen as good.",
+   "w": [
+    null,
+    "Stage 1 is about avoiding punishment.",
+    "Stage 5 recognizes laws as social agreements that can change.",
+    "Stage 6 follows self-chosen universal principles."
+   ],
+   "tip": "Stage 3 = approval; Stage 4 = law and order."
+  },
+  {
+   "id": "val009",
+   "t": "Moral development",
+   "d": "average",
+   "q": "Carol Gilligan criticized Kohlberg's theory and proposed an ethics of:",
+   "c": [
+    "Power",
+    "Justice only",
+    "Duty",
+    "Care"
+   ],
+   "a": 3,
+   "r": "Gilligan argued that women's moral reasoning often emphasizes care and relationships.",
+   "w": [
+    "Power is not her theory.",
+    "Kohlberg emphasized justice.",
+    "Duty is Kant's focus.",
+    null
+   ],
+   "tip": "Gilligan = ethics of care."
+  },
+  {
+   "id": "val010",
+   "t": "Human person",
+   "d": "average",
+   "q": "The faculty of the human person that enables one to choose freely is the:",
+   "c": [
+    "Senses",
+    "Intellect",
+    "Will",
+    "Memory"
+   ],
+   "a": 2,
+   "r": "The will is the power to choose; the intellect is the power to know.",
+   "w": [
+    "Senses perceive.",
+    "The intellect knows and judges, but the will chooses.",
+    null,
+    "Memory recalls."
+   ],
+   "tip": "Intellect → truth; will → good (choice)."
+  },
+  {
+   "id": "val011",
+   "t": "Human person",
+   "d": "average",
+   "q": "Conscience is best described as:",
+   "c": [
+    "The practical judgment of reason about the moral goodness of an act",
+    "A feeling of guilt only",
+    "The rules of society",
+    "Fear of punishment"
+   ],
+   "a": 0,
+   "r": "Conscience is reason judging whether a particular act is right or wrong.",
+   "w": [
+    null,
+    "Guilt is a result; conscience is the judgment.",
+    "Social rules are external norms.",
+    "Fear of punishment is not conscience."
+   ],
+   "tip": "Conscience must be well-formed (educated)."
+  },
+  {
+   "id": "val012",
+   "t": "Human person",
+   "d": "average",
+   "q": "A conscience that judges something as right when it is actually wrong, because of ignorance, is a(n):",
+   "c": [
+    "Certain conscience",
+    "Erroneous conscience",
+    "Scrupulous conscience",
+    "Lax conscience"
+   ],
+   "a": 1,
+   "r": "An erroneous conscience is mistaken in its judgment.",
+   "w": [
+    "A certain conscience judges without doubt, but may be right or wrong.",
+    null,
+    "A scrupulous conscience sees sin where there is none.",
+    "A lax conscience takes serious matters lightly."
+   ],
+   "tip": "Scrupulous = sees sin everywhere; lax = careless."
+  },
+  {
+   "id": "val013",
+   "t": "Human acts",
+   "d": "average",
+   "q": "Acts done with knowledge, freedom and voluntariness are called:",
+   "c": [
+    "Human acts",
+    "Acts of man",
+    "Reflex acts",
+    "Biological acts"
+   ],
+   "a": 0,
+   "r": "Human acts (actus humanus) are deliberate and free, so they carry moral responsibility.",
+   "w": [
+    null,
+    "Acts of man are involuntary, like breathing or digestion.",
+    "Reflexes are not deliberate.",
+    "Biological processes are acts of man."
+   ],
+   "tip": "Human acts = moral responsibility; acts of man = no moral value."
+  },
+  {
+   "id": "val014",
+   "t": "Human acts",
+   "d": "average",
+   "q": "Which factor can lessen moral responsibility by affecting knowledge?",
+   "c": [
+    "Habit",
+    "Ignorance",
+    "Fear",
+    "Violence"
+   ],
+   "a": 1,
+   "r": "Ignorance affects the knowledge needed for a human act.",
+   "w": [
+    "Habit affects voluntariness.",
+    null,
+    "Fear affects freedom.",
+    "Violence affects freedom."
+   ],
+   "tip": "Modifiers of human acts: ignorance, passion, fear, violence, habit."
+  },
+  {
+   "id": "val015",
+   "t": "Human acts",
+   "d": "average",
+   "q": "Ignorance that can be removed by ordinary diligence but is not removed is:",
+   "c": [
+    "Antecedent passion",
+    "Invincible ignorance",
+    "Vincible ignorance",
+    "Consequent passion"
+   ],
+   "a": 2,
+   "r": "Vincible ignorance can be overcome; it does not fully excuse responsibility.",
+   "w": [
+    "Passions are emotions, not ignorance.",
+    "Invincible ignorance cannot be overcome and excuses.",
+    null,
+    "Passions are emotions, not ignorance."
+   ],
+   "tip": "Vincible = could have known; invincible = could not know."
+  },
+  {
+   "id": "val016",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "The Filipino trait of shared identity with others, considered the core value of Filipino personhood by Virgilio Enriquez, is:",
+   "c": [
+    "Bahala na",
+    "Hiya",
+    "Amor propio",
+    "Kapwa"
+   ],
+   "a": 3,
+   "r": "In Sikolohiyang Pilipino, kapwa (shared self) is the core value.",
+   "w": [
+    "Bahala na is determination or fatalism.",
+    "Hiya is a surface value of propriety.",
+    "Amor propio is self-esteem.",
+    null
+   ],
+   "tip": "Enriquez: kapwa = core; pakikiramdam = pivotal."
+  },
+  {
+   "id": "val017",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "Who is the Father of Sikolohiyang Pilipino?",
+   "c": [
+    "Virgilio Enriquez",
+    "Jaime Bulatao",
+    "F. Landa Jocano",
+    "Patricia Licuanan"
+   ],
+   "a": 0,
+   "r": "Virgilio Enriquez founded the indigenous Filipino psychology movement.",
+   "w": [
+    null,
+    "Bulatao studied split-level Christianity.",
+    "Jocano was an anthropologist of Filipino values.",
+    "Licuanan led the Moral Recovery Program report."
+   ],
+   "tip": "Sikolohiyang Pilipino = Enriquez."
+  },
+  {
+   "id": "val018",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "The Moral Recovery Program (1988) identified which as a STRENGTH of the Filipino character?",
+   "c": [
+    "Kanya-kanya syndrome",
+    "Colonial mentality",
+    "Family orientation",
+    "Lack of self-analysis"
+   ],
+   "a": 2,
+   "r": "The study, led by Patricia Licuanan, listed strengths such as pakikipagkapwa-tao, family orientation, joy and humor, flexibility, faith, hard work and the ability to survive.",
+   "w": [
+    "Kanya-kanya syndrome was listed as a weakness.",
+    "Colonial mentality was listed as a weakness.",
+    null,
+    "Lack of self-analysis was listed as a weakness."
+   ],
+   "tip": "Strengths: family, kapwa, humor, faith, hardwork. Weaknesses: colonial mentality, kanya-kanya, ningas cogon."
+  },
+  {
+   "id": "val019",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "The Filipino habit of starting projects enthusiastically and then losing interest quickly is:",
+   "c": [
+    "Bayanihan",
+    "Ningas cogon",
+    "Pakikisama",
+    "Delicadeza"
+   ],
+   "a": 1,
+   "r": "Ningas cogon compares it to cogon grass, which burns quickly and dies out.",
+   "w": [
+    "Bayanihan is community cooperation.",
+    null,
+    "Pakikisama is getting along with others.",
+    "Delicadeza is a sense of propriety."
+   ],
+   "tip": "Ningas cogon = quick start, quick quit."
+  },
+  {
+   "id": "val020",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "Bayanihan is best illustrated by:",
+   "c": [
+    "A person who refuses to share",
+    "A student cheating in an exam",
+    "A politician seeking favors",
+    "Neighbors helping carry a family's house to a new location"
+   ],
+   "a": 3,
+   "r": "Bayanihan is communal unity and cooperation, traditionally shown by moving a nipa hut together.",
+   "w": [
+    "Refusing to share is selfishness.",
+    "Cheating is dishonesty.",
+    "Seeking favors is patronage.",
+    null
+   ],
+   "tip": "Bayanihan = community spirit."
+  },
+  {
+   "id": "val021",
+   "t": "Family",
+   "d": "average",
+   "q": "The 1987 Constitution recognizes the family as:",
+   "c": [
+    "A private matter outside the State's concern",
+    "The foundation of the nation",
+    "A purely economic unit",
+    "An institution under the Church only"
+   ],
+   "a": 1,
+   "r": "Article XV states that the Filipino family is the foundation of the nation.",
+   "w": [
+    "The State protects and strengthens the family.",
+    null,
+    "The family is not purely economic.",
+    "The State has duties to the family."
+   ],
+   "tip": "Art. XV = The Family."
+  },
+  {
+   "id": "val022",
+   "t": "Family",
+   "d": "average",
+   "q": "Under the Family Code, the minimum age to marry is:",
+   "c": [
+    "25",
+    "16",
+    "21",
+    "18"
+   ],
+   "a": 3,
+   "r": "Article 5 of the Family Code sets 18 as the minimum age; RA 11596 (2021) also prohibits child marriage.",
+   "w": [
+    "Ages 21–25 need parental advice, not consent.",
+    "16 is not legal under current law.",
+    "Ages 18–21 need parental consent, but 18 is the minimum.",
+    null
+   ],
+   "tip": "18–21: parental consent; 21–25: parental advice."
+  },
+  {
+   "id": "val023",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "The Universal Declaration of Human Rights was adopted by the UN in:",
+   "c": [
+    "1966",
+    "1945",
+    "1948",
+    "1989"
+   ],
+   "a": 2,
+   "r": "The UDHR was adopted on December 10, 1948, now Human Rights Day.",
+   "w": [
+    "1966 is when the two International Covenants were adopted.",
+    "The UN was founded in 1945.",
+    null,
+    "1989 is the Convention on the Rights of the Child."
+   ],
+   "tip": "UDHR = Dec 10, 1948; CRC = 1989."
+  },
+  {
+   "id": "val024",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "The UN Convention on the Rights of the Child defines a child as a person below:",
+   "c": [
+    "18 years old",
+    "12 years old",
+    "15 years old",
+    "21 years old"
+   ],
+   "a": 0,
+   "r": "The CRC defines a child as every human being below 18, unless majority is attained earlier under national law.",
+   "w": [
+    null,
+    "12 is too young.",
+    "15 is too young.",
+    "21 is above the CRC definition."
+   ],
+   "tip": "Child = below 18."
+  },
+  {
+   "id": "val025",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "Which law protects children against abuse, exploitation and discrimination?",
+   "c": [
+    "RA 9262",
+    "RA 7610",
+    "RA 10627",
+    "RA 9344"
+   ],
+   "a": 1,
+   "r": "RA 7610 provides special protection to children against abuse, exploitation and discrimination.",
+   "w": [
+    "RA 9262 covers violence against women and their children.",
+    null,
+    "RA 10627 is the Anti-Bullying Act.",
+    "RA 9344 is the Juvenile Justice and Welfare Act."
+   ],
+   "tip": "7610 child abuse; 10627 anti-bullying; 9344 juvenile justice."
+  },
+  {
+   "id": "val026",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "The Juvenile Justice and Welfare Act (RA 9344, as amended) sets the minimum age of criminal responsibility at:",
+   "c": [
+    "15 years old",
+    "12 years old",
+    "9 years old",
+    "18 years old"
+   ],
+   "a": 0,
+   "r": "A child 15 years old or below at the time of the offense is exempt from criminal liability but undergoes intervention.",
+   "w": [
+    null,
+    "Proposals to lower it to 12 have been debated but not enacted.",
+    "9 was the old age under the Revised Penal Code.",
+    "18 is the age of majority."
+   ],
+   "tip": "RA 9344: 15 and below = exempt."
+  },
+  {
+   "id": "val027",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "The Anti-Bullying Act of 2013 requires all elementary and secondary schools to:",
+   "c": [
+    "Hire police officers",
+    "Expel all bullies immediately",
+    "Ban the use of phones",
+    "Adopt policies to address bullying"
+   ],
+   "a": 3,
+   "r": "RA 10627 requires schools to adopt anti-bullying policies, including prevention, reporting and intervention.",
+   "w": [
+    "Hiring police is not required.",
+    "Expulsion is not automatic; the law focuses on intervention.",
+    "Phone bans are not required.",
+    null
+   ],
+   "tip": "RA 10627 = school anti-bullying policies."
+  },
+  {
+   "id": "val028",
+   "t": "Social responsibility",
+   "d": "average",
+   "q": "The principle that higher levels of society should not take over what lower levels can do themselves is:",
+   "c": [
+    "Common good",
+    "Solidarity",
+    "Subsidiarity",
+    "Stewardship"
+   ],
+   "a": 2,
+   "r": "Subsidiarity says decisions should be made at the lowest competent level, such as the family or community.",
+   "w": [
+    "The common good is the sum of conditions that let all flourish.",
+    "Solidarity is commitment to the good of all.",
+    null,
+    "Stewardship is responsible care of creation."
+   ],
+   "tip": "Catholic social teaching: dignity, common good, subsidiarity, solidarity."
+  },
+  {
+   "id": "val029",
+   "t": "Social responsibility",
+   "d": "average",
+   "q": "Solidarity, as a social value, means:",
+   "c": [
+    "Working only for one's family",
+    "A firm commitment to the common good, recognizing that we are all responsible for all",
+    "Avoiding involvement in community issues",
+    "Competing to be the best"
+   ],
+   "a": 1,
+   "r": "Solidarity recognizes interdependence and shared responsibility.",
+   "w": [
+    "This is family-centeredness.",
+    null,
+    "This is indifference.",
+    "Competition is not solidarity."
+   ],
+   "tip": "Solidarity = “we are all responsible for all.”"
+  },
+  {
+   "id": "val030",
+   "t": "Social responsibility",
+   "d": "average",
+   "q": "Taking care of the environment as a responsibility to future generations reflects the value of:",
+   "c": [
+    "Individualism",
+    "Materialism",
+    "Stewardship",
+    "Consumerism"
+   ],
+   "a": 2,
+   "r": "Stewardship means caring for resources entrusted to us.",
+   "w": [
+    "Individualism prioritizes self.",
+    "Materialism values possessions above all.",
+    null,
+    "Consumerism promotes excessive buying."
+   ],
+   "tip": "Stewardship = responsible care."
+  },
+  {
+   "id": "val031",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "A teaching approach where students clarify their own values by choosing, prizing and acting is:",
+   "c": [
+    "Values clarification",
+    "Indoctrination",
+    "Moralizing",
+    "Lecture"
+   ],
+   "a": 0,
+   "r": "Raths, Harmin and Simon's values clarification guides students through choosing freely, prizing and acting on values.",
+   "w": [
+    null,
+    "Indoctrination imposes values without reflection.",
+    "Moralizing preaches values.",
+    "Lecture delivers information."
+   ],
+   "tip": "Values clarification: choose → prize → act."
+  },
+  {
+   "id": "val032",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "Presenting a moral dilemma and asking students to discuss possible actions and reasons is the:",
+   "c": [
+    "Demonstration method",
+    "Rote memorization approach",
+    "Inculcation approach",
+    "Moral dilemma discussion approach"
+   ],
+   "a": 3,
+   "r": "Moral dilemma discussions (Kohlberg's approach) stimulate moral reasoning.",
+   "w": [
+    "Demonstration shows a process.",
+    "Memorization does not develop reasoning.",
+    "Inculcation instills specific values.",
+    null
+   ],
+   "tip": "Dilemmas move reasoning to higher stages."
+  },
+  {
+   "id": "val033",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "The most effective way for a teacher to teach honesty is to:",
+   "c": [
+    "Punish all dishonesty publicly",
+    "Give long lectures on honesty",
+    "Model honesty in everyday actions",
+    "Assign essays only"
+   ],
+   "a": 2,
+   "r": "Values are caught as much as taught; modeling is powerful.",
+   "w": [
+    "Public punishment can harm dignity.",
+    "Lectures alone are less effective.",
+    null,
+    "Essays alone are not enough."
+   ],
+   "tip": "Values are caught, not only taught."
+  },
+  {
+   "id": "val034",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "In the DepEd K–12 curriculum, values education in Grades 1–10 is taught through the subject:",
+   "c": [
+    "Mother Tongue",
+    "Araling Panlipunan",
+    "MAPEH",
+    "Edukasyon sa Pagpapakatao (EsP)"
+   ],
+   "a": 3,
+   "r": "EsP is the K–10 values education subject. Under the MATATAG curriculum, Grades 1–6 call it Good Manners and Right Conduct (GMRC) and Grades 7–10 call it Values Education.",
+   "w": [
+    "Mother Tongue is language.",
+    "Araling Panlipunan is social studies.",
+    "MAPEH is arts and health.",
+    null
+   ],
+   "tip": "EsP / GMRC / Values Education (MATATAG)."
+  },
+  {
+   "id": "val035",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "RA 11476 (2020) institutionalized which subjects in K–12?",
+   "c": [
+    "Good Manners and Right Conduct and Values Education",
+    "Mandarin and Spanish",
+    "Coding and Robotics",
+    "Financial Literacy"
+   ],
+   "a": 0,
+   "r": "The GMRC and Values Education Act made GMRC (Grades 1–6) and Values Education (Grades 7–10) core subjects.",
+   "w": [
+    null,
+    "Foreign languages are not covered by this law.",
+    "Coding is not this law.",
+    "Financial literacy is not this law."
+   ],
+   "tip": "RA 11476 = GMRC and Values Education Act."
+  },
+  {
+   "id": "val036",
+   "t": "Philosophy of the human person",
+   "d": "average",
+   "q": "Socrates' famous statement “The unexamined life is not worth living” emphasizes:",
+   "c": [
+    "Wealth and success",
+    "Self-knowledge and reflection",
+    "Physical strength",
+    "Obedience to rulers"
+   ],
+   "a": 1,
+   "r": "Socrates urged people to examine their beliefs and actions.",
+   "w": [
+    "Socrates did not value wealth as the goal.",
+    null,
+    "Physical strength is not his point.",
+    "He questioned authority rather than simply obeying."
+   ],
+   "tip": "Socrates: “Know thyself.”"
+  },
+  {
+   "id": "val037",
+   "t": "Philosophy of the human person",
+   "d": "average",
+   "q": "Which philosopher described the human person as a “rational animal”?",
+   "c": [
+    "Sartre",
+    "Descartes",
+    "Aristotle",
+    "Confucius"
+   ],
+   "a": 2,
+   "r": "Aristotle defined humans by their capacity for reason.",
+   "w": [
+    "Sartre said “existence precedes essence.”",
+    "Descartes said “I think, therefore I am.”",
+    null,
+    "Confucius focused on harmony and proper relationships."
+   ],
+   "tip": "Aristotle = rational animal; Descartes = cogito."
+  },
+  {
+   "id": "val038",
+   "t": "Philosophy of the human person",
+   "d": "average",
+   "q": "Jean-Paul Sartre's idea that “existence precedes essence” means that:",
+   "c": [
+    "People define who they are through their choices",
+    "Human nature is fixed at birth",
+    "God determines every action",
+    "Society creates the individual completely"
+   ],
+   "a": 0,
+   "r": "Existentialism holds that humans first exist and then create their essence by free choices.",
+   "w": [
+    null,
+    "This is the opposite of Sartre's view.",
+    "Sartre was an atheist existentialist.",
+    "Sartre emphasized individual freedom."
+   ],
+   "tip": "Existentialism = freedom + responsibility."
+  },
+  {
+   "id": "val039",
+   "t": "Philosophy of the human person",
+   "d": "average",
+   "q": "Martin Buber's “I–Thou” relationship refers to:",
+   "c": [
+    "Treating others as objects to use",
+    "Treating others as persons in genuine dialogue",
+    "Relating only to God",
+    "Relationships based on contracts"
+   ],
+   "a": 1,
+   "r": "Buber contrasted “I–Thou” (person to person) with “I–It” (person to object).",
+   "w": [
+    "Using others is “I–It.”",
+    null,
+    "Buber includes human relationships.",
+    "Contracts are not his focus."
+   ],
+   "tip": "I–Thou = genuine encounter; I–It = use."
+  },
+  {
+   "id": "val040",
+   "t": "Ethics",
+   "d": "average",
+   "q": "The principle of double effect allows an action with a bad side effect if, among other conditions:",
+   "c": [
+    "The action is approved by the majority",
+    "The bad effect is the means to the good effect",
+    "The good intention justifies any means",
+    "The bad effect is not intended and there is a proportionate reason"
+   ],
+   "a": 3,
+   "r": "The bad effect must be foreseen but unintended, not the means to the good, with a proportionate reason.",
+   "w": [
+    "Majority approval is not a condition.",
+    "The bad effect must not be the means.",
+    "The end does not justify any means.",
+    null
+   ],
+   "tip": "Double effect: act good/neutral; bad unintended; not the means; proportionate."
+  },
+  {
+   "id": "val041",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Which of the following is a cardinal virtue?",
+   "c": [
+    "Charity",
+    "Faith",
+    "Hope",
+    "Prudence"
+   ],
+   "a": 3,
+   "r": "The four cardinal virtues are prudence, justice, fortitude and temperance.",
+   "w": [
+    "Charity is a theological virtue.",
+    "Faith is a theological virtue.",
+    "Hope is a theological virtue.",
+    null
+   ],
+   "tip": "Cardinal: prudence, justice, fortitude, temperance. Theological: faith, hope, charity."
+  },
+  {
+   "id": "val042",
+   "t": "Ethics",
+   "d": "average",
+   "q": "The virtue that moderates the desire for pleasure is:",
+   "c": [
+    "Fortitude",
+    "Temperance",
+    "Justice",
+    "Prudence"
+   ],
+   "a": 1,
+   "r": "Temperance ensures self-control and balance in pleasures.",
+   "w": [
+    "Fortitude is courage in difficulty.",
+    null,
+    "Justice gives each their due.",
+    "Prudence is practical wisdom."
+   ],
+   "tip": "Temperance = self-control."
+  },
+  {
+   "id": "val043",
+   "t": "Ethics",
+   "d": "average",
+   "q": "The virtue of giving each person what is due to them is:",
+   "c": [
+    "Patience",
+    "Temperance",
+    "Justice",
+    "Humility"
+   ],
+   "a": 2,
+   "r": "Justice is the constant will to give others their due.",
+   "w": [
+    "Patience is bearing difficulties calmly.",
+    "Temperance is self-control.",
+    null,
+    "Humility is an accurate view of oneself."
+   ],
+   "tip": "Justice = give each their due."
+  },
+  {
+   "id": "val044",
+   "t": "Moral development",
+   "d": "average",
+   "q": "Piaget described a stage where children believe rules are fixed and unchangeable, made by authorities. This is:",
+   "c": [
+    "Heteronomous morality (moral realism)",
+    "Autonomous morality",
+    "Postconventional morality",
+    "Social contract orientation"
+   ],
+   "a": 0,
+   "r": "Young children (about 5–10) see rules as fixed and judge acts by consequences.",
+   "w": [
+    null,
+    "Autonomous morality sees rules as changeable agreements.",
+    "Postconventional is Kohlberg's term.",
+    "Social contract is Kohlberg's Stage 5."
+   ],
+   "tip": "Piaget: heteronomous (fixed rules) → autonomous (flexible rules)."
+  },
+  {
+   "id": "val045",
+   "t": "Psychology",
+   "d": "average",
+   "q": "In Maslow's hierarchy of needs, which need must generally be met first?",
+   "c": [
+    "Love and belonging",
+    "Self-actualization",
+    "Esteem",
+    "Physiological needs"
+   ],
+   "a": 3,
+   "r": "Basic needs like food, water and sleep form the base of the pyramid.",
+   "w": [
+    "Belonging is in the middle.",
+    "Self-actualization is at the top.",
+    "Esteem is near the top.",
+    null
+   ],
+   "tip": "Physiological → safety → love/belonging → esteem → self-actualization."
+  },
+  {
+   "id": "val046",
+   "t": "Psychology",
+   "d": "average",
+   "q": "According to Erikson, the main psychosocial crisis of adolescence is:",
+   "c": [
+    "Industry vs. inferiority",
+    "Trust vs. mistrust",
+    "Identity vs. role confusion",
+    "Intimacy vs. isolation"
+   ],
+   "a": 2,
+   "r": "Adolescents explore and form a sense of identity.",
+   "w": [
+    "Industry vs. inferiority is school age.",
+    "Trust vs. mistrust is infancy.",
+    null,
+    "Intimacy vs. isolation is young adulthood."
+   ],
+   "tip": "Adolescence = identity."
+  },
+  {
+   "id": "val047",
+   "t": "Psychology",
+   "d": "average",
+   "q": "Self-esteem refers to:",
+   "c": [
+    "Knowledge of facts about oneself",
+    "A person's overall sense of self-worth",
+    "Physical appearance",
+    "Intelligence level"
+   ],
+   "a": 1,
+   "r": "Self-esteem is the evaluation of one's own worth.",
+   "w": [
+    "Knowledge of oneself is self-concept.",
+    null,
+    "Appearance is only one factor.",
+    "Intelligence is separate."
+   ],
+   "tip": "Self-concept = who I am; self-esteem = how I value myself."
+  },
+  {
+   "id": "val048",
+   "t": "Psychology",
+   "d": "average",
+   "q": "Emotional intelligence, popularized by Daniel Goleman, includes:",
+   "c": [
+    "Self-awareness, self-regulation, motivation, empathy and social skills",
+    "IQ and memory",
+    "Mathematical and logical skills",
+    "Physical coordination"
+   ],
+   "a": 0,
+   "r": "Goleman's model has five components related to understanding and managing emotions.",
+   "w": [
+    null,
+    "IQ is cognitive intelligence.",
+    "Logical skills are a different intelligence.",
+    "Coordination is a bodily skill."
+   ],
+   "tip": "EQ: self-awareness, self-regulation, motivation, empathy, social skills."
+  },
+  {
+   "id": "val049",
+   "t": "Guidance",
+   "d": "average",
+   "q": "A student who is grieving the loss of a parent should first be referred to the:",
+   "c": [
+    "Canteen staff",
+    "Principal for discipline",
+    "Class president",
+    "Guidance counselor"
+   ],
+   "a": 3,
+   "r": "Guidance counselors are trained to support students' emotional needs.",
+   "w": [
+    "Canteen staff are not counselors.",
+    "Grief is not a disciplinary matter.",
+    "A class president is not trained for counseling.",
+    null
+   ],
+   "tip": "Refer emotional concerns to guidance."
+  },
+  {
+   "id": "val050",
+   "t": "Guidance",
+   "d": "average",
+   "q": "The Philippine Guidance and Counseling Act of 2004 is:",
+   "c": [
+    "RA 9258",
+    "RA 9155",
+    "RA 10533",
+    "RA 7836"
+   ],
+   "a": 0,
+   "r": "RA 9258 regulates the practice of guidance and counseling.",
+   "w": [
+    null,
+    "RA 9155 is the Governance of Basic Education Act.",
+    "RA 10533 is the K–12 law.",
+    "RA 7836 is the Philippine Teachers Professionalization Act."
+   ],
+   "tip": "RA 9258 = guidance and counseling profession."
+  },
+  {
+   "id": "val051",
+   "t": "Family",
+   "d": "average",
+   "q": "Which law protects women and their children from physical, sexual, psychological and economic abuse?",
+   "c": [
+    "RA 7610",
+    "RA 9262",
+    "RA 8353",
+    "RA 11313"
+   ],
+   "a": 1,
+   "r": "RA 9262 is the Anti-Violence Against Women and Their Children Act of 2004.",
+   "w": [
+    "RA 7610 protects children against abuse and exploitation in general.",
+    null,
+    "RA 8353 is the Anti-Rape Law.",
+    "RA 11313 is the Safe Spaces Act."
+   ],
+   "tip": "RA 9262 = Anti-VAWC."
+  },
+  {
+   "id": "val052",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "The Safe Spaces Act (Bawal Bastos Law) penalizes:",
+   "c": [
+    "Smoking in public",
+    "Littering in public places",
+    "Gender-based sexual harassment in streets, public spaces, online and workplaces",
+    "Jaywalking"
+   ],
+   "a": 2,
+   "r": "RA 11313 (2019) covers catcalling, wolf-whistling and other gender-based harassment.",
+   "w": [
+    "Smoking is covered by other laws.",
+    "Littering is covered by other laws.",
+    null,
+    "Jaywalking is covered by local ordinances."
+   ],
+   "tip": "RA 11313 = Bawal Bastos."
+  },
+  {
+   "id": "val053",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "The Magna Carta for Persons with Disability is:",
+   "c": [
+    "RA 7277",
+    "RA 7610",
+    "RA 9994",
+    "RA 10524"
+   ],
+   "a": 0,
+   "r": "RA 7277 (1992) provides for the rehabilitation, self-development and integration of persons with disabilities.",
+   "w": [
+    null,
+    "RA 7610 is about child protection.",
+    "RA 9994 is the Expanded Senior Citizens Act.",
+    "RA 10524 reserves 1% of government positions for PWDs; it amended RA 7277."
+   ],
+   "tip": "PWD: RA 7277; seniors: RA 9994."
+  },
+  {
+   "id": "val054",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "The Magna Carta of Women is:",
+   "c": [
+    "RA 7877",
+    "RA 9262",
+    "RA 9710",
+    "RA 11313"
+   ],
+   "a": 2,
+   "r": "RA 9710 (2009) is a comprehensive women's human rights law.",
+   "w": [
+    "RA 7877 is the Anti-Sexual Harassment Act.",
+    "RA 9262 is Anti-VAWC.",
+    null,
+    "RA 11313 is the Safe Spaces Act."
+   ],
+   "tip": "RA 9710 = Magna Carta of Women."
+  },
+  {
+   "id": "val055",
+   "t": "Social responsibility",
+   "d": "average",
+   "q": "Volunteering in a coastal clean-up is an example of:",
+   "c": [
+    "Materialism",
+    "Civic responsibility and environmental stewardship",
+    "Individualism",
+    "Conformity only"
+   ],
+   "a": 1,
+   "r": "It shows active citizenship and care for the environment.",
+   "w": [
+    "Materialism is focus on possessions.",
+    null,
+    "Individualism focuses on self.",
+    "It is a positive choice, not mere conformity."
+   ],
+   "tip": "Civic engagement = active citizenship."
+  },
+  {
+   "id": "val056",
+   "t": "Social responsibility",
+   "d": "average",
+   "q": "The NSTP (National Service Training Program) Act requires college students to take:",
+   "c": [
+    "Only Ethics",
+    "Only ROTC",
+    "Only Physical Education",
+    "CWTS, LTS or ROTC"
+   ],
+   "a": 3,
+   "r": "RA 9163 (2001) offers three components: Civic Welfare Training Service, Literacy Training Service and ROTC.",
+   "w": [
+    "Ethics is a separate GE course.",
+    "ROTC is one of three options.",
+    "PE is a separate requirement.",
+    null
+   ],
+   "tip": "NSTP = CWTS, LTS, ROTC."
+  },
+  {
+   "id": "val057",
+   "t": "Work ethics",
+   "d": "average",
+   "q": "A teacher who consistently arrives on time and finishes tasks on schedule shows:",
+   "c": [
+    "Punctuality and responsibility",
+    "Ningas cogon",
+    "Mañana habit",
+    "Indifference"
+   ],
+   "a": 0,
+   "r": "Being on time and finishing tasks show professionalism.",
+   "w": [
+    null,
+    "Ningas cogon is quitting early.",
+    "Mañana habit is postponing tasks.",
+    "Indifference is lack of concern."
+   ],
+   "tip": "Mañana habit = procrastination."
+  },
+  {
+   "id": "val058",
+   "t": "Work ethics",
+   "d": "average",
+   "q": "The Code of Ethics for Professional Teachers states that a teacher should:",
+   "c": [
+    "Engage in political campaigns during class",
+    "Accept gifts from parents during grading",
+    "Give tutoring for pay to their own students for better grades",
+    "Not accept favors or gifts that may influence official actions"
+   ],
+   "a": 3,
+   "r": "Teachers must avoid conflicts of interest and favors that could compromise fairness.",
+   "w": [
+    "Partisan activity in class is not allowed.",
+    "This could influence grading.",
+    "Paid tutoring of one's own students for grades is a conflict of interest.",
+    null
+   ],
+   "tip": "Code of Ethics (Res. 435, 1997)."
+  },
+  {
+   "id": "val059",
+   "t": "Religion and values",
+   "d": "average",
+   "q": "The Golden Rule, found in many religions, states:",
+   "c": [
+    "An eye for an eye",
+    "Do unto others what you want others to do unto you",
+    "Might makes right",
+    "Every person for himself"
+   ],
+   "a": 1,
+   "r": "The Golden Rule promotes treating others as you want to be treated.",
+   "w": [
+    "An eye for an eye is retributive justice.",
+    null,
+    "Might makes right is the rule of power.",
+    "This is selfishness."
+   ],
+   "tip": "Confucius stated it in the negative: “Do not do to others what you do not want done to you.”"
+  },
+  {
+   "id": "val060",
+   "t": "Religion and values",
+   "d": "average",
+   "q": "Interfaith dialogue in a diverse classroom promotes:",
+   "c": [
+    "Avoidance of all religious topics",
+    "Conversion of all students to one faith",
+    "Respect and understanding among different religions",
+    "Competition among religions"
+   ],
+   "a": 2,
+   "r": "Dialogue encourages mutual respect and peaceful coexistence.",
+   "w": [
+    "Dialogue engages rather than avoids.",
+    "Dialogue is not about conversion.",
+    null,
+    "Dialogue is cooperative, not competitive."
+   ],
+   "tip": "Respect diversity."
+  },
+  {
+   "id": "val061",
+   "t": "Peace education",
+   "d": "average",
+   "q": "Peace education aims mainly to:",
+   "c": [
+    "Teach military strategy",
+    "Develop values and skills for nonviolent conflict resolution",
+    "Avoid all disagreements",
+    "Promote one political party"
+   ],
+   "a": 1,
+   "r": "Peace education teaches dialogue, empathy and nonviolent ways to resolve conflict.",
+   "w": [
+    "Military strategy is not its goal.",
+    null,
+    "Disagreements are normal; the goal is handling them peacefully.",
+    "It is not partisan."
+   ],
+   "tip": "EO 570 (2006) institutionalized peace education in basic and teacher education."
+  },
+  {
+   "id": "val062",
+   "t": "Peace education",
+   "d": "average",
+   "q": "Two students argue over a seat. The teacher helps them listen to each other and agree on a fair solution. This is:",
+   "c": [
+    "Mediation",
+    "Punishment",
+    "Avoidance",
+    "Competition"
+   ],
+   "a": 0,
+   "r": "Mediation uses a neutral third party to help disputants reach agreement.",
+   "w": [
+    null,
+    "Punishment does not resolve the conflict.",
+    "Avoidance ignores the issue.",
+    "Competition creates winners and losers."
+   ],
+   "tip": "Win-win = collaboration/mediation."
+  },
+  {
+   "id": "val063",
+   "t": "Conflict styles",
+   "d": "average",
+   "q": "In conflict management, the style that seeks a win-win solution satisfying both parties is:",
+   "c": [
+    "Accommodating",
+    "Avoiding",
+    "Competing",
+    "Collaborating"
+   ],
+   "a": 3,
+   "r": "Collaborating works for solutions that fully satisfy both sides.",
+   "w": [
+    "Accommodating gives in to the other side.",
+    "Avoiding withdraws from the conflict.",
+    "Competing seeks to win at the other's expense.",
+    null
+   ],
+   "tip": "Thomas–Kilmann: compete, collaborate, compromise, avoid, accommodate."
+  },
+  {
+   "id": "val064",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "Delicadeza refers to:",
+   "c": [
+    "Being delicate physically",
+    "Love of delicious food",
+    "A sense of propriety and moral sensitivity, such as resigning when there is conflict of interest",
+    "Saving face at all costs"
+   ],
+   "a": 2,
+   "r": "Delicadeza is a sense of what is proper and honorable.",
+   "w": [
+    "It is not about physical delicacy.",
+    "It is unrelated to food.",
+    null,
+    "Saving face at all costs relates to hiya or amor propio."
+   ],
+   "tip": "Delicadeza = propriety, honor."
+  },
+  {
+   "id": "val065",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "Pakikiramdam, according to Enriquez, is:",
+   "c": [
+    "Being late",
+    "Shared inner perception or sensitivity to others' feelings",
+    "Gossiping",
+    "Following orders without thinking"
+   ],
+   "a": 1,
+   "r": "Pakikiramdam is the pivotal value of being sensitive to unspoken cues.",
+   "w": [
+    "Being late is not related.",
+    null,
+    "Gossiping is not related.",
+    "This is blind obedience."
+   ],
+   "tip": "Pakikiramdam = pivotal value; kapwa = core value."
+  },
+  {
+   "id": "val066",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "Colonial mentality means:",
+   "c": [
+    "Interest in history",
+    "Love of one's own country",
+    "Believing that foreign products and culture are superior to one's own",
+    "Respect for elders"
+   ],
+   "a": 2,
+   "r": "Colonial mentality devalues local culture and products.",
+   "w": [
+    "Interest in history is not colonial mentality.",
+    "Love of country is patriotism.",
+    null,
+    "Respect for elders is a cultural value."
+   ],
+   "tip": "Remedy: patronize local, appreciate culture."
+  },
+  {
+   "id": "val067",
+   "t": "Filipino values",
+   "d": "average",
+   "q": "“Pagmamano” is a sign of:",
+   "c": [
+    "Farewell to strangers",
+    "Greeting peers",
+    "Apology",
+    "Respect for elders"
+   ],
+   "a": 3,
+   "r": "Pagmamano is touching an elder's hand to one's forehead as a sign of respect.",
+   "w": [
+    "It is not for strangers.",
+    "It is reserved for elders.",
+    "It is not an apology.",
+    null
+   ],
+   "tip": "Po and opo, pagmamano = respect."
+  },
+  {
+   "id": "val068",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Lying to protect someone's feelings, when the truth is needed, conflicts mainly with the value of:",
+   "c": [
+    "Honesty",
+    "Generosity",
+    "Diligence",
+    "Patience"
+   ],
+   "a": 0,
+   "r": "Honesty values truthfulness; the dilemma is how to be both truthful and kind.",
+   "w": [
+    null,
+    "Generosity is giving.",
+    "Diligence is hard work.",
+    "Patience is calm endurance."
+   ],
+   "tip": "Be truthful with tact."
+  },
+  {
+   "id": "val069",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Plagiarism violates the value of:",
+   "c": [
+    "Creativity",
+    "Academic integrity",
+    "Cooperation",
+    "Perseverance"
+   ],
+   "a": 1,
+   "r": "Plagiarism presents others' work as one's own, which is dishonest.",
+   "w": [
+    "It does not show creativity.",
+    null,
+    "It is not about cooperation.",
+    "It is not about perseverance."
+   ],
+   "tip": "Cite your sources."
+  },
+  {
+   "id": "val070",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Bioethics deals with moral issues related to:",
+   "c": [
+    "Sports rules",
+    "Business profit",
+    "Art criticism",
+    "Life sciences and medicine"
+   ],
+   "a": 3,
+   "r": "Bioethics covers issues like euthanasia, cloning, organ donation and genetic engineering.",
+   "w": [
+    "Sports rules are not bioethics.",
+    "That is business ethics.",
+    "Art criticism belongs to aesthetics.",
+    null
+   ],
+   "tip": "Bioethics: life, health, medicine."
+  },
+  {
+   "id": "val071",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Moral obligation that binds regardless of personal desires, as Kant described, is a:",
+   "c": [
+    "Categorical imperative",
+    "Hypothetical imperative",
+    "Personal preference",
+    "Social custom"
+   ],
+   "a": 0,
+   "r": "Categorical imperatives are unconditional; hypothetical ones depend on a desired goal (“If you want X, do Y”).",
+   "w": [
+    null,
+    "Hypothetical imperatives are conditional.",
+    "Preferences are not obligations.",
+    "Customs vary and are not Kant's moral law."
+   ],
+   "tip": "Categorical = unconditional; hypothetical = if-then."
+  },
+  {
+   "id": "val072",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Ethical egoism holds that people ought to act:",
+   "c": [
+    "According to duty",
+    "For the greatest number",
+    "In their own self-interest",
+    "According to divine command"
+   ],
+   "a": 2,
+   "r": "Ethical egoism says the right action maximizes one's own good.",
+   "w": [
+    "This is deontology.",
+    "This is utilitarianism.",
+    null,
+    "This is divine command theory."
+   ],
+   "tip": "Egoism = self-interest."
+  },
+  {
+   "id": "val073",
+   "t": "Ethics",
+   "d": "average",
+   "q": "The determinants of the morality of a human act are:",
+   "c": [
+    "Only the intention",
+    "Only the result",
+    "The object, the end (intention) and the circumstances",
+    "Only what the law says"
+   ],
+   "a": 2,
+   "r": "Traditional moral philosophy judges an act by its object (what is done), end (why) and circumstances.",
+   "w": [
+    "A good intention cannot make an evil act good.",
+    "Results alone ignore the act itself and intention.",
+    null,
+    "Law and morality are not the same."
+   ],
+   "tip": "All three must be good for the act to be good."
+  },
+  {
+   "id": "val074",
+   "t": "Ethics",
+   "d": "average",
+   "q": "“The end does not justify the means” means that:",
+   "c": [
+    "A good goal cannot make an evil action right",
+    "Any action is acceptable if the goal is good",
+    "Means are more important than ends",
+    "Goals do not matter"
+   ],
+   "a": 0,
+   "r": "Using evil means is wrong even for a good purpose.",
+   "w": [
+    null,
+    "This is the opposite.",
+    "Both matter; the statement is about evil means.",
+    "Goals still matter."
+   ],
+   "tip": "Good ends need good means."
+  },
+  {
+   "id": "val075",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Moral values differ from legal norms because moral values:",
+   "c": [
+    "Are always written in statutes",
+    "Bind the conscience, even if no law requires them",
+    "Are enforced by police",
+    "Change with each election"
+   ],
+   "a": 1,
+   "r": "Not everything legal is moral, and not everything moral is required by law.",
+   "w": [
+    "Morals are not necessarily written in statutes.",
+    null,
+    "Police enforce laws, not morals.",
+    "Moral values are not set by elections."
+   ],
+   "tip": "Legal ≠ moral."
+  },
+  {
+   "id": "val076",
+   "t": "Philosophy of the human person",
+   "d": "average",
+   "q": "Human dignity means that every person:",
+   "c": [
+    "Is valued according to intelligence",
+    "Has worth only if productive",
+    "Must earn respect through wealth",
+    "Has inherent worth regardless of status, ability or achievement"
+   ],
+   "a": 3,
+   "r": "Dignity is inherent and equal in all persons.",
+   "w": [
+    "Dignity does not depend on intelligence.",
+    "Dignity is not based on productivity.",
+    "Dignity is not earned by wealth.",
+    null
+   ],
+   "tip": "Dignity = inherent, equal, inviolable."
+  },
+  {
+   "id": "val077",
+   "t": "Philosophy of the human person",
+   "d": "average",
+   "q": "Embodiment, in the philosophy of the human person, means that:",
+   "c": [
+    "Only the mind matters",
+    "The body is a prison of the soul",
+    "The human person exists and expresses the self through the body",
+    "The body has no relation to identity"
+   ],
+   "a": 2,
+   "r": "The person is an embodied spirit; we experience and relate to the world through our bodies.",
+   "w": [
+    "Embodiment includes the body.",
+    "This is a Platonic view, not embodiment.",
+    null,
+    "The body is part of personal identity."
+   ],
+   "tip": "Human person = embodied spirit."
+  },
+  {
+   "id": "val078",
+   "t": "Philosophy of the human person",
+   "d": "average",
+   "q": "Transcendence refers to the human capacity to:",
+   "c": [
+    "Stay the same forever",
+    "Go beyond one's limits and situation",
+    "Avoid all change",
+    "Depend completely on others"
+   ],
+   "a": 1,
+   "r": "Humans can surpass limitations through growth, reflection and relationships.",
+   "w": [
+    "Transcendence involves change and growth.",
+    null,
+    "It embraces growth.",
+    "It is about going beyond limits, not dependence."
+   ],
+   "tip": "Transcendence = going beyond."
+  },
+  {
+   "id": "val079",
+   "t": "Psychology",
+   "d": "average",
+   "q": "In Freud's theory, the part of personality that acts as the moral conscience is the:",
+   "c": [
+    "Superego",
+    "Id",
+    "Ego",
+    "Libido"
+   ],
+   "a": 0,
+   "r": "The superego holds internalized moral standards.",
+   "w": [
+    null,
+    "The id seeks pleasure.",
+    "The ego balances id, superego and reality.",
+    "Libido is psychic energy, mainly sexual."
+   ],
+   "tip": "Id (wants), ego (reality), superego (morals)."
+  },
+  {
+   "id": "val080",
+   "t": "Psychology",
+   "d": "average",
+   "q": "Carl Rogers emphasized that people grow best when they receive:",
+   "c": [
+    "Constant competition",
+    "Strict punishment",
+    "Conditional approval",
+    "Unconditional positive regard"
+   ],
+   "a": 3,
+   "r": "Rogers' person-centered approach stresses acceptance, empathy and genuineness.",
+   "w": [
+    "Competition is not his focus.",
+    "Punishment does not foster growth in his view.",
+    "Conditional regard hinders growth.",
+    null
+   ],
+   "tip": "Rogers: empathy, congruence, unconditional positive regard."
+  },
+  {
+   "id": "val081",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "The cognitive, affective and behavioral dimensions of values education mean that students should:",
+   "c": [
+    "Only obey rules",
+    "Only memorize values",
+    "Only feel values",
+    "Know, feel and act on values"
+   ],
+   "a": 3,
+   "r": "Values education aims at understanding, appreciation and practice.",
+   "w": [
+    "Obedience alone is not internalization.",
+    "Memorization alone is not enough.",
+    "Feeling alone does not change behavior.",
+    null
+   ],
+   "tip": "Head, heart, hands."
+  },
+  {
+   "id": "val082",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "Krathwohl's affective domain begins with which level?",
+   "c": [
+    "Organization",
+    "Valuing",
+    "Receiving",
+    "Characterization"
+   ],
+   "a": 2,
+   "r": "The affective levels are receiving, responding, valuing, organization and characterization.",
+   "w": [
+    "Organization is the fourth level.",
+    "Valuing is the third level.",
+    null,
+    "Characterization is the highest."
+   ],
+   "tip": "Receive → respond → value → organize → characterize."
+  },
+  {
+   "id": "val083",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "A student consistently acts according to values in all situations, as part of their character. This is the affective level of:",
+   "c": [
+    "Receiving",
+    "Characterization",
+    "Responding",
+    "Valuing"
+   ],
+   "a": 1,
+   "r": "Characterization by a value means the value consistently guides behavior.",
+   "w": [
+    "Receiving is simply being aware.",
+    null,
+    "Responding is active participation.",
+    "Valuing is attaching worth to something."
+   ],
+   "tip": "Characterization = value is part of who you are."
+  },
+  {
+   "id": "val084",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "Using a short story to spark discussion of a value is the:",
+   "c": [
+    "Narrative or storytelling approach",
+    "Drill method",
+    "Programmed instruction",
+    "Mastery learning"
+   ],
+   "a": 0,
+   "r": "Stories present values in concrete situations students can relate to.",
+   "w": [
+    null,
+    "Drill is repetition.",
+    "Programmed instruction is self-paced, step-by-step material.",
+    "Mastery learning requires mastering units before moving on."
+   ],
+   "tip": "Stories make values concrete."
+  },
+  {
+   "id": "val085",
+   "t": "Teaching values",
+   "d": "average",
+   "q": "In assessing values, the most appropriate tool is often:",
+   "c": [
+    "A physical fitness test",
+    "A multiple-choice test only",
+    "A timed speed test",
+    "Observation checklists and reflection journals"
+   ],
+   "a": 3,
+   "r": "Values are seen in behavior and reflection, which observation and journals capture.",
+   "w": [
+    "Fitness is unrelated.",
+    "Tests measure knowledge, not behavior.",
+    "Speed tests are not suitable.",
+    null
+   ],
+   "tip": "Assess values through behavior and reflection."
+  },
+  {
+   "id": "val086",
+   "t": "Social responsibility",
+   "d": "average",
+   "q": "The common good refers to:",
+   "c": [
+    "Social conditions that allow all people to reach their fulfillment",
+    "The good of the majority only",
+    "The wealth of the government",
+    "Private property"
+   ],
+   "a": 0,
+   "r": "The common good includes peace, security, justice and access to basic needs for all.",
+   "w": [
+    null,
+    "The common good includes everyone, not just the majority.",
+    "Government wealth is not the common good.",
+    "Private property is an individual right."
+   ],
+   "tip": "Common good = good of all and each."
+  },
+  {
+   "id": "val087",
+   "t": "Social responsibility",
+   "d": "average",
+   "q": "The preferential option for the poor in social teaching means:",
+   "c": [
+    "Giving money only to the poor",
+    "Excluding the rich from society",
+    "Giving special attention to the needs of the poor and vulnerable",
+    "Ignoring the middle class"
+   ],
+   "a": 2,
+   "r": "Society is judged by how it treats its most vulnerable members.",
+   "w": [
+    "It is broader than giving money.",
+    "No one is excluded.",
+    null,
+    "It does not ignore other groups."
+   ],
+   "tip": "Care first for the most vulnerable."
+  },
+  {
+   "id": "val088",
+   "t": "Environmental ethics",
+   "d": "average",
+   "q": "The Philippine Clean Air Act is:",
+   "c": [
+    "RA 9003",
+    "RA 8749",
+    "RA 9275",
+    "RA 9147"
+   ],
+   "a": 1,
+   "r": "RA 8749 (1999) regulates air pollution.",
+   "w": [
+    "RA 9003 is about solid waste.",
+    null,
+    "RA 9275 is about clean water.",
+    "RA 9147 is the Wildlife Resources Conservation and Protection Act."
+   ],
+   "tip": "8749 air; 9275 water; 9003 waste; 9147 wildlife."
+  },
+  {
+   "id": "val089",
+   "t": "Environmental ethics",
+   "d": "average",
+   "q": "The principle “reduce, reuse, recycle” promotes:",
+   "c": [
+    "Use of single-use plastics",
+    "Increased consumption",
+    "Burning of garbage",
+    "Waste minimization and resource conservation"
+   ],
+   "a": 3,
+   "r": "The 3Rs reduce waste and conserve resources.",
+   "w": [
+    "Single-use plastics increase waste.",
+    "The 3Rs reduce consumption.",
+    "Burning is prohibited by RA 9003.",
+    null
+   ],
+   "tip": "Reduce first, then reuse, then recycle."
+  },
+  {
+   "id": "val090",
+   "t": "Citizenship",
+   "d": "average",
+   "q": "Patriotism is best shown by:",
+   "c": [
+    "Criticizing other countries",
+    "Obeying laws, paying taxes and serving the community",
+    "Buying only imported goods",
+    "Avoiding voting"
+   ],
+   "a": 1,
+   "r": "Patriotism is love of country expressed through responsible citizenship.",
+   "w": [
+    "Criticizing others is not patriotism.",
+    null,
+    "This reflects colonial mentality.",
+    "Voting is a civic duty."
+   ],
+   "tip": "Love of country = active citizenship."
+  },
+  {
+   "id": "val091",
+   "t": "Citizenship",
+   "d": "average",
+   "q": "The Panatang Makabayan and the Philippine flag are protected under:",
+   "c": [
+    "RA 8491 (Flag and Heraldic Code)",
+    "RA 7160",
+    "RA 10533",
+    "RA 9155"
+   ],
+   "a": 0,
+   "r": "RA 8491 prescribes the code for the national flag, anthem, motto and other symbols.",
+   "w": [
+    null,
+    "RA 7160 is the Local Government Code.",
+    "RA 10533 is the K–12 law.",
+    "RA 9155 is the Governance of Basic Education Act."
+   ],
+   "tip": "RA 8491 = Flag and Heraldic Code."
+  },
+  {
+   "id": "val092",
+   "t": "Citizenship",
+   "d": "average",
+   "q": "The national motto of the Philippines under RA 8491 is:",
+   "c": [
+    "Bagong Lipunan",
+    "Isang Bansa, Isang Diwa",
+    "Maka-Diyos, Makatao, Makakalikasan at Makabansa",
+    "Bayan Muna"
+   ],
+   "a": 2,
+   "r": "RA 8491 sets the motto as “Maka-Diyos, Makatao, Makakalikasan at Makabansa.”",
+   "w": [
+    "“Bagong Lipunan” was a Marcos-era slogan.",
+    "“Isang Bansa, Isang Diwa” was the Martial Law-era slogan.",
+    null,
+    "“Bayan Muna” is not the motto."
+   ],
+   "tip": "Maka-Diyos, Makatao, Makakalikasan, Makabansa."
+  },
+  {
+   "id": "val093",
+   "t": "Family",
+   "d": "average",
+   "q": "Parents are the primary educators of their children. This principle means that:",
+   "c": [
+    "Parents have the first right and duty to educate their children",
+    "Schools have no role in education",
+    "Children must be homeschooled",
+    "The government decides all values"
+   ],
+   "a": 0,
+   "r": "The Constitution recognizes the natural and primary right and duty of parents in rearing the youth.",
+   "w": [
+    null,
+    "Schools support parents.",
+    "Homeschooling is one option, not a requirement.",
+    "The State supports, not replaces, parents."
+   ],
+   "tip": "Parents first, school supports."
+  },
+  {
+   "id": "val094",
+   "t": "Family",
+   "d": "average",
+   "q": "A teacher notices bruises on a student and the student says a parent hits them often. The teacher should:",
+   "c": [
+    "Post about it on social media",
+    "Ignore it since it is a family matter",
+    "Confront the parent publicly",
+    "Report the case following the school's child protection policy"
+   ],
+   "a": 3,
+   "r": "DepEd Order No. 40, s. 2012 (Child Protection Policy) requires reporting suspected abuse.",
+   "w": [
+    "Posting violates the child's privacy.",
+    "Abuse is not merely a private matter.",
+    "Public confrontation can endanger the child.",
+    null
+   ],
+   "tip": "DO 40, s. 2012 = Child Protection Policy."
+  },
+  {
+   "id": "val095",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "Every right carries a corresponding:",
+   "c": [
+    "Payment",
+    "Duty or responsibility",
+    "Privilege only for the rich",
+    "Punishment"
+   ],
+   "a": 1,
+   "r": "Rights and responsibilities go together; others have a duty to respect your rights.",
+   "w": [
+    "Rights are not bought.",
+    null,
+    "Rights are for all.",
+    "Rights do not carry punishment."
+   ],
+   "tip": "Rights ↔ duties."
+  },
+  {
+   "id": "val096",
+   "t": "Rights and responsibilities",
+   "d": "average",
+   "q": "The Data Privacy Act of 2012 is:",
+   "c": [
+    "RA 10627",
+    "RA 10175",
+    "RA 10173",
+    "RA 11313"
+   ],
+   "a": 2,
+   "r": "RA 10173 protects personal information in information systems.",
+   "w": [
+    "RA 10627 is the Anti-Bullying Act.",
+    "RA 10175 is the Cybercrime Prevention Act.",
+    null,
+    "RA 11313 is the Safe Spaces Act."
+   ],
+   "tip": "10173 privacy; 10175 cybercrime."
+  },
+  {
+   "id": "val097",
+   "t": "Digital citizenship",
+   "d": "average",
+   "q": "Responsible digital citizenship includes:",
+   "c": [
+    "Verifying information before sharing it online",
+    "Sharing others' photos without permission",
+    "Using strong language in comments",
+    "Creating fake accounts"
+   ],
+   "a": 0,
+   "r": "Checking facts helps stop misinformation.",
+   "w": [
+    null,
+    "Sharing without permission violates privacy.",
+    "Abusive language harms others.",
+    "Fake accounts are deceptive."
+   ],
+   "tip": "Think before you click and share."
+  },
+  {
+   "id": "val098",
+   "t": "Work ethics",
+   "d": "average",
+   "q": "The value of dignity of labor teaches that:",
+   "c": [
+    "Only office jobs are respectable",
+    "All honest work deserves respect",
+    "Manual work is shameful",
+    "Work is only for money"
+   ],
+   "a": 1,
+   "r": "All honest work contributes to society and deserves respect.",
+   "w": [
+    "All honest jobs are respectable.",
+    null,
+    "Manual work is dignified.",
+    "Work also has personal and social value."
+   ],
+   "tip": "Work = participation in creation and service."
+  },
+  {
+   "id": "val099",
+   "t": "Ethics",
+   "d": "average",
+   "q": "Integrity means:",
+   "c": [
+    "Always winning",
+    "Being popular",
+    "Consistency between one's values, words and actions",
+    "Following the crowd"
+   ],
+   "a": 2,
+   "r": "Integrity is wholeness, living what you believe even when no one is watching.",
+   "w": [
+    "Winning is not integrity.",
+    "Popularity is not integrity.",
+    null,
+    "Following the crowd may conflict with integrity."
+   ],
+   "tip": "Integrity = doing right when no one is watching."
+  },
+  {
+   "id": "val100",
+   "t": "Moral development",
+   "d": "average",
+   "q": "A person who is willing to break an unjust law to follow universal ethical principles is at Kohlberg's:",
+   "c": [
+    "Stage 1 (obedience)",
+    "Stage 4 (law and order)",
+    "Stage 2 (self-interest)",
+    "Stage 6 (universal ethical principles)"
+   ],
+   "a": 3,
+   "r": "Stage 6 reasoning follows self-chosen principles of justice and human dignity.",
+   "w": [
+    "Stage 1 is about avoiding punishment.",
+    "Stage 4 upholds laws to maintain social order.",
+    "Stage 2 is about personal benefit.",
+    null
+   ],
+   "tip": "Stage 6 = conscience over unjust law (e.g., Gandhi, MLK)."
+  }
+ ]
+}
