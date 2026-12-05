@@ -1,0 +1,2107 @@
+{
+ "area": "major-biosci",
+ "lessons": [],
+ "cards": [],
+ "items": [
+  {
+   "id": "bio001",
+   "t": "Cell biology",
+   "d": "easy",
+   "q": "Which organelle is the site of aerobic cellular respiration?",
+   "c": [
+    "Mitochondrion",
+    "Ribosome",
+    "Golgi apparatus",
+    "Lysosome"
+   ],
+   "a": 0,
+   "r": "The Krebs cycle and the electron transport chain take place in the mitochondrion, producing most of the cell's ATP.",
+   "w": [
+    null,
+    "Ribosomes make proteins.",
+    "The Golgi apparatus modifies, sorts and packages proteins.",
+    "Lysosomes digest worn-out parts and foreign material."
+   ],
+   "tip": "Mitochondrion = powerhouse; ribosome = protein factory."
+  },
+  {
+   "id": "bio002",
+   "t": "Cell biology",
+   "d": "easy",
+   "q": "Which structure is found in plant cells but NOT in animal cells?",
+   "c": [
+    "Cell membrane",
+    "Cell wall",
+    "Mitochondrion",
+    "Ribosome"
+   ],
+   "a": 1,
+   "r": "Plant cells have a cellulose cell wall; animal cells do not.",
+   "w": [
+    "Both have a cell membrane.",
+    null,
+    "Both have mitochondria.",
+    "Both have ribosomes."
+   ],
+   "tip": "Plant only: cell wall, chloroplasts, large central vacuole."
+  },
+  {
+   "id": "bio003",
+   "t": "Cell biology",
+   "d": "average",
+   "q": "Prokaryotic cells differ from eukaryotic cells because prokaryotes lack:",
+   "c": [
+    "DNA",
+    "Ribosomes",
+    "A membrane-bound nucleus",
+    "A cell membrane"
+   ],
+   "a": 2,
+   "r": "Prokaryotes (bacteria, archaea) have DNA in a nucleoid region, not inside a membrane-bound nucleus.",
+   "w": [
+    "All cells have DNA.",
+    "Prokaryotes have ribosomes (smaller, 70S).",
+    null,
+    "All cells have a cell membrane."
+   ],
+   "tip": "Pro = before (the nucleus). No nucleus, no membrane-bound organelles."
+  },
+  {
+   "id": "bio004",
+   "t": "Cell biology",
+   "d": "average",
+   "q": "The movement of water across a selectively permeable membrane from lower solute concentration to higher solute concentration is:",
+   "c": [
+    "Endocytosis",
+    "Diffusion of solutes",
+    "Active transport",
+    "Osmosis"
+   ],
+   "a": 3,
+   "r": "Osmosis is the diffusion of water across a selectively permeable membrane toward the side with more solute.",
+   "w": [
+    "Endocytosis engulfs material in a vesicle.",
+    "Diffusion here refers to solute particles, not water specifically.",
+    "Active transport needs energy and moves substances against the gradient.",
+    null
+   ],
+   "tip": "Osmosis = water moves toward more solute."
+  },
+  {
+   "id": "bio005",
+   "t": "Cell biology",
+   "d": "average",
+   "q": "A red blood cell placed in a hypotonic solution will:",
+   "c": [
+    "Swell and may burst",
+    "Shrink",
+    "Stay the same",
+    "Divide"
+   ],
+   "a": 0,
+   "r": "In a hypotonic solution, water enters the cell, so it swells and may lyse.",
+   "w": [
+    null,
+    "Shrinking happens in a hypertonic solution.",
+    "No change happens in an isotonic solution.",
+    "Tonicity does not cause cell division."
+   ],
+   "tip": "Hypo = cell swells (hippo is fat); hyper = cell shrinks."
+  },
+  {
+   "id": "bio006",
+   "t": "Cell biology",
+   "d": "average",
+   "q": "Which process requires ATP to move substances against their concentration gradient?",
+   "c": [
+    "Facilitated diffusion",
+    "Simple diffusion",
+    "Active transport",
+    "Osmosis"
+   ],
+   "a": 2,
+   "r": "Active transport uses energy, often through pumps like the sodium-potassium pump.",
+   "w": [
+    "Facilitated diffusion uses carrier proteins but is still passive.",
+    "Simple diffusion is passive.",
+    null,
+    "Osmosis is passive."
+   ],
+   "tip": "Against the gradient = active = ATP."
+  },
+  {
+   "id": "bio007",
+   "t": "Cell division",
+   "d": "average",
+   "q": "During which phase of mitosis do sister chromatids separate and move to opposite poles?",
+   "c": [
+    "Prophase",
+    "Anaphase",
+    "Metaphase",
+    "Telophase"
+   ],
+   "a": 1,
+   "r": "In anaphase, the centromeres split and sister chromatids are pulled to opposite poles.",
+   "w": [
+    "In prophase, chromosomes condense.",
+    null,
+    "In metaphase, chromosomes line up at the equator.",
+    "In telophase, nuclear envelopes re-form."
+   ],
+   "tip": "PMAT: Prophase, Metaphase (middle), Anaphase (apart), Telophase (two)."
+  },
+  {
+   "id": "bio008",
+   "t": "Cell division",
+   "d": "average",
+   "q": "Meiosis produces:",
+   "c": [
+    "Two haploid identical cells",
+    "Two identical diploid cells",
+    "Four identical diploid cells",
+    "Four genetically different haploid cells"
+   ],
+   "a": 3,
+   "r": "Meiosis has two divisions and crossing over, producing four haploid cells that differ genetically.",
+   "w": [
+    "Meiosis produces four cells, not two.",
+    "This describes mitosis.",
+    "Meiosis cells are haploid and not identical.",
+    null
+   ],
+   "tip": "Mitosis: 2 identical diploid. Meiosis: 4 different haploid."
+  },
+  {
+   "id": "bio009",
+   "t": "Cell division",
+   "d": "average",
+   "q": "Crossing over, which increases genetic variation, occurs during:",
+   "c": [
+    "Prophase I of meiosis",
+    "Anaphase of mitosis",
+    "Telophase II of meiosis",
+    "Interphase"
+   ],
+   "a": 0,
+   "r": "Homologous chromosomes pair (synapsis) and exchange segments in prophase I.",
+   "w": [
+    null,
+    "Mitosis does not involve crossing over.",
+    "By telophase II, the chromosomes are separating into final cells.",
+    "DNA replicates in interphase, but crossing over does not occur there."
+   ],
+   "tip": "Crossing over = prophase I (tetrads)."
+  },
+  {
+   "id": "bio010",
+   "t": "Genetics",
+   "d": "average",
+   "q": "In pea plants, tall (T) is dominant over short (t). What fraction of offspring of Tt × Tt will be short?",
+   "c": [
+    "0",
+    "1/2",
+    "3/4",
+    "1/4"
+   ],
+   "a": 3,
+   "r": "Tt × Tt gives TT : Tt : tt = 1 : 2 : 1, so 1/4 are tt (short).",
+   "w": [
+    "Short plants can appear because both parents carry t.",
+    "1/2 would be the fraction of Tt (heterozygous).",
+    "3/4 is the fraction of tall plants.",
+    null
+   ],
+   "tip": "Monohybrid cross: 3:1 phenotype, 1:2:1 genotype."
+  },
+  {
+   "id": "bio011",
+   "t": "Genetics",
+   "d": "average",
+   "q": "A cross between a homozygous red flower and a homozygous white flower produces pink offspring. This shows:",
+   "c": [
+    "Complete dominance",
+    "Codominance",
+    "Incomplete dominance",
+    "Sex linkage"
+   ],
+   "a": 2,
+   "r": "In incomplete dominance, the heterozygote has an intermediate (blended) phenotype.",
+   "w": [
+    "In complete dominance, offspring would look like the dominant parent.",
+    "In codominance, both traits show fully, like red and white patches or AB blood type.",
+    null,
+    "Sex linkage involves genes on sex chromosomes."
+   ],
+   "tip": "Blend = incomplete; both show = codominance."
+  },
+  {
+   "id": "bio012",
+   "t": "Genetics",
+   "d": "average",
+   "q": "A person with blood type AB has which genotype?",
+   "c": [
+    "IᴬIᴬ",
+    "IᴬIᴮ",
+    "IᴬI",
+    "ii"
+   ],
+   "a": 1,
+   "r": "Blood type AB results from codominant Iᴬ and Iᴮ alleles together.",
+   "w": [
+    "IᴬIᴬ is type A.",
+    null,
+    "Iᴬi is type A.",
+    "ii is type O."
+   ],
+   "tip": "A and B are codominant; O (i) is recessive."
+  },
+  {
+   "id": "bio013",
+   "t": "Genetics",
+   "d": "average",
+   "q": "Hemophilia is an X-linked recessive trait. A carrier mother and a normal father have a son. What is the probability that the son has hemophilia?",
+   "c": [
+    "1/4",
+    "1/2",
+    "0",
+    "1"
+   ],
+   "a": 1,
+   "r": "The son receives an X from the mother, who is XᴴXʰ, so there is a 1/2 chance he gets Xʰ.",
+   "w": [
+    "1/4 is the chance for any child (son or daughter) to be an affected son.",
+    null,
+    "Sons get their X from the mother, so they can be affected.",
+    "Only half of the mother's X chromosomes carry the allele."
+   ],
+   "tip": "X-linked: sons get X from mom, Y from dad."
+  },
+  {
+   "id": "bio014",
+   "t": "Genetics",
+   "d": "average",
+   "q": "Who is called the Father of Genetics for his experiments on pea plants?",
+   "c": [
+    "Gregor Mendel",
+    "Charles Darwin",
+    "Thomas Hunt Morgan",
+    "James Watson"
+   ],
+   "a": 0,
+   "r": "Gregor Mendel discovered the laws of segregation and independent assortment using pea plants.",
+   "w": [
+    null,
+    "Darwin proposed natural selection.",
+    "Morgan studied fruit flies and sex-linked genes.",
+    "Watson, with Crick, described DNA's double-helix structure."
+   ],
+   "tip": "Mendel = peas, laws of inheritance."
+  },
+  {
+   "id": "bio015",
+   "t": "Molecular biology",
+   "d": "average",
+   "q": "In DNA, adenine pairs with:",
+   "c": [
+    "Uracil",
+    "Guanine",
+    "Cytosine",
+    "Thymine"
+   ],
+   "a": 3,
+   "r": "In DNA, A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds).",
+   "w": [
+    "Uracil replaces thymine in RNA, not DNA.",
+    "Guanine pairs with cytosine.",
+    "Cytosine pairs with guanine.",
+    null
+   ],
+   "tip": "DNA: A–T, G–C. RNA: A–U."
+  },
+  {
+   "id": "bio016",
+   "t": "Molecular biology",
+   "d": "average",
+   "q": "The process of making mRNA from a DNA template is:",
+   "c": [
+    "Replication",
+    "Translation",
+    "Transcription",
+    "Mutation"
+   ],
+   "a": 2,
+   "r": "Transcription copies a gene's DNA into mRNA, in the nucleus for eukaryotes.",
+   "w": [
+    "Replication copies DNA into DNA.",
+    "Translation makes protein from mRNA at the ribosome.",
+    null,
+    "A mutation is a change in DNA sequence."
+   ],
+   "tip": "DNA → RNA = transcription; RNA → protein = translation."
+  },
+  {
+   "id": "bio017",
+   "t": "Molecular biology",
+   "d": "average",
+   "q": "How many nucleotides make up one codon?",
+   "c": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "a": 1,
+   "r": "A codon is a sequence of three nucleotides that codes for one amino acid or a stop signal.",
+   "w": [
+    "Two nucleotides give only 16 combinations, not enough for 20 amino acids.",
+    null,
+    "A codon is not four nucleotides.",
+    "One nucleotide cannot code for 20 amino acids."
+   ],
+   "tip": "Codon = triplet; 64 codons for 20 amino acids."
+  },
+  {
+   "id": "bio018",
+   "t": "Molecular biology",
+   "d": "average",
+   "q": "If a DNA strand reads 5'-ATG CCG-3', the complementary mRNA transcribed from it reads:",
+   "c": [
+    "3'-ATG CCG-5'",
+    "3'-TAC GGC-5'",
+    "3'-UAC GGC-5'",
+    "3'-UAG CCG-5'"
+   ],
+   "a": 2,
+   "r": "Complement each base, using U in place of T: A→U, T→A, G→C, C→G, giving UAC GGC.",
+   "w": [
+    "This is the same sequence, not the complement.",
+    "RNA uses U, not T.",
+    null,
+    "The bases are not correctly paired."
+   ],
+   "tip": "Pair A–U, T–A, G–C, C–G when making mRNA."
+  },
+  {
+   "id": "bio019",
+   "t": "Biochemistry",
+   "d": "average",
+   "q": "Enzymes speed up chemical reactions by:",
+   "c": [
+    "Increasing the activation energy",
+    "Raising the temperature",
+    "Being consumed in the reaction",
+    "Lowering the activation energy"
+   ],
+   "a": 3,
+   "r": "Enzymes are catalysts that lower activation energy and are not used up.",
+   "w": [
+    "Raising activation energy would slow the reaction.",
+    "Enzymes do not raise temperature.",
+    "Enzymes are not consumed.",
+    null
+   ],
+   "tip": "Enzyme = biological catalyst; lowers activation energy."
+  },
+  {
+   "id": "bio020",
+   "t": "Biochemistry",
+   "d": "average",
+   "q": "What is the monomer of proteins?",
+   "c": [
+    "Amino acids",
+    "Nucleotides",
+    "Monosaccharides",
+    "Fatty acids"
+   ],
+   "a": 0,
+   "r": "Proteins are polymers of amino acids joined by peptide bonds.",
+   "w": [
+    null,
+    "Nucleotides make nucleic acids.",
+    "Monosaccharides make carbohydrates.",
+    "Fatty acids and glycerol make lipids such as fats."
+   ],
+   "tip": "Protein–amino acid; carbohydrate–monosaccharide; nucleic acid–nucleotide."
+  },
+  {
+   "id": "bio021",
+   "t": "Biochemistry",
+   "d": "average",
+   "q": "Which biomolecule is the main source of quick energy for the body?",
+   "c": [
+    "Nucleic acids",
+    "Proteins",
+    "Carbohydrates",
+    "Vitamins"
+   ],
+   "a": 2,
+   "r": "Carbohydrates such as glucose are broken down first for quick energy.",
+   "w": [
+    "Nucleic acids store genetic information.",
+    "Proteins are used mainly for structure and enzymes.",
+    null,
+    "Vitamins help in metabolism but give no energy."
+   ],
+   "tip": "Quick energy = carbs; long-term storage = fats."
+  },
+  {
+   "id": "bio022",
+   "t": "Photosynthesis",
+   "d": "average",
+   "q": "What is the balanced equation of photosynthesis?",
+   "c": [
+    "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+    "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+    "6CO₂ + 6O₂ → C₆H₁₂O₆ + 6H₂O",
+    "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂"
+   ],
+   "a": 3,
+   "r": "Plants use CO₂ and water, with light energy, to make glucose and release oxygen.",
+   "w": [
+    "This is alcoholic fermentation.",
+    "This is cellular respiration.",
+    "Oxygen is a product, not a reactant.",
+    null
+   ],
+   "tip": "Photosynthesis and respiration are reverse equations."
+  },
+  {
+   "id": "bio023",
+   "t": "Photosynthesis",
+   "d": "average",
+   "q": "The light-dependent reactions of photosynthesis take place in the:",
+   "c": [
+    "Thylakoid membranes",
+    "Stroma",
+    "Mitochondrial matrix",
+    "Cytoplasm"
+   ],
+   "a": 0,
+   "r": "Light reactions occur in the thylakoid membranes, where chlorophyll absorbs light, splitting water and making ATP and NADPH.",
+   "w": [
+    null,
+    "The Calvin cycle (light-independent) occurs in the stroma.",
+    "The mitochondrial matrix is for the Krebs cycle.",
+    "Glycolysis happens in the cytoplasm."
+   ],
+   "tip": "Thylakoid = light; stroma = Calvin cycle."
+  },
+  {
+   "id": "bio024",
+   "t": "Photosynthesis",
+   "d": "average",
+   "q": "The oxygen released during photosynthesis comes from:",
+   "c": [
+    "Carbon dioxide",
+    "Water",
+    "Glucose",
+    "Chlorophyll"
+   ],
+   "a": 1,
+   "r": "Oxygen gas comes from the splitting of water (photolysis) during the light reactions.",
+   "w": [
+    "The oxygen in CO₂ goes into glucose.",
+    null,
+    "Glucose is a product, not the source of O₂.",
+    "Chlorophyll absorbs light; it is not broken down for oxygen."
+   ],
+   "tip": "O₂ from H₂O (photolysis)."
+  },
+  {
+   "id": "bio025",
+   "t": "Cellular respiration",
+   "d": "average",
+   "q": "Glycolysis takes place in the:",
+   "c": [
+    "Inner mitochondrial membrane",
+    "Mitochondrial matrix",
+    "Cytoplasm",
+    "Nucleus"
+   ],
+   "a": 2,
+   "r": "Glycolysis splits glucose into two pyruvate molecules in the cytoplasm, without needing oxygen.",
+   "w": [
+    "The electron transport chain is on the inner membrane.",
+    "The Krebs cycle is in the matrix.",
+    null,
+    "The nucleus is not involved in respiration."
+   ],
+   "tip": "Glycolysis = cytoplasm; Krebs = matrix; ETC = inner membrane."
+  },
+  {
+   "id": "bio026",
+   "t": "Cellular respiration",
+   "d": "average",
+   "q": "Which stage of aerobic respiration produces the most ATP?",
+   "c": [
+    "Electron transport chain",
+    "Glycolysis",
+    "Krebs cycle",
+    "Fermentation"
+   ],
+   "a": 0,
+   "r": "The electron transport chain with chemiosmosis produces about 32–34 of the roughly 36–38 ATP per glucose.",
+   "w": [
+    null,
+    "Glycolysis nets only 2 ATP.",
+    "The Krebs cycle makes 2 ATP per glucose directly.",
+    "Fermentation produces no extra ATP beyond glycolysis."
+   ],
+   "tip": "ETC = most ATP; oxygen is the final electron acceptor."
+  },
+  {
+   "id": "bio027",
+   "t": "Cellular respiration",
+   "d": "average",
+   "q": "When muscles lack oxygen during intense exercise, they produce:",
+   "c": [
+    "Ethanol",
+    "Lactic acid",
+    "Carbon dioxide only",
+    "Glucose"
+   ],
+   "a": 1,
+   "r": "Human muscles undergo lactic acid fermentation when oxygen is low.",
+   "w": [
+    "Yeast produce ethanol in alcoholic fermentation.",
+    null,
+    "Lactic acid fermentation does not produce CO₂.",
+    "Glucose is used up, not produced."
+   ],
+   "tip": "Muscle = lactic acid; yeast = ethanol + CO₂."
+  },
+  {
+   "id": "bio028",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which organ produces insulin?",
+   "c": [
+    "Gallbladder",
+    "Liver",
+    "Kidney",
+    "Pancreas"
+   ],
+   "a": 3,
+   "r": "The beta cells of the islets of Langerhans in the pancreas produce insulin, which lowers blood sugar.",
+   "w": [
+    "The gallbladder stores bile.",
+    "The liver stores glycogen and makes bile.",
+    "The kidney filters blood.",
+    null
+   ],
+   "tip": "Insulin lowers blood sugar; glucagon raises it — both from the pancreas."
+  },
+  {
+   "id": "bio029",
+   "t": "Human body",
+   "d": "average",
+   "q": "The functional unit of the kidney is the:",
+   "c": [
+    "Alveolus",
+    "Neuron",
+    "Nephron",
+    "Villus"
+   ],
+   "a": 2,
+   "r": "The nephron filters blood and forms urine.",
+   "w": [
+    "The alveolus is the site of gas exchange in the lungs.",
+    "The neuron is the unit of the nervous system.",
+    null,
+    "The villus absorbs nutrients in the small intestine."
+   ],
+   "tip": "Kidney–nephron; lung–alveolus; nerve–neuron."
+  },
+  {
+   "id": "bio030",
+   "t": "Human body",
+   "d": "average",
+   "q": "Where does most absorption of digested food take place?",
+   "c": [
+    "Stomach",
+    "Small intestine",
+    "Large intestine",
+    "Esophagus"
+   ],
+   "a": 1,
+   "r": "The villi and microvilli of the small intestine give a large surface area for absorbing nutrients.",
+   "w": [
+    "The stomach absorbs only some substances, like alcohol and water.",
+    null,
+    "The large intestine absorbs mainly water and salts.",
+    "The esophagus only transports food."
+   ],
+   "tip": "Small intestine = nutrients; large intestine = water."
+  },
+  {
+   "id": "bio031",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which blood vessels carry blood AWAY from the heart?",
+   "c": [
+    "Venules",
+    "Veins",
+    "Capillaries",
+    "Arteries"
+   ],
+   "a": 3,
+   "r": "Arteries carry blood away from the heart; most carry oxygen-rich blood, except the pulmonary artery.",
+   "w": [
+    "Venules are small veins going toward the heart.",
+    "Veins carry blood toward the heart.",
+    "Capillaries connect arteries and veins and allow exchange.",
+    null
+   ],
+   "tip": "Arteries = Away."
+  },
+  {
+   "id": "bio032",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which blood cells help the body fight infection?",
+   "c": [
+    "White blood cells",
+    "Red blood cells",
+    "Platelets",
+    "Plasma proteins only"
+   ],
+   "a": 0,
+   "r": "White blood cells (leukocytes) defend against pathogens.",
+   "w": [
+    null,
+    "Red blood cells carry oxygen.",
+    "Platelets help in clotting.",
+    "Plasma carries substances; antibodies are made by white blood cells."
+   ],
+   "tip": "RBC = oxygen; WBC = defense; platelets = clotting."
+  },
+  {
+   "id": "bio033",
+   "t": "Human body",
+   "d": "average",
+   "q": "The part of the brain that controls balance and coordination is the:",
+   "c": [
+    "Hypothalamus",
+    "Cerebrum",
+    "Medulla oblongata",
+    "Cerebellum"
+   ],
+   "a": 3,
+   "r": "The cerebellum coordinates voluntary movement and balance.",
+   "w": [
+    "The hypothalamus controls temperature, hunger and the pituitary gland.",
+    "The cerebrum handles thinking, memory and voluntary actions.",
+    "The medulla controls breathing and heartbeat.",
+    null
+   ],
+   "tip": "Cerebellum = balance; medulla = breathing and heartbeat."
+  },
+  {
+   "id": "bio034",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which gland is called the master gland because it controls other endocrine glands?",
+   "c": [
+    "Adrenal gland",
+    "Thyroid gland",
+    "Pituitary gland",
+    "Pineal gland"
+   ],
+   "a": 2,
+   "r": "The pituitary gland releases hormones that regulate other glands; it is itself controlled by the hypothalamus.",
+   "w": [
+    "The adrenal glands produce adrenaline and cortisol.",
+    "The thyroid controls metabolism.",
+    null,
+    "The pineal gland produces melatonin."
+   ],
+   "tip": "Master gland = pituitary."
+  },
+  {
+   "id": "bio035",
+   "t": "Human body",
+   "d": "average",
+   "q": "Gas exchange in the lungs takes place in the:",
+   "c": [
+    "Bronchi",
+    "Alveoli",
+    "Trachea",
+    "Larynx"
+   ],
+   "a": 1,
+   "r": "Oxygen and carbon dioxide diffuse across the thin walls of the alveoli and capillaries.",
+   "w": [
+    "Bronchi carry air into the lungs.",
+    null,
+    "The trachea is the windpipe.",
+    "The larynx is the voice box."
+   ],
+   "tip": "Alveoli = air sacs for gas exchange."
+  },
+  {
+   "id": "bio036",
+   "t": "Ecology",
+   "d": "easy",
+   "q": "In a food chain, organisms that make their own food are called:",
+   "c": [
+    "Producers",
+    "Primary consumers",
+    "Decomposers",
+    "Carnivores"
+   ],
+   "a": 0,
+   "r": "Producers (autotrophs) such as plants and algae make food through photosynthesis.",
+   "w": [
+    null,
+    "Primary consumers eat producers.",
+    "Decomposers break down dead matter.",
+    "Carnivores eat other animals."
+   ],
+   "tip": "Producer = autotroph."
+  },
+  {
+   "id": "bio037",
+   "t": "Ecology",
+   "d": "average",
+   "q": "According to the 10% rule, if producers in an ecosystem have 10,000 kcal of energy, how much energy reaches the secondary consumers?",
+   "c": [
+    "5,000 kcal",
+    "1,000 kcal",
+    "10 kcal",
+    "100 kcal"
+   ],
+   "a": 3,
+   "r": "About 10% passes to each level: 10,000 → 1,000 (primary) → 100 (secondary).",
+   "w": [
+    "Energy transfer is far less than half.",
+    "1,000 kcal reaches primary consumers.",
+    "10 kcal reaches tertiary consumers.",
+    null
+   ],
+   "tip": "Divide by 10 at each step up the food chain."
+  },
+  {
+   "id": "bio038",
+   "t": "Ecology",
+   "d": "average",
+   "q": "A relationship in which one organism benefits and the other is neither helped nor harmed is:",
+   "c": [
+    "Commensalism",
+    "Mutualism",
+    "Parasitism",
+    "Predation"
+   ],
+   "a": 0,
+   "r": "In commensalism (+/0), one benefits and the other is unaffected, such as barnacles on a whale.",
+   "w": [
+    null,
+    "Mutualism benefits both (+/+).",
+    "Parasitism harms the host (+/−).",
+    "Predation kills the prey (+/−)."
+   ],
+   "tip": "+/+ mutualism; +/0 commensalism; +/− parasitism."
+  },
+  {
+   "id": "bio039",
+   "t": "Ecology",
+   "d": "average",
+   "q": "The bee and the flower show which type of relationship?",
+   "c": [
+    "Parasitism",
+    "Commensalism",
+    "Mutualism",
+    "Competition"
+   ],
+   "a": 2,
+   "r": "The bee gets nectar while the flower gets pollinated, so both benefit.",
+   "w": [
+    "No one is harmed.",
+    "Both benefit, not just one.",
+    null,
+    "They do not compete for the same resource."
+   ],
+   "tip": "Bee and flower = classic mutualism."
+  },
+  {
+   "id": "bio040",
+   "t": "Ecology",
+   "d": "average",
+   "q": "The gradual replacement of one community by another on bare rock where no soil existed is called:",
+   "c": [
+    "Secondary succession",
+    "Primary succession",
+    "Climax community",
+    "Eutrophication"
+   ],
+   "a": 1,
+   "r": "Primary succession starts on surfaces with no soil, like new lava rock; lichens are often pioneer species.",
+   "w": [
+    "Secondary succession happens where soil remains, such as after a fire.",
+    null,
+    "The climax community is the stable end stage.",
+    "Eutrophication is nutrient overload in water bodies."
+   ],
+   "tip": "No soil = primary; soil remains = secondary."
+  },
+  {
+   "id": "bio041",
+   "t": "Ecology",
+   "d": "average",
+   "q": "Nitrogen-fixing bacteria in the root nodules of legumes convert:",
+   "c": [
+    "Atmospheric nitrogen into ammonia",
+    "Ammonia into nitrogen gas",
+    "Nitrates into proteins",
+    "Oxygen into nitrogen"
+   ],
+   "a": 0,
+   "r": "Bacteria like Rhizobium fix N₂ from the air into ammonia that plants can use.",
+   "w": [
+    null,
+    "Turning nitrogen compounds back into N₂ gas is denitrification.",
+    "Plants build proteins; the bacteria fix nitrogen.",
+    "Oxygen cannot be converted to nitrogen."
+   ],
+   "tip": "Fixation: N₂ → NH₃ (Rhizobium in legumes)."
+  },
+  {
+   "id": "bio042",
+   "t": "Ecology",
+   "d": "average",
+   "q": "Which gas is the main contributor to the enhanced greenhouse effect from human activities?",
+   "c": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Argon"
+   ],
+   "a": 2,
+   "r": "Burning fossil fuels and deforestation raise atmospheric CO₂, trapping more heat.",
+   "w": [
+    "Nitrogen is not a greenhouse gas.",
+    "Oxygen is not a greenhouse gas.",
+    null,
+    "Argon is an inert gas, not a greenhouse gas."
+   ],
+   "tip": "Greenhouse gases: CO₂, methane, nitrous oxide, water vapor."
+  },
+  {
+   "id": "bio043",
+   "t": "Ecology",
+   "d": "average",
+   "q": "Excess fertilizer runoff causes algal blooms that reduce oxygen in lakes. This is called:",
+   "c": [
+    "Biomagnification",
+    "Eutrophication",
+    "Acid rain",
+    "Desertification"
+   ],
+   "a": 1,
+   "r": "Eutrophication is nutrient enrichment that leads to algal blooms, oxygen loss and fish kills.",
+   "w": [
+    "Biomagnification is the buildup of toxins up the food chain.",
+    null,
+    "Acid rain comes from sulfur and nitrogen oxides.",
+    "Desertification is land becoming desert."
+   ],
+   "tip": "Nutrients → algae → low oxygen = eutrophication."
+  },
+  {
+   "id": "bio044",
+   "t": "Ecology",
+   "d": "average",
+   "q": "The increase in concentration of toxins such as mercury at higher levels of a food chain is called:",
+   "c": [
+    "Symbiosis",
+    "Bioremediation",
+    "Eutrophication",
+    "Biomagnification"
+   ],
+   "a": 3,
+   "r": "Persistent toxins accumulate and become more concentrated in top predators.",
+   "w": [
+    "Symbiosis is a close relationship between species.",
+    "Bioremediation uses organisms to clean pollution.",
+    "Eutrophication is nutrient pollution.",
+    null
+   ],
+   "tip": "Top predators carry the highest toxin load."
+  },
+  {
+   "id": "bio045",
+   "t": "Ecology",
+   "d": "average",
+   "q": "A species found naturally ONLY in a specific location, like the Philippine tarsier in the Philippines, is called:",
+   "c": [
+    "Endemic",
+    "Invasive",
+    "Extinct",
+    "Migratory"
+   ],
+   "a": 0,
+   "r": "Endemic species are native to and restricted to a particular area.",
+   "w": [
+    null,
+    "Invasive species are introduced and spread harmfully.",
+    "Extinct species no longer exist.",
+    "Migratory species move between regions."
+   ],
+   "tip": "Endemic = found only there (tarsier, Philippine eagle, tamaraw)."
+  },
+  {
+   "id": "bio046",
+   "t": "Ecology",
+   "d": "average",
+   "q": "The tamaraw, a critically endangered dwarf buffalo, is found only in:",
+   "c": [
+    "Mindanao",
+    "Palawan",
+    "Bohol",
+    "Mindoro"
+   ],
+   "a": 3,
+   "r": "The tamaraw (Bubalus mindorensis) is endemic to Mindoro.",
+   "w": [
+    "Mindanao is a stronghold of the Philippine eagle.",
+    "Palawan is known for the Palawan peacock-pheasant and bearcat.",
+    "Bohol is known for tarsiers.",
+    null
+   ],
+   "tip": "Tamaraw = Mindoro."
+  },
+  {
+   "id": "bio047",
+   "t": "Taxonomy",
+   "d": "average",
+   "q": "What is the correct order of taxonomic ranks from broadest to most specific?",
+   "c": [
+    "Kingdom, Domain, Class, Phylum, Order, Genus, Family, Species",
+    "Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species",
+    "Species, Genus, Family, Order, Class, Phylum, Kingdom, Domain",
+    "Domain, Kingdom, Class, Phylum, Family, Order, Genus, Species"
+   ],
+   "a": 1,
+   "r": "The hierarchy goes Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species.",
+   "w": [
+    "Domain comes before Kingdom, and Phylum before Class.",
+    null,
+    "This is reversed (specific to broad).",
+    "Phylum comes before Class, and Order before Family."
+   ],
+   "tip": "Dear King Philip Came Over For Good Soup."
+  },
+  {
+   "id": "bio048",
+   "t": "Taxonomy",
+   "d": "average",
+   "q": "The two-part naming system (genus + species) was developed by:",
+   "c": [
+    "Robert Hooke",
+    "Charles Darwin",
+    "Carolus Linnaeus",
+    "Anton van Leeuwenhoek"
+   ],
+   "a": 2,
+   "r": "Linnaeus introduced binomial nomenclature, such as Homo sapiens.",
+   "w": [
+    "Hooke named cells.",
+    "Darwin proposed natural selection.",
+    null,
+    "Leeuwenhoek first observed microorganisms."
+   ],
+   "tip": "Binomial nomenclature = Linnaeus. Genus capitalized, species lowercase, italicized."
+  },
+  {
+   "id": "bio049",
+   "t": "Taxonomy",
+   "d": "average",
+   "q": "Which is written correctly as a scientific name?",
+   "c": [
+    "Oryza sativa",
+    "oryza sativa",
+    "Oryza Sativa",
+    "ORYZA sativa"
+   ],
+   "a": 0,
+   "r": "The genus starts with a capital letter, the species epithet is all lowercase, and both are italicized (or underlined).",
+   "w": [
+    null,
+    "The genus must be capitalized.",
+    "The species epithet must be lowercase.",
+    "Only the first letter of the genus is capitalized."
+   ],
+   "tip": "Genus capitalized, species lowercase."
+  },
+  {
+   "id": "bio050",
+   "t": "Taxonomy",
+   "d": "average",
+   "q": "Mushrooms belong to which kingdom?",
+   "c": [
+    "Plantae",
+    "Fungi",
+    "Protista",
+    "Monera"
+   ],
+   "a": 1,
+   "r": "Mushrooms are fungi: heterotrophs with cell walls made of chitin.",
+   "w": [
+    "Plants make their own food; fungi do not.",
+    null,
+    "Protists are mostly single-celled eukaryotes.",
+    "Monera are prokaryotes (bacteria)."
+   ],
+   "tip": "Fungi: chitin cell walls, absorb nutrients, not plants."
+  },
+  {
+   "id": "bio051",
+   "t": "Plants",
+   "d": "average",
+   "q": "Which plant tissue carries water and minerals from the roots to the leaves?",
+   "c": [
+    "Cambium",
+    "Phloem",
+    "Epidermis",
+    "Xylem"
+   ],
+   "a": 3,
+   "r": "Xylem transports water and dissolved minerals upward.",
+   "w": [
+    "The cambium produces new xylem and phloem.",
+    "Phloem transports food (sugars).",
+    "The epidermis is the outer protective layer.",
+    null
+   ],
+   "tip": "Xylem = water up; phloem = food (both ways)."
+  },
+  {
+   "id": "bio052",
+   "t": "Plants",
+   "d": "average",
+   "q": "The loss of water vapor through the stomata of leaves is called:",
+   "c": [
+    "Guttation",
+    "Translocation",
+    "Transpiration",
+    "Respiration"
+   ],
+   "a": 2,
+   "r": "Transpiration is evaporation of water from leaves, mainly through stomata.",
+   "w": [
+    "Guttation is loss of liquid water droplets through leaf edges.",
+    "Translocation is the movement of food in phloem.",
+    null,
+    "Respiration releases energy from food."
+   ],
+   "tip": "Transpiration = water vapor out of stomata."
+  },
+  {
+   "id": "bio053",
+   "t": "Plants",
+   "d": "average",
+   "q": "The plant hormone that promotes cell elongation and causes stems to bend toward light is:",
+   "c": [
+    "Ethylene",
+    "Auxin",
+    "Abscisic acid",
+    "Cytokinin"
+   ],
+   "a": 1,
+   "r": "Auxin collects on the shaded side, making those cells elongate so the stem bends toward light (phototropism).",
+   "w": [
+    "Ethylene promotes fruit ripening.",
+    null,
+    "Abscisic acid promotes dormancy and stomatal closure.",
+    "Cytokinin promotes cell division."
+   ],
+   "tip": "Auxin = phototropism; ethylene = ripening."
+  },
+  {
+   "id": "bio054",
+   "t": "Plants",
+   "d": "average",
+   "q": "The male reproductive part of a flower is the:",
+   "c": [
+    "Sepal",
+    "Pistil",
+    "Stamen",
+    "Petal"
+   ],
+   "a": 2,
+   "r": "The stamen consists of the anther, which makes pollen, and the filament.",
+   "w": [
+    "Sepals protect the bud.",
+    "The pistil (stigma, style, ovary) is female.",
+    null,
+    "Petals attract pollinators."
+   ],
+   "tip": "Stamen = male (anther + filament); pistil = female."
+  },
+  {
+   "id": "bio055",
+   "t": "Plants",
+   "d": "average",
+   "q": "Ferns reproduce by means of:",
+   "c": [
+    "Cones",
+    "Seeds",
+    "Flowers",
+    "Spores"
+   ],
+   "a": 3,
+   "r": "Ferns are seedless vascular plants that reproduce by spores found in sori under the fronds.",
+   "w": [
+    "Cones are for gymnosperms like pines.",
+    "Ferns do not produce seeds.",
+    "Ferns do not produce flowers.",
+    null
+   ],
+   "tip": "Ferns and mosses = spores; gymnosperms = cones; angiosperms = flowers and fruits."
+  },
+  {
+   "id": "bio056",
+   "t": "Animals",
+   "d": "average",
+   "q": "Which group of animals has a body with jointed legs and an exoskeleton?",
+   "c": [
+    "Arthropods",
+    "Mollusks",
+    "Annelids",
+    "Cnidarians"
+   ],
+   "a": 0,
+   "r": "Arthropods, such as insects, spiders and crabs, have jointed appendages and a chitin exoskeleton.",
+   "w": [
+    null,
+    "Mollusks have soft bodies, often with shells.",
+    "Annelids are segmented worms.",
+    "Cnidarians, such as jellyfish, have stinging cells."
+   ],
+   "tip": "Arthro = jointed; pod = foot."
+  },
+  {
+   "id": "bio057",
+   "t": "Animals",
+   "d": "average",
+   "q": "Insects have how many pairs of legs?",
+   "c": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "a": 1,
+   "r": "Insects have six legs (3 pairs) and three body parts: head, thorax and abdomen.",
+   "w": [
+    "Spiders (arachnids) have 4 pairs.",
+    null,
+    "No adult insect has only 2 pairs.",
+    "Some crustaceans have 5 pairs."
+   ],
+   "tip": "Insects: 6 legs, 3 body parts; spiders: 8 legs, 2 body parts."
+  },
+  {
+   "id": "bio058",
+   "t": "Animals",
+   "d": "average",
+   "q": "Which vertebrate group lays eggs with leathery shells on land and has dry, scaly skin?",
+   "c": [
+    "Mammals",
+    "Amphibians",
+    "Fish",
+    "Reptiles"
+   ],
+   "a": 3,
+   "r": "Reptiles have amniotic eggs with shells, which allow reproduction on land.",
+   "w": [
+    "Most mammals give birth to live young.",
+    "Amphibians lay jelly-coated eggs in water and have moist skin.",
+    "Fish lay eggs in water.",
+    null
+   ],
+   "tip": "Amniotic egg = reptile/bird adaptation to land."
+  },
+  {
+   "id": "bio059",
+   "t": "Animals",
+   "d": "average",
+   "q": "Frogs undergo a change from tadpole to adult. This process is called:",
+   "c": [
+    "Budding",
+    "Regeneration",
+    "Metamorphosis",
+    "Molting"
+   ],
+   "a": 2,
+   "r": "Metamorphosis is a major change in form during development.",
+   "w": [
+    "Budding is asexual reproduction.",
+    "Regeneration is regrowing lost parts.",
+    null,
+    "Molting is shedding the exoskeleton or skin."
+   ],
+   "tip": "Tadpole → frog; larva → pupa → butterfly = metamorphosis."
+  },
+  {
+   "id": "bio060",
+   "t": "Evolution",
+   "d": "average",
+   "q": "According to Darwin's theory of natural selection, which organisms are more likely to survive and reproduce?",
+   "c": [
+    "Those with traits better suited to their environment",
+    "The largest organisms",
+    "Those that try hardest to change",
+    "The oldest organisms"
+   ],
+   "a": 0,
+   "r": "Individuals with favorable variations survive and pass those traits on.",
+   "w": [
+    null,
+    "Size alone does not determine fitness.",
+    "Effort to change during life describes Lamarck's idea, not Darwin's.",
+    "Age does not determine fitness."
+   ],
+   "tip": "Natural selection = variation + struggle + survival of the fittest + inheritance."
+  },
+  {
+   "id": "bio061",
+   "t": "Evolution",
+   "d": "average",
+   "q": "Lamarck's theory of evolution is best summarized as:",
+   "c": [
+    "Genetic drift",
+    "Natural selection",
+    "Inheritance of acquired characteristics",
+    "Punctuated equilibrium"
+   ],
+   "a": 2,
+   "r": "Lamarck proposed that traits gained during life by use or disuse are passed to offspring, such as giraffes stretching their necks.",
+   "w": [
+    "Genetic drift is random change in allele frequency.",
+    "Natural selection is Darwin's theory.",
+    null,
+    "Punctuated equilibrium is rapid change after long stability (Gould and Eldredge)."
+   ],
+   "tip": "Lamarck = use and disuse; Darwin = natural selection."
+  },
+  {
+   "id": "bio062",
+   "t": "Evolution",
+   "d": "average",
+   "q": "The wing of a bat and the arm of a human have similar bone structures but different functions. These are:",
+   "c": [
+    "Homologous structures",
+    "Analogous structures",
+    "Vestigial structures",
+    "Embryonic structures"
+   ],
+   "a": 0,
+   "r": "Homologous structures share a common origin but may differ in function, suggesting common ancestry.",
+   "w": [
+    null,
+    "Analogous structures have similar function but different origin, like the wings of birds and insects.",
+    "Vestigial structures have lost their function, like the human appendix.",
+    "They are adult structures, not embryonic."
+   ],
+   "tip": "Same origin = homologous; same function = analogous."
+  },
+  {
+   "id": "bio063",
+   "t": "Microbiology",
+   "d": "average",
+   "q": "Antibiotics are effective against:",
+   "c": [
+    "Viruses",
+    "Bacteria",
+    "All pathogens",
+    "Fungi only"
+   ],
+   "a": 1,
+   "r": "Antibiotics target bacterial structures or processes; they do not work on viruses.",
+   "w": [
+    "Viruses are treated with antivirals or prevented by vaccines.",
+    null,
+    "Antibiotics do not work against viruses or most other pathogens.",
+    "Fungal infections need antifungals."
+   ],
+   "tip": "Antibiotics ≠ for colds and flu (viral)."
+  },
+  {
+   "id": "bio064",
+   "t": "Microbiology",
+   "d": "average",
+   "q": "Which disease is caused by a virus?",
+   "c": [
+    "Typhoid fever",
+    "Tuberculosis",
+    "Cholera",
+    "Dengue"
+   ],
+   "a": 3,
+   "r": "Dengue is caused by the dengue virus and spread by Aedes mosquitoes.",
+   "w": [
+    "Typhoid is caused by Salmonella Typhi (bacteria).",
+    "Tuberculosis is caused by Mycobacterium tuberculosis (bacteria).",
+    "Cholera is caused by Vibrio cholerae (bacteria).",
+    null
+   ],
+   "tip": "Viral: dengue, measles, flu, COVID-19. Bacterial: TB, cholera, typhoid."
+  },
+  {
+   "id": "bio065",
+   "t": "Microbiology",
+   "d": "average",
+   "q": "Malaria is caused by a protist of the genus:",
+   "c": [
+    "Paramecium",
+    "Amoeba",
+    "Plasmodium",
+    "Euglena"
+   ],
+   "a": 2,
+   "r": "Plasmodium is transmitted by the female Anopheles mosquito.",
+   "w": [
+    "Paramecium is a free-living ciliate.",
+    "Entamoeba histolytica causes amoebic dysentery.",
+    null,
+    "Euglena is a free-living photosynthetic flagellate."
+   ],
+   "tip": "Malaria = Plasmodium + Anopheles; dengue = virus + Aedes."
+  },
+  {
+   "id": "bio066",
+   "t": "Immunity",
+   "d": "average",
+   "q": "Vaccines provide protection by:",
+   "c": [
+    "Killing all bacteria in the body",
+    "Stimulating the body to produce antibodies and memory cells",
+    "Directly giving ready-made antibodies",
+    "Replacing white blood cells"
+   ],
+   "a": 1,
+   "r": "Vaccines give active artificial immunity by exposing the immune system to a harmless form of an antigen.",
+   "w": [
+    "Vaccines do not kill bacteria directly.",
+    null,
+    "Ready-made antibodies (such as antiserum) give passive immunity.",
+    "Vaccines do not replace cells."
+   ],
+   "tip": "Vaccine = active artificial immunity; antiserum = passive."
+  },
+  {
+   "id": "bio067",
+   "t": "Immunity",
+   "d": "average",
+   "q": "A baby receiving antibodies from its mother's breast milk is an example of:",
+   "c": [
+    "Natural passive immunity",
+    "Natural active immunity",
+    "Artificial active immunity",
+    "Artificial passive immunity"
+   ],
+   "a": 0,
+   "r": "The antibodies are received (passive) through a natural route (breast milk or placenta).",
+   "w": [
+    null,
+    "Active immunity means the body makes its own antibodies.",
+    "Artificial active immunity comes from vaccination.",
+    "Artificial passive comes from injected antibodies."
+   ],
+   "tip": "Made by you = active; received = passive."
+  },
+  {
+   "id": "bio068",
+   "t": "Reproduction",
+   "d": "average",
+   "q": "In humans, fertilization normally takes place in the:",
+   "c": [
+    "Cervix",
+    "Uterus",
+    "Ovary",
+    "Fallopian tube (oviduct)"
+   ],
+   "a": 3,
+   "r": "The sperm meets the egg in the fallopian tube; the zygote then implants in the uterus.",
+   "w": [
+    "The cervix is the opening of the uterus.",
+    "The uterus is where the embryo implants and develops.",
+    "The ovary produces eggs.",
+    null
+   ],
+   "tip": "Fertilization = oviduct; implantation = uterus."
+  },
+  {
+   "id": "bio069",
+   "t": "Reproduction",
+   "d": "average",
+   "q": "Which hormone triggers ovulation?",
+   "c": [
+    "Testosterone",
+    "Insulin",
+    "Luteinizing hormone (LH)",
+    "Thyroxine"
+   ],
+   "a": 2,
+   "r": "A surge of LH from the pituitary causes the mature follicle to release the egg.",
+   "w": [
+    "Testosterone is a male sex hormone.",
+    "Insulin regulates blood sugar.",
+    null,
+    "Thyroxine regulates metabolism."
+   ],
+   "tip": "LH surge → ovulation."
+  },
+  {
+   "id": "bio070",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which vitamin deficiency causes scurvy?",
+   "c": [
+    "Vitamin K",
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin C"
+   ],
+   "a": 3,
+   "r": "Lack of vitamin C (ascorbic acid) causes scurvy, with bleeding gums and poor wound healing.",
+   "w": [
+    "Vitamin K deficiency causes poor blood clotting.",
+    "Vitamin A deficiency causes night blindness.",
+    "Vitamin D deficiency causes rickets.",
+    null
+   ],
+   "tip": "C = scurvy; A = night blindness; D = rickets; B1 = beriberi."
+  },
+  {
+   "id": "bio071",
+   "t": "Cell biology",
+   "d": "average",
+   "q": "Who first observed and named “cells” while looking at thin slices of cork?",
+   "c": [
+    "Anton van Leeuwenhoek",
+    "Robert Hooke",
+    "Matthias Schleiden",
+    "Rudolf Virchow"
+   ],
+   "a": 1,
+   "r": "Robert Hooke described cells in cork in Micrographia (1665).",
+   "w": [
+    "Leeuwenhoek first saw living microorganisms.",
+    null,
+    "Schleiden concluded that all plants are made of cells.",
+    "Virchow stated that all cells come from pre-existing cells."
+   ],
+   "tip": "Cell theory: Schleiden (plants), Schwann (animals), Virchow (cells from cells)."
+  },
+  {
+   "id": "bio072",
+   "t": "Cell biology",
+   "d": "average",
+   "q": "Which statement is part of the cell theory?",
+   "c": [
+    "All cells come from pre-existing cells.",
+    "All cells have a nucleus.",
+    "All cells have a cell wall.",
+    "Cells can arise from non-living matter."
+   ],
+   "a": 0,
+   "r": "The cell theory states that all living things are made of cells, the cell is the basic unit of life, and all cells come from pre-existing cells.",
+   "w": [
+    null,
+    "Prokaryotic cells lack a nucleus.",
+    "Animal cells lack a cell wall.",
+    "This is spontaneous generation, which the cell theory rejects."
+   ],
+   "tip": "Three parts: made of cells, basic unit, from pre-existing cells."
+  },
+  {
+   "id": "bio073",
+   "t": "Cell biology",
+   "d": "average",
+   "q": "Which organelle modifies, sorts and packages proteins for transport?",
+   "c": [
+    "Centriole",
+    "Smooth endoplasmic reticulum",
+    "Nucleolus",
+    "Golgi apparatus"
+   ],
+   "a": 3,
+   "r": "The Golgi apparatus receives proteins from the rough ER and packages them into vesicles.",
+   "w": [
+    "Centrioles help organize spindle fibers in animal cell division.",
+    "The smooth ER makes lipids and detoxifies.",
+    "The nucleolus makes ribosomal RNA.",
+    null
+   ],
+   "tip": "Rough ER makes proteins → Golgi ships them."
+  },
+  {
+   "id": "bio074",
+   "t": "Microscopy",
+   "d": "average",
+   "q": "A microscope has a 10× eyepiece and a 40× objective. What is the total magnification?",
+   "c": [
+    "400×",
+    "50×",
+    "40×",
+    "4,000×"
+   ],
+   "a": 0,
+   "r": "Total magnification is eyepiece × objective = 10 × 40 = 400×.",
+   "w": [
+    null,
+    "Magnifications are multiplied, not added.",
+    "This is only the objective's power.",
+    "This would be 100× objective with a 40× eyepiece."
+   ],
+   "tip": "Total = ocular × objective."
+  },
+  {
+   "id": "bio075",
+   "t": "Microscopy",
+   "d": "average",
+   "q": "When viewed under a compound microscope, the letter “e” on a slide appears:",
+   "c": [
+    "Larger but in the same orientation",
+    "Exactly as it is",
+    "Upside down and reversed",
+    "Only reversed left to right"
+   ],
+   "a": 2,
+   "r": "The lenses of a compound microscope invert the image both vertically and horizontally.",
+   "w": [
+    "The image is not in the same orientation.",
+    "The image is inverted.",
+    null,
+    "It is also upside down, not only reversed."
+   ],
+   "tip": "Moving the slide left makes the image move right."
+  },
+  {
+   "id": "bio076",
+   "t": "Genetics",
+   "d": "average",
+   "q": "A normal human body cell has how many chromosomes?",
+   "c": [
+    "23",
+    "46",
+    "44",
+    "48"
+   ],
+   "a": 1,
+   "r": "Human somatic cells have 46 chromosomes (23 pairs): 22 pairs of autosomes and 1 pair of sex chromosomes.",
+   "w": [
+    "23 is the number in gametes (haploid).",
+    null,
+    "44 is the number of autosomes only.",
+    "48 is the number in chimpanzees."
+   ],
+   "tip": "Body cell 2n = 46; gamete n = 23."
+  },
+  {
+   "id": "bio077",
+   "t": "Genetics",
+   "d": "average",
+   "q": "Down syndrome is caused by:",
+   "c": [
+    "A mutation in the hemoglobin gene",
+    "A missing X chromosome",
+    "An extra X chromosome in a male",
+    "An extra copy of chromosome 21"
+   ],
+   "a": 3,
+   "r": "Down syndrome is trisomy 21: three copies of chromosome 21.",
+   "w": [
+    "A hemoglobin gene mutation causes sickle-cell anemia.",
+    "A missing X (XO) causes Turner syndrome.",
+    "XXY causes Klinefelter syndrome.",
+    null
+   ],
+   "tip": "Trisomy 21 = Down; XO = Turner; XXY = Klinefelter."
+  },
+  {
+   "id": "bio078",
+   "t": "Genetics",
+   "d": "average",
+   "q": "A dihybrid cross between two heterozygous parents (AaBb × AaBb) gives which phenotypic ratio?",
+   "c": [
+    "3:1",
+    "9:3:3:1",
+    "1:2:1",
+    "1:1:1:1"
+   ],
+   "a": 1,
+   "r": "With independent assortment, AaBb × AaBb gives 9 A_B_ : 3 A_bb : 3 aaB_ : 1 aabb.",
+   "w": [
+    "3:1 is for a monohybrid cross.",
+    null,
+    "1:2:1 is the monohybrid genotypic ratio.",
+    "1:1:1:1 comes from a test cross, AaBb × aabb."
+   ],
+   "tip": "Dihybrid = 9:3:3:1; test cross = 1:1:1:1."
+  },
+  {
+   "id": "bio079",
+   "t": "Genetics",
+   "d": "average",
+   "q": "Crossing an organism showing the dominant trait with a homozygous recessive organism to find its genotype is called a:",
+   "c": [
+    "Dihybrid cross",
+    "Back cross with a dominant parent",
+    "Test cross",
+    "Self-pollination"
+   ],
+   "a": 2,
+   "r": "If any offspring show the recessive trait, the unknown parent is heterozygous.",
+   "w": [
+    "A dihybrid cross involves two traits.",
+    "A test cross specifically uses the homozygous recessive.",
+    null,
+    "Self-pollination crosses the plant with itself."
+   ],
+   "tip": "Test cross = unknown × homozygous recessive."
+  },
+  {
+   "id": "bio080",
+   "t": "Biotechnology",
+   "d": "average",
+   "q": "Organisms whose DNA has been altered by inserting genes from another species are called:",
+   "c": [
+    "Genetically modified organisms (GMOs)",
+    "Clones",
+    "Hybrids",
+    "Mutants from radiation"
+   ],
+   "a": 0,
+   "r": "GMOs, such as Bt corn or Golden Rice, contain genes from other organisms introduced by genetic engineering.",
+   "w": [
+    null,
+    "Clones are genetically identical copies.",
+    "Hybrids come from crossing two varieties or species.",
+    "Mutations alter existing DNA but do not insert foreign genes."
+   ],
+   "tip": "Golden Rice = beta-carotene genes added; Bt corn = bacterial insect-resistance gene."
+  },
+  {
+   "id": "bio081",
+   "t": "Biotechnology",
+   "d": "average",
+   "q": "Which technique makes many copies of a specific DNA segment in the laboratory?",
+   "c": [
+    "Polymerase chain reaction (PCR)",
+    "Gel electrophoresis",
+    "Cloning by nuclear transfer",
+    "Karyotyping"
+   ],
+   "a": 0,
+   "r": "PCR amplifies DNA through repeated cycles of heating and cooling with DNA polymerase.",
+   "w": [
+    null,
+    "Gel electrophoresis separates DNA fragments by size.",
+    "Nuclear transfer clones whole organisms, like Dolly the sheep.",
+    "Karyotyping shows chromosomes, not DNA copies."
+   ],
+   "tip": "PCR = copy DNA; electrophoresis = sort DNA by size."
+  },
+  {
+   "id": "bio082",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which chamber of the heart pumps oxygen-rich blood to the whole body?",
+   "c": [
+    "Right atrium",
+    "Right ventricle",
+    "Left atrium",
+    "Left ventricle"
+   ],
+   "a": 3,
+   "r": "The left ventricle has the thickest wall and pumps blood into the aorta.",
+   "w": [
+    "The right atrium receives blood from the body.",
+    "The right ventricle pumps blood to the lungs.",
+    "The left atrium receives blood from the lungs.",
+    null
+   ],
+   "tip": "Left = oxygen-rich to body; right = oxygen-poor to lungs."
+  },
+  {
+   "id": "bio083",
+   "t": "Human body",
+   "d": "average",
+   "q": "Bile, which emulsifies fats, is produced by the:",
+   "c": [
+    "Gallbladder",
+    "Liver",
+    "Pancreas",
+    "Stomach"
+   ],
+   "a": 1,
+   "r": "The liver produces bile; the gallbladder stores and releases it.",
+   "w": [
+    "The gallbladder stores bile but does not make it.",
+    null,
+    "The pancreas makes digestive enzymes and hormones.",
+    "The stomach makes acid and pepsin."
+   ],
+   "tip": "Liver makes, gallbladder stores."
+  },
+  {
+   "id": "bio084",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which enzyme in saliva begins the digestion of starch?",
+   "c": [
+    "Lipase",
+    "Pepsin",
+    "Salivary amylase",
+    "Trypsin"
+   ],
+   "a": 2,
+   "r": "Salivary amylase breaks starch into smaller sugars in the mouth.",
+   "w": [
+    "Lipase digests fats.",
+    "Pepsin digests protein in the stomach.",
+    null,
+    "Trypsin digests protein in the small intestine."
+   ],
+   "tip": "Amylase = starch; protease = protein; lipase = fat."
+  },
+  {
+   "id": "bio085",
+   "t": "Human body",
+   "d": "average",
+   "q": "The basic unit of the nervous system is the:",
+   "c": [
+    "Neuron",
+    "Nephron",
+    "Synapse",
+    "Myelin"
+   ],
+   "a": 0,
+   "r": "The neuron transmits nerve impulses.",
+   "w": [
+    null,
+    "The nephron is the unit of the kidney.",
+    "A synapse is the gap between neurons.",
+    "Myelin is the insulating sheath around axons."
+   ],
+   "tip": "Dendrite receives → cell body → axon sends."
+  },
+  {
+   "id": "bio086",
+   "t": "Human body",
+   "d": "average",
+   "q": "The knee-jerk response that happens without involving the brain first is a:",
+   "c": [
+    "Voluntary action",
+    "Reflex action",
+    "Learned behavior",
+    "Hormonal response"
+   ],
+   "a": 1,
+   "r": "A reflex arc passes through the spinal cord, allowing a fast automatic response.",
+   "w": [
+    "Voluntary actions are controlled by the brain.",
+    null,
+    "Reflexes are inborn, not learned.",
+    "Hormonal responses are slower and chemical."
+   ],
+   "tip": "Reflex arc: receptor → sensory neuron → spinal cord → motor neuron → effector."
+  },
+  {
+   "id": "bio087",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which bone is the longest in the human body?",
+   "c": [
+    "Humerus",
+    "Tibia",
+    "Femur",
+    "Spine"
+   ],
+   "a": 2,
+   "r": "The femur (thigh bone) is the longest and strongest bone.",
+   "w": [
+    "The humerus is the upper arm bone.",
+    "The tibia (shin bone) is second-longest.",
+    null,
+    "The spine is a column of many vertebrae, not one bone."
+   ],
+   "tip": "Femur = longest; stapes (ear) = smallest."
+  },
+  {
+   "id": "bio088",
+   "t": "Human body",
+   "d": "average",
+   "q": "Which type of muscle is found only in the heart?",
+   "c": [
+    "Voluntary muscle",
+    "Skeletal muscle",
+    "Smooth muscle",
+    "Cardiac muscle"
+   ],
+   "a": 3,
+   "r": "Cardiac muscle is striated, involuntary and found only in the heart.",
+   "w": [
+    "Voluntary muscle refers to skeletal muscle.",
+    "Skeletal muscle is attached to bones and voluntary.",
+    "Smooth muscle lines organs like the stomach and blood vessels.",
+    null
+   ],
+   "tip": "Cardiac = striated + involuntary."
+  },
+  {
+   "id": "bio089",
+   "t": "Ecology",
+   "d": "average",
+   "q": "All the populations of different species living and interacting in an area make up a:",
+   "c": [
+    "Community",
+    "Population",
+    "Ecosystem",
+    "Biosphere"
+   ],
+   "a": 0,
+   "r": "A community consists of all the living populations in an area.",
+   "w": [
+    null,
+    "A population is one species in an area.",
+    "An ecosystem includes the community plus nonliving factors.",
+    "The biosphere is all life on Earth."
+   ],
+   "tip": "Organism → population → community → ecosystem → biome → biosphere."
+  },
+  {
+   "id": "bio090",
+   "t": "Ecology",
+   "d": "average",
+   "q": "Which is an abiotic factor in an ecosystem?",
+   "c": [
+    "Grass",
+    "Bacteria",
+    "Temperature",
+    "Fungi"
+   ],
+   "a": 2,
+   "r": "Abiotic factors are nonliving: temperature, water, sunlight, soil.",
+   "w": [
+    "Grass is biotic.",
+    "Bacteria are living (biotic).",
+    null,
+    "Fungi are biotic."
+   ],
+   "tip": "A-biotic = not living."
+  },
+  {
+   "id": "bio091",
+   "t": "Ecology",
+   "d": "average",
+   "q": "Mangrove forests are important along Philippine coasts mainly because they:",
+   "c": [
+    "Increase saltwater intrusion",
+    "Produce most of the country's timber",
+    "Grow only in freshwater lakes",
+    "Protect shores from erosion and serve as fish nurseries"
+   ],
+   "a": 3,
+   "r": "Mangroves buffer storm surges, prevent erosion and shelter young fish and crustaceans.",
+   "w": [
+    "Mangroves help reduce, not increase, coastal damage.",
+    "Mangroves are protected, not a timber source.",
+    "Mangroves grow in brackish coastal waters.",
+    null
+   ],
+   "tip": "Mangroves = coastal protection + nursery grounds."
+  },
+  {
+   "id": "bio092",
+   "t": "Ecology",
+   "d": "average",
+   "q": "The Philippine law that established the National Integrated Protected Areas System (NIPAS) is:",
+   "c": [
+    "RA 9003",
+    "RA 7586",
+    "RA 8749",
+    "RA 9275"
+   ],
+   "a": 1,
+   "r": "RA 7586 (1992) created NIPAS; it was later amended by the E-NIPAS Act (RA 11038).",
+   "w": [
+    "RA 9003 is the Ecological Solid Waste Management Act.",
+    null,
+    "RA 8749 is the Clean Air Act.",
+    "RA 9275 is the Clean Water Act."
+   ],
+   "tip": "7586 NIPAS; 9003 solid waste; 8749 air; 9275 water."
+  },
+  {
+   "id": "bio093",
+   "t": "Ecology",
+   "d": "average",
+   "q": "RA 9003, the Ecological Solid Waste Management Act, requires:",
+   "c": [
+    "Burning of all biodegradable waste",
+    "Segregation of waste at the source",
+    "Dumping in open dumpsites",
+    "Importation of waste for recycling"
+   ],
+   "a": 1,
+   "r": "RA 9003 mandates segregation at source, recycling and composting, and bans open dumps and open burning.",
+   "w": [
+    "Open burning is prohibited.",
+    null,
+    "Open dumpsites are prohibited.",
+    "The law does not call for importing waste."
+   ],
+   "tip": "RA 9003 = segregate, reduce, reuse, recycle; no open burning."
+  },
+  {
+   "id": "bio094",
+   "t": "Microbiology",
+   "d": "average",
+   "q": "Yeast is used in bread-making because it produces:",
+   "c": [
+    "Vitamins that color the bread",
+    "Oxygen that softens the dough",
+    "Lactic acid that sweetens bread",
+    "Carbon dioxide that makes dough rise"
+   ],
+   "a": 3,
+   "r": "Yeast ferments sugars, releasing CO₂ bubbles that make the dough rise.",
+   "w": [
+    "Color comes mainly from baking reactions.",
+    "Yeast fermentation does not release oxygen.",
+    "Lactic acid is from bacteria and is sour, not sweet.",
+    null
+   ],
+   "tip": "Yeast fermentation = ethanol + CO₂."
+  },
+  {
+   "id": "bio095",
+   "t": "Microbiology",
+   "d": "average",
+   "q": "Who disproved spontaneous generation with the swan-neck flask experiment?",
+   "c": [
+    "Robert Koch",
+    "Francesco Redi",
+    "Louis Pasteur",
+    "Edward Jenner"
+   ],
+   "a": 2,
+   "r": "Pasteur showed that broth in swan-neck flasks stayed free of microbes unless exposed to dust from air.",
+   "w": [
+    "Koch set postulates linking microbes to disease.",
+    "Redi used meat and jars to show maggots come from flies.",
+    null,
+    "Jenner developed the smallpox vaccine."
+   ],
+   "tip": "Redi = maggots; Pasteur = swan-neck flask."
+  },
+  {
+   "id": "bio096",
+   "t": "Scientific method",
+   "d": "average",
+   "q": "In an experiment testing the effect of fertilizer amount on plant height, the plant height is the:",
+   "c": [
+    "Dependent variable",
+    "Independent variable",
+    "Controlled variable",
+    "Control group"
+   ],
+   "a": 0,
+   "r": "The dependent variable is what is measured as a result; it depends on the fertilizer amount.",
+   "w": [
+    null,
+    "The independent variable is the fertilizer amount, which is changed.",
+    "Controlled variables are kept the same, like water and light.",
+    "The control group gets no fertilizer."
+   ],
+   "tip": "Independent = what you change; dependent = what you measure."
+  },
+  {
+   "id": "bio097",
+   "t": "Scientific method",
+   "d": "average",
+   "q": "A testable explanation that predicts the outcome of an experiment is a:",
+   "c": [
+    "Theory",
+    "Hypothesis",
+    "Law",
+    "Conclusion"
+   ],
+   "a": 1,
+   "r": "A hypothesis is a tentative, testable explanation.",
+   "w": [
+    "A theory is a well-supported explanation backed by much evidence.",
+    null,
+    "A law describes a pattern, often mathematically, without explaining why.",
+    "A conclusion is drawn after analyzing results."
+   ],
+   "tip": "Hypothesis (if-then) → test → conclusion."
+  },
+  {
+   "id": "bio098",
+   "t": "Plants",
+   "d": "average",
+   "q": "Monocots differ from dicots because monocots have:",
+   "c": [
+    "Parallel leaf veins and one cotyledon",
+    "Net-veined leaves and two cotyledons",
+    "Flower parts in fours or fives",
+    "A taproot system"
+   ],
+   "a": 0,
+   "r": "Monocots, like rice, corn and grasses, have one seed leaf, parallel veins and fibrous roots.",
+   "w": [
+    null,
+    "These are dicot traits.",
+    "Flower parts in fours or fives are dicot traits; monocots have threes.",
+    "Taproots are typical of dicots."
+   ],
+   "tip": "Monocot: 1 cotyledon, parallel veins, parts in 3s, fibrous roots."
+  },
+  {
+   "id": "bio099",
+   "t": "Plants",
+   "d": "average",
+   "q": "Rice (Oryza sativa) is classified as a:",
+   "c": [
+    "Bryophyte",
+    "Dicot",
+    "Gymnosperm",
+    "Monocot"
+   ],
+   "a": 3,
+   "r": "Rice is a grass, a flowering plant with one cotyledon.",
+   "w": [
+    "Bryophytes are mosses.",
+    "Dicots include mango and beans.",
+    "Gymnosperms are cone-bearing, like pine.",
+    null
+   ],
+   "tip": "Grasses (rice, corn, sugarcane) are monocots."
+  },
+  {
+   "id": "bio100",
+   "t": "Teaching science",
+   "d": "average",
+   "q": "A Biology teacher asks students to observe, form questions, make hypotheses and test them through experiments. This approach is:",
+   "c": [
+    "Lecture method",
+    "Rote learning",
+    "Inquiry-based learning",
+    "Drill method"
+   ],
+   "a": 2,
+   "r": "Inquiry-based learning engages students in the process of science.",
+   "w": [
+    "In the lecture method, the teacher mainly talks.",
+    "Rote learning is memorization.",
+    null,
+    "Drill is repeated practice."
+   ],
+   "tip": "Science teaching: inquiry, 5E (engage, explore, explain, elaborate, evaluate)."
+  }
+ ]
+}
