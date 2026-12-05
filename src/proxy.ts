@@ -5,7 +5,7 @@ import { DEVICE_CHECK_COOKIE, DEVICE_CHECK_SECONDS, DEVICE_COOKIE, DEVICE_COOKIE
 
 // Pages that need a signed-in user. (Paid-content checks happen in the database via RLS.)
 // Other /study pages stay open so visitors can try the free sample.
-const PROTECTED = ["/home", "/onboarding", "/settings", "/stats", "/study/weak", "/admin", "/devices", "/receipts", "/unlock/success"];
+const PROTECTED = ["/home", "/onboarding", "/settings", "/stats", "/study/weak", "/admin", "/devices", "/receipts", "/unlock/success", "/unlock/pay"];
 // Pages a signed-in user doesn't need.
 const AUTH_PAGES = ["/login", "/signup"];
 // Never device-checked (the limit page itself, sign-out, webhooks and APIs).

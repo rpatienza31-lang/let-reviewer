@@ -61,6 +61,11 @@ async function Account() {
         <dd className="break-all font-medium">{profile.email}</dd>
       </dl>
       <Link href="/onboarding" className="min-h-11 self-start py-2 text-sm font-semibold text-brand underline">Change exam or major</Link>
+      {profile.role === "admin" && (
+        <Link href="/admin/payments" className="flex min-h-11 items-center justify-center rounded-xl border border-brand px-4 font-semibold text-brand">
+          Admin: GCash / Maya payments to check
+        </Link>
+      )}
     </section>
   );
 }

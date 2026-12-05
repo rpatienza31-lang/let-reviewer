@@ -4,7 +4,8 @@ import { supabaseEnv } from "./env";
 
 /**
  * Service-role client: bypasses RLS. Use ONLY in trusted server code that has no user session and
- * has verified its caller another way (the PayMongo webhook after its signature check).
+ * has verified its caller another way (the PayMongo webhook after its signature check), or that only
+ * reads what it needs to send an email (receipts, payment alerts to the shop owner).
  */
 export function createAdminClient() {
   const { url } = supabaseEnv();

@@ -18,7 +18,8 @@
     "e2e:study": "node e2e/smoke-study.cjs",
     "e2e:mock": "node e2e/smoke-mock.cjs",
     "e2e:audio": "node e2e/smoke-audio.cjs",
-    "e2e:payments": "node e2e/smoke-payments.cjs"
+    "e2e:payments": "node e2e/smoke-payments.cjs",
+    "e2e:qr": "node e2e/smoke-qr-payments.cjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

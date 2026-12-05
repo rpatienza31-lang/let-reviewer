@@ -340,6 +340,71 @@ select pg_temp.check(public.register_device('staff-key-1-aaaaaaaaa', 'a') = 'ok'
   and public.register_device('staff-key-3-aaaaaaaaa', 'c') = 'ok', 'staff are not limited');
 reset role; select set_config('request.jwt.claim.sub', '', true);
 
+-- ── Manual GCash / Maya QR payments ──
+reset role; select set_config('request.jwt.claim.sub', '', true);
+insert into auth.users (id, email) values
+  ('00000000-0000-0000-0000-0000000000c1', 'qrbuyer@test'),
+  ('00000000-0000-0000-0000-0000000000c2', 'qrbuyer2@test');
+update public.profiles set exam_id = 'beed' where email in ('qrbuyer@test', 'qrbuyer2@test');
+
+select pg_temp.act_as(null);
+select pg_temp.check((select count(*) = 0 from public.payment_qr_codes), 'visitors cannot see QR codes (none yet)');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c1');
+select pg_temp.must_fail($$insert into public.payment_qr_codes (wallet, account_name, image_base64, mime) values ('gcash', 'Me', 'eA==', 'image/png')$$, 'members cannot upload QR codes');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000a');
+insert into public.payment_qr_codes (wallet, account_name, image_base64, mime) values ('gcash', 'Shop GCash', 'iVBORw0KGgo=', 'image/png');
+insert into public.payment_qr_codes (wallet, account_name, image_base64, mime, is_active) values ('maya', 'Shop Maya', 'iVBORw0KGgo=', 'image/png', false);
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as(null);
+select pg_temp.check((select count(*) = 0 from public.payment_qr_codes), 'visitors cannot see QR codes');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c1');
+select pg_temp.check((select array_agg(wallet) = '{gcash}' from public.payment_qr_codes), 'members see only active QR codes');
+select pg_temp.check((select status = 'pending' and total = 49900 from public.start_purchase('beed-full')), 'manual: pending payment priced on the server');
+select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'maya', '1234567890123')$$, 'cannot pay with a wallet whose QR is off');
+select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'gcash', '12-3')$$, 'reference number must look real');
+select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'gcash', ' 1234 5678 90123 ', 'Juan D.');
+select pg_temp.check((select provider = 'manual' and status = 'pending' and wallet = 'gcash' and method = 'gcash' and reference_no = '1234567890123'
+  and payer_name = 'Juan D.' and submitted_at is not null from public.payments where user_id = auth.uid()), 'manual: submission recorded, reference normalized');
+select pg_temp.check(not public.has_area_access('gened'), 'manual: submitting alone does not unlock anything');
+select pg_temp.must_fail($$select public.approve_manual_payment((select id from public.payments where user_id = auth.uid()))$$, 'members cannot approve their own payment');
+update public.payments set status = 'paid' where user_id = auth.uid();
+select pg_temp.check((select status = 'pending' from public.payments where user_id = auth.uid()), 'members cannot mark a manual payment paid');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c2');
+select * from public.start_purchase('beed-full');
+select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'gcash', '1234567890123')$$, 'the same reference number cannot be used twice');
+select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = '00000000-0000-0000-0000-0000000000c1'), 'gcash', '9999999999999')$$, 'cannot submit for someone else''s payment');
+select pg_temp.check((select count(*) = 0 from public.payments where user_id = '00000000-0000-0000-0000-0000000000c1'), 'cannot see someone else''s payment');
+select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'gcash', '5555555555555');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000a');
+select pg_temp.must_fail($$select public.reject_manual_payment((select id from public.payments where reference_no = '5555555555555'), ' ')$$, 'reject needs a reason');
+select public.reject_manual_payment((select id from public.payments where reference_no = '5555555555555'), 'No payment with this reference number.');
+select public.approve_manual_payment((select id from public.payments where reference_no = '1234567890123'));
+select pg_temp.must_fail($$select public.approve_manual_payment((select id from public.payments where reference_no = '1234567890123'))$$, 'cannot approve twice');
+select pg_temp.must_fail($$select public.approve_manual_payment((select id from public.payments where reference_no = '5555555555555'))$$, 'cannot approve a rejected payment');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.check((select status = 'paid' and receipt_no is not null and reviewed_by = '00000000-0000-0000-0000-00000000000a'
+  from public.payments where reference_no = '1234567890123'), 'approve marks the payment paid with a receipt');
+select pg_temp.check((select count(*) = 1 from public.entitlements where user_id = '00000000-0000-0000-0000-0000000000c1' and source = 'payment'), 'approve grants exactly one entitlement');
+select pg_temp.check((select status = 'failed' and reject_reason like 'No payment%' from public.payments where reference_no = '5555555555555'), 'reject records the reason');
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c1');
+select pg_temp.check(public.has_area_access('gened'), 'approved buyer gets access');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c2');
+select pg_temp.check(not public.has_area_access('gened'), 'rejected buyer gets no access');
+select * from public.start_purchase('beed-full');
+select public.submit_manual_payment((select id from public.payments where user_id = auth.uid() and status = 'pending'), 'gcash', '5555555555555');
+select pg_temp.check((select count(*) = 1 from public.payments where user_id = auth.uid() and status = 'pending' and submitted_at is not null),
+  'a rejected reference number can be submitted again');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+
 rollback;
 \o
 \echo 'All RLS tests passed.'

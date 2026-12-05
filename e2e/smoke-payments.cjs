@@ -58,7 +58,7 @@ const FREE = `FREE${stamp % 100000}`;
   const browser = await chromium.launch();
   const errors = [];
   const watch = (page) => {
-    page.on("console", (m) => m.type() === "error" && !/status of 40[13]/.test(m.text()) && errors.push(m.text()));
+    page.on("console", (m) => m.type() === "error" && !/status of 40[13]/.test(m.text()) && errors.push(`${page.url()}: ${m.text().slice(0, 60)}`));
     page.on("pageerror", (e) => errors.push(e.message));
     return page;
   };

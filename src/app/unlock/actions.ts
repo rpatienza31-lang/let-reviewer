@@ -7,6 +7,8 @@ import { siteUrl } from "@/lib/site-url";
 import { accessUntil, peso } from "@/lib/payments/format";
 import { createCheckoutSession, PaymentProviderError } from "@/lib/payments/paymongo";
 import { emailReceipt } from "@/lib/payments/receipt-data";
+import { alertAdminsOfManualPayment } from "@/lib/payments/alerts";
+import { isValidReference, isWallet, normalizeReference } from "@/lib/payments/manual";
 
 export type QuoteState = { code?: string; total?: number; discount?: number; error?: string } | null;
 export type BuyState = { error?: string } | null;
@@ -24,8 +26,8 @@ export async function quotePromo(_prev: QuoteState, form: FormData): Promise<Quo
   return { code: data.promo_code, total: data.total, discount: data.discount };
 }
 
-/** Start buying: record the pending payment (priced in the database), open PayMongo, redirect there. */
-export async function startCheckout(_prev: BuyState, form: FormData): Promise<BuyState> {
+/** Record a pending payment, priced in the database. A 100% promo unlocks at once (and redirects). */
+async function beginPurchase(form: FormData) {
   const plan = clean(form.get("plan"));
   const major = clean(form.get("major")) || null;
   const promo = clean(form.get("promo")) || null;
@@ -36,20 +38,54 @@ export async function startCheckout(_prev: BuyState, form: FormData): Promise<Bu
   const { data: started, error } = await supabase
     .rpc("start_purchase", { p_plan_id: plan, p_major: major, p_promo_code: promo })
     .single<{ payment_id: string; total: number; status: "pending" | "granted" }>();
-  if (error || !started) return { error: friendly(error?.message) };
+  if (error || !started) return { error: friendly(error?.message) } as const;
 
   const base = await siteUrl();
   if (started.status === "granted") {
     after(() => emailReceipt(started.payment_id, base));
     redirect(`/unlock/success?payment=${started.payment_id}`);
   }
+  return { supabase, uid: claims.claims.sub, plan, major, started, base } as const;
+}
+
+/** Pay by scanning our GCash / Maya QR code: record the payment, then show the QR page. */
+export async function startQrPayment(_prev: BuyState, form: FormData): Promise<BuyState> {
+  const begun = await beginPurchase(form);
+  if ("error" in begun) return { error: begun.error };
+  redirect(`/unlock/pay?payment=${begun.started.payment_id}`);
+}
+
+export type SubmitState = { error?: string } | null;
+
+/** The buyer paid our QR code and sends the wallet's reference number for us to check. */
+export async function submitQrPayment(_prev: SubmitState, form: FormData): Promise<SubmitState> {
+  const paymentId = clean(form.get("payment"));
+  const wallet = clean(form.get("wallet"));
+  const reference = normalizeReference(typeof form.get("reference") === "string" ? (form.get("reference") as string).slice(0, 60) : "");
+  const payer = typeof form.get("payer") === "string" ? (form.get("payer") as string).trim().slice(0, 80) : "";
+  if (!/^[0-9a-f-]{36}$/i.test(paymentId)) return { error: "Payment not found." };
+  if (!isWallet(wallet)) return { error: "Choose GCash or Maya." };
+  if (!isValidReference(reference)) return { error: "Enter the reference number exactly as shown on your receipt." };
+  const supabase = await createClient();
+  const { error } = await supabase.rpc("submit_manual_payment", { p_payment_id: paymentId, p_wallet: wallet, p_reference: reference, p_payer_name: payer || null });
+  if (error) return { error: friendly(error.message) };
+  const base = await siteUrl();
+  after(() => alertAdminsOfManualPayment(paymentId, base));
+  redirect(`/unlock/success?payment=${paymentId}`);
+}
+
+/** Start buying: record the pending payment (priced in the database), open PayMongo, redirect there. */
+export async function startCheckout(_prev: BuyState, form: FormData): Promise<BuyState> {
+  const begun = await beginPurchase(form);
+  if ("error" in begun) return { error: begun.error };
+  const { supabase, uid, plan, major, started, base } = begun;
 
   const [{ data: planRow }, { data: majorRow }, { data: end }] = await Promise.all([
     supabase.from("plans").select("name").eq("id", plan).single<{ name: string }>(),
     major ? supabase.from("majors").select("name").eq("id", major).single<{ name: string }>() : Promise.resolve({ data: null }),
     supabase.rpc("plan_access_end", { p_plan_id: plan }),
   ]);
-  const { data: profile } = await supabase.from("profiles").select("email, major_id, majors(name)").eq("id", claims.claims.sub).single<{ email: string | null; majors: { name: string } | null }>();
+  const { data: profile } = await supabase.from("profiles").select("email, major_id, majors(name)").eq("id", uid).single<{ email: string | null; majors: { name: string } | null }>();
   const majorName = majorRow?.name ?? (plan === "bsed-full" ? profile?.majors?.name : undefined);
 
   let checkoutUrl: string;
@@ -72,14 +108,25 @@ export async function startCheckout(_prev: BuyState, form: FormData): Promise<Bu
   redirect(checkoutUrl);
 }
 
-export type PaymentStatus = { status: "pending" | "paid" | "failed" | "refunded" | "missing"; amount?: string };
+export type PaymentStatus = {
+  status: "pending" | "paid" | "failed" | "refunded" | "missing";
+  amount?: string;
+  /** Manual QR payment that is waiting for us to check it. */
+  manual?: boolean;
+  rejectReason?: string | null;
+};
 
-/** For the success page: has the webhook confirmed this payment yet? (Own payments only, via RLS.) */
+/** For the success page: has the payment been confirmed yet? (Own payments only, via RLS.) */
 export async function getPaymentStatus(paymentId: string): Promise<PaymentStatus> {
   if (!/^[0-9a-f-]{36}$/i.test(paymentId)) return { status: "missing" };
   const supabase = await createClient();
-  const { data } = await supabase.from("payments").select("status, amount_centavos").eq("id", paymentId).maybeSingle<{ status: PaymentStatus["status"]; amount_centavos: number }>();
-  return data ? { status: data.status, amount: peso(data.amount_centavos) } : { status: "missing" };
+  const { data } = await supabase
+    .from("payments")
+    .select("status, amount_centavos, provider, submitted_at, reject_reason")
+    .eq("id", paymentId)
+    .maybeSingle<{ status: PaymentStatus["status"]; amount_centavos: number; provider: string; submitted_at: string | null; reject_reason: string | null }>();
+  if (!data) return { status: "missing" };
+  return { status: data.status, amount: peso(data.amount_centavos), manual: data.provider === "manual", rejectReason: data.reject_reason };
 }
 
 /** Database messages written for members pass through; anything else gets a generic line. */

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { computeSignature, parseEvent, parseSignatureHeader, verifySignature } from "./webhook";
 import { deviceLabel, peso } from "./format";
+import { isValidReference, normalizeReference, sniffImage } from "./manual";
 
 const SECRET = "whsk_test_secret";
 const body = JSON.stringify({ data: { id: "evt_1", attributes: { type: "checkout_session.payment.paid", livemode: false, data: {} } } });
@@ -99,5 +100,24 @@ describe("receipt", () => {
     expect(mail.subject).toContain("LR-2026-000001");
     expect(mail.html).toContain("&lt;b&gt;x&lt;/b&gt;");
     expect(mail.text).toContain("not an official receipt");
+  });
+});
+
+describe("manual QR payments", () => {
+  it("normalizes reference numbers like the database", () => {
+    expect(normalizeReference(" 1234 5678-90123 ")).toBe("1234567890123");
+    expect(normalizeReference("ab12 cd34")).toBe("AB12CD34");
+  });
+  it("accepts only realistic reference numbers", () => {
+    expect(isValidReference("1234567890123")).toBe(true);
+    expect(isValidReference("123")).toBe(false);
+    expect(isValidReference("")).toBe(false);
+    expect(isValidReference("X".repeat(31))).toBe(false);
+  });
+  it("recognizes PNG, JPEG and WebP by their bytes", () => {
+    expect(sniffImage(new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))).toBe("image/png");
+    expect(sniffImage(new Uint8Array([0xff, 0xd8, 0xff, 0xe0]))).toBe("image/jpeg");
+    expect(sniffImage(new TextEncoder().encode("RIFF1234WEBPVP8 "))).toBe("image/webp");
+    expect(sniffImage(new TextEncoder().encode("<svg onload=alert(1)>"))).toBe(null);
   });
 });
