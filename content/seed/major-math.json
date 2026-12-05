@@ -1,26 +1,2131 @@
 {
-"area":"major-math",
-"lessons":[
-{"id":"L-ma1","t":"Formulas you must memorize","pts":[
-"Sum of interior angles of a polygon with n sides: n minus 2, times 180 degrees.",
-"Distance between two points: the square root of x2 minus x1 squared, plus y2 minus y1 squared.",
-"Slope of a line in the form A x plus B y equals C: negative A over B.",
-"The nth term of an arithmetic sequence: a1 plus n minus 1, times d.",
-"Permutations of n different objects: n factorial.",
-"Exam tip: Write the formula first, then plug in. Most mistakes come from rushing the substitution."
-]}
-],
-"cards":[["Interior angle sum","(n − 2) × 180°"],["d/dx of xⁿ","n·xⁿ⁻¹"],["Arithmetic nth term","a₁ + (n − 1)d"],["sin 30°","1/2"],["Area of a circle","πr²"]],
-"items":[
-{"id":"ma001","t":"Calculus","q":"What is the derivative of x³?","c":["x²","3x²","3x","x⁴/4"],"a":1,"r":"Power rule: d/dx of xⁿ = n·xⁿ⁻¹, so x³ becomes 3x².","w":["The coefficient 3 is missing.",null,"The exponent should drop by one, to 2, not to 1.","x⁴/4 is the integral, not the derivative."],"tip":"Bring the exponent down, then subtract one."},
-{"id":"ma002","t":"Geometry","q":"What is the sum of the interior angles of a hexagon?","c":["540°","720°","900°","1080°"],"a":1,"r":"(n − 2) × 180° = (6 − 2) × 180° = 720°.","w":["540° is for a pentagon.",null,"900° is for a heptagon.","1080° is for an octagon."],"tip":"(n − 2) × 180°"},
-{"id":"ma003","t":"Algebra","q":"Solve x² − 5x + 6 = 0.","c":["x = 2 or x = 3","x = −2 or x = −3","x = 1 or x = 6","x = −1 or x = 6"],"a":0,"r":"Factor: (x − 2)(x − 3) = 0, so x = 2 or 3.","w":[null,"These signs are wrong; (−2)² − 5(−2) + 6 = 20, not 0.","1 and 6 multiply to 6 but add to 7, not 5.","These give x² − 5x − 6, not +6."],"tip":"Find two numbers that multiply to c and add to −b."},
-{"id":"ma004","t":"Logarithms","q":"log₂ 32 = ?","c":["4","5","6","16"],"a":1,"r":"2⁵ = 32, so log₂ 32 = 5.","w":["2⁴ = 16, not 32.",null,"2⁶ = 64.","16 is 32 ÷ 2, not the logarithm."],"tip":"A log asks: what power?"},
-{"id":"ma005","t":"Sequences","q":"What is the 20th term of the arithmetic sequence 4, 9, 14, …?","c":["99","100","104","95"],"a":0,"r":"a₁ = 4, d = 5. a₂₀ = 4 + 19(5) = 99.","w":[null,"100 is not in this sequence at all; every term ends in 4 or 9.","104 comes from using n instead of (n − 1): 4 + 20(5). It is the 21st term.","95 is not in this sequence either; every term ends in 4 or 9."],"tip":"Use (n − 1), not n."},
-{"id":"ma006","t":"Analytic geometry","q":"What is the distance between (1, 2) and (4, 6)?","c":["5","7","25","√7"],"a":0,"r":"√[(4 − 1)² + (6 − 2)²] = √(9 + 16) = √25 = 5.","w":[null,"7 is 3 + 4; the differences must be squared first.","25 is the distance squared; take the square root.","√7 comes from adding 3 + 4 under the root."],"tip":"A 3-4-5 triangle hides in many distance problems."},
-{"id":"ma007","t":"Analytic geometry","q":"What is the slope of the line 2x + 3y = 6?","c":["2/3","−2/3","3/2","−3/2"],"a":1,"r":"Solve for y: y = −(2/3)x + 2. The slope is −2/3.","w":["The sign is wrong; moving 2x across makes it negative.",null,"This is the reciprocal, with the wrong sign too.","This is the negative reciprocal, the slope of a perpendicular line."],"tip":"For Ax + By = C, slope = −A/B."},
-{"id":"ma008","t":"Counting","q":"In how many ways can the letters of MATH be arranged?","c":["12","16","24","4"],"a":2,"r":"Four different letters: 4! = 4 × 3 × 2 × 1 = 24.","w":["12 is 4 × 3, which stops too early.","16 is 4 × 4, which allows repeats.",null,"4 counts the letters, not the arrangements."],"tip":"All different objects in a row = n!"},
-{"id":"ma009","t":"Trigonometry","q":"sin 30° = ?","c":["1/2","√3/2","1","√2/2"],"a":0,"r":"In a 30-60-90 triangle, the side opposite 30° is half the hypotenuse, so sin 30° = 1/2.","w":[null,"√3/2 is sin 60° or cos 30°.","1 is sin 90°.","√2/2 is sin 45°."],"tip":"sin 30, 45, 60 = 1/2, √2/2, √3/2."},
-{"id":"ma010","t":"Geometry","q":"What is the area of a circle with radius 7 cm? (Use π = 22/7.)","c":["44 cm²","154 cm²","144 cm²","49 cm²"],"a":1,"r":"A = πr² = (22/7)(49) = 154 cm².","w":["44 cm is the circumference, 2πr.",null,"144 has no basis in the formula.","49 is r² without π."],"tip":"Area uses r²; circumference uses 2r."}
-]
+ "area": "major-math",
+ "lessons": [
+  {
+   "id": "L-ma1",
+   "t": "Formulas you must memorize",
+   "pts": [
+    "Sum of interior angles of a polygon with n sides: n minus 2, times 180 degrees.",
+    "Distance between two points: the square root of x2 minus x1 squared, plus y2 minus y1 squared.",
+    "Slope of a line in the form A x plus B y equals C: negative A over B.",
+    "The nth term of an arithmetic sequence: a1 plus n minus 1, times d.",
+    "Permutations of n different objects: n factorial.",
+    "Exam tip: Write the formula first, then plug in. Most mistakes come from rushing the substitution."
+   ]
+  }
+ ],
+ "cards": [
+  [
+   "Interior angle sum",
+   "(n − 2) × 180°"
+  ],
+  [
+   "d/dx of xⁿ",
+   "n·xⁿ⁻¹"
+  ],
+  [
+   "Arithmetic nth term",
+   "a₁ + (n − 1)d"
+  ],
+  [
+   "sin 30°",
+   "1/2"
+  ],
+  [
+   "Area of a circle",
+   "πr²"
+  ]
+ ],
+ "items": [
+  {
+   "id": "ma001",
+   "t": "Calculus",
+   "q": "What is the derivative of x³?",
+   "c": [
+    "x²",
+    "3x²",
+    "3x",
+    "x⁴/4"
+   ],
+   "a": 1,
+   "r": "Power rule: d/dx of xⁿ = n·xⁿ⁻¹, so x³ becomes 3x².",
+   "w": [
+    "The coefficient 3 is missing.",
+    null,
+    "The exponent should drop by one, to 2, not to 1.",
+    "x⁴/4 is the integral, not the derivative."
+   ],
+   "tip": "Bring the exponent down, then subtract one."
+  },
+  {
+   "id": "ma002",
+   "t": "Geometry",
+   "q": "What is the sum of the interior angles of a hexagon?",
+   "c": [
+    "540°",
+    "720°",
+    "900°",
+    "1080°"
+   ],
+   "a": 1,
+   "r": "(n − 2) × 180° = (6 − 2) × 180° = 720°.",
+   "w": [
+    "540° is for a pentagon.",
+    null,
+    "900° is for a heptagon.",
+    "1080° is for an octagon."
+   ],
+   "tip": "(n − 2) × 180°"
+  },
+  {
+   "id": "ma003",
+   "t": "Algebra",
+   "q": "Solve x² − 5x + 6 = 0.",
+   "c": [
+    "x = 2 or x = 3",
+    "x = −2 or x = −3",
+    "x = 1 or x = 6",
+    "x = −1 or x = 6"
+   ],
+   "a": 0,
+   "r": "Factor: (x − 2)(x − 3) = 0, so x = 2 or 3.",
+   "w": [
+    null,
+    "These signs are wrong; (−2)² − 5(−2) + 6 = 20, not 0.",
+    "1 and 6 multiply to 6 but add to 7, not 5.",
+    "These give x² − 5x − 6, not +6."
+   ],
+   "tip": "Find two numbers that multiply to c and add to −b."
+  },
+  {
+   "id": "ma004",
+   "t": "Logarithms",
+   "q": "log₂ 32 = ?",
+   "c": [
+    "4",
+    "5",
+    "6",
+    "16"
+   ],
+   "a": 1,
+   "r": "2⁵ = 32, so log₂ 32 = 5.",
+   "w": [
+    "2⁴ = 16, not 32.",
+    null,
+    "2⁶ = 64.",
+    "16 is 32 ÷ 2, not the logarithm."
+   ],
+   "tip": "A log asks: what power?"
+  },
+  {
+   "id": "ma005",
+   "t": "Sequences",
+   "q": "What is the 20th term of the arithmetic sequence 4, 9, 14, …?",
+   "c": [
+    "99",
+    "100",
+    "104",
+    "95"
+   ],
+   "a": 0,
+   "r": "a₁ = 4, d = 5. a₂₀ = 4 + 19(5) = 99.",
+   "w": [
+    null,
+    "100 is not in this sequence at all; every term ends in 4 or 9.",
+    "104 comes from using n instead of (n − 1): 4 + 20(5). It is the 21st term.",
+    "95 is not in this sequence either; every term ends in 4 or 9."
+   ],
+   "tip": "Use (n − 1), not n."
+  },
+  {
+   "id": "ma006",
+   "t": "Analytic geometry",
+   "q": "What is the distance between (1, 2) and (4, 6)?",
+   "c": [
+    "5",
+    "7",
+    "25",
+    "√7"
+   ],
+   "a": 0,
+   "r": "√[(4 − 1)² + (6 − 2)²] = √(9 + 16) = √25 = 5.",
+   "w": [
+    null,
+    "7 is 3 + 4; the differences must be squared first.",
+    "25 is the distance squared; take the square root.",
+    "√7 comes from adding 3 + 4 under the root."
+   ],
+   "tip": "A 3-4-5 triangle hides in many distance problems."
+  },
+  {
+   "id": "ma007",
+   "t": "Analytic geometry",
+   "q": "What is the slope of the line 2x + 3y = 6?",
+   "c": [
+    "2/3",
+    "−2/3",
+    "3/2",
+    "−3/2"
+   ],
+   "a": 1,
+   "r": "Solve for y: y = −(2/3)x + 2. The slope is −2/3.",
+   "w": [
+    "The sign is wrong; moving 2x across makes it negative.",
+    null,
+    "This is the reciprocal, with the wrong sign too.",
+    "This is the negative reciprocal, the slope of a perpendicular line."
+   ],
+   "tip": "For Ax + By = C, slope = −A/B."
+  },
+  {
+   "id": "ma008",
+   "t": "Counting",
+   "q": "In how many ways can the letters of MATH be arranged?",
+   "c": [
+    "12",
+    "16",
+    "24",
+    "4"
+   ],
+   "a": 2,
+   "r": "Four different letters: 4! = 4 × 3 × 2 × 1 = 24.",
+   "w": [
+    "12 is 4 × 3, which stops too early.",
+    "16 is 4 × 4, which allows repeats.",
+    null,
+    "4 counts the letters, not the arrangements."
+   ],
+   "tip": "All different objects in a row = n!"
+  },
+  {
+   "id": "ma009",
+   "t": "Trigonometry",
+   "q": "sin 30° = ?",
+   "c": [
+    "1/2",
+    "√3/2",
+    "1",
+    "√2/2"
+   ],
+   "a": 0,
+   "r": "In a 30-60-90 triangle, the side opposite 30° is half the hypotenuse, so sin 30° = 1/2.",
+   "w": [
+    null,
+    "√3/2 is sin 60° or cos 30°.",
+    "1 is sin 90°.",
+    "√2/2 is sin 45°."
+   ],
+   "tip": "sin 30, 45, 60 = 1/2, √2/2, √3/2."
+  },
+  {
+   "id": "ma010",
+   "t": "Geometry",
+   "q": "What is the area of a circle with radius 7 cm? (Use π = 22/7.)",
+   "c": [
+    "44 cm²",
+    "154 cm²",
+    "144 cm²",
+    "49 cm²"
+   ],
+   "a": 1,
+   "r": "A = πr² = (22/7)(49) = 154 cm².",
+   "w": [
+    "44 cm is the circumference, 2πr.",
+    null,
+    "144 has no basis in the formula.",
+    "49 is r² without π."
+   ],
+   "tip": "Area uses r²; circumference uses 2r."
+  },
+  {
+   "id": "ma011",
+   "t": "Number theory",
+   "d": "easy",
+   "q": "What is the greatest common factor (GCF) of 48 and 72?",
+   "c": [
+    "144",
+    "12",
+    "8",
+    "24"
+   ],
+   "a": 3,
+   "r": "48 = 2⁴·3 and 72 = 2³·3². Take the lowest powers: 2³·3 = 24.",
+   "w": [
+    "144 is the LCM, not the GCF.",
+    "12 is a common factor but not the greatest.",
+    "8 is a common factor but not the greatest.",
+    null
+   ],
+   "tip": "GCF = lowest powers of shared primes; LCM = highest powers of all primes."
+  },
+  {
+   "id": "ma012",
+   "t": "Number theory",
+   "d": "easy",
+   "q": "What is the least common multiple (LCM) of 6, 8 and 12?",
+   "c": [
+    "96",
+    "48",
+    "24",
+    "12"
+   ],
+   "a": 2,
+   "r": "6 = 2·3, 8 = 2³, 12 = 2²·3. LCM = 2³·3 = 24.",
+   "w": [
+    "96 is a common multiple but not the least.",
+    "48 is a common multiple but not the least.",
+    null,
+    "12 is not a multiple of 8."
+   ],
+   "tip": "LCM: take the highest power of each prime."
+  },
+  {
+   "id": "ma013",
+   "t": "Number theory",
+   "d": "average",
+   "q": "Which number is divisible by 9?",
+   "c": [
+    "8 135",
+    "5 214",
+    "7 102",
+    "4 356"
+   ],
+   "a": 3,
+   "r": "4+3+5+6 = 18, which is divisible by 9, so 4 356 is divisible by 9.",
+   "w": [
+    "8+1+3+5 = 17, not divisible by 9.",
+    "5+2+1+4 = 12, not divisible by 9.",
+    "7+1+0+2 = 10, not divisible by 9.",
+    null
+   ],
+   "tip": "Divisible by 9 if the digit sum is divisible by 9 (by 3 if the sum is divisible by 3)."
+  },
+  {
+   "id": "ma014",
+   "t": "Number theory",
+   "d": "average",
+   "q": "How many prime numbers are there between 1 and 30?",
+   "c": [
+    "11",
+    "9",
+    "10",
+    "8"
+   ],
+   "a": 2,
+   "r": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29: ten primes.",
+   "w": [
+    "1 is not prime, so it should not be counted.",
+    "One prime is missing from the count; remember 2 is prime.",
+    null,
+    "Two primes are missing from the count."
+   ],
+   "tip": "Primes to 30: 2 3 5 7 11 13 17 19 23 29 (1 is NOT prime)."
+  },
+  {
+   "id": "ma015",
+   "t": "Number theory",
+   "d": "average",
+   "q": "What is the remainder when 2¹⁰ is divided by 7?",
+   "c": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "a": 3,
+   "r": "2³ = 8 ≡ 1 (mod 7). 2¹⁰ = (2³)³·2 ≡ 1·2 = 2 (mod 7).",
+   "w": [
+    "3 is not in the cycle of powers of 2 mod 7 (2, 4, 1).",
+    "That would be 2⁹, since 2⁹ = (2³)³ ≡ 1.",
+    "4 is the remainder of 2² or 2⁸, not 2¹⁰.",
+    null
+   ],
+   "tip": "Look for the repeating cycle of remainders: 2, 4, 1, 2, 4, 1…"
+  },
+  {
+   "id": "ma016",
+   "t": "Business math",
+   "d": "easy",
+   "q": "A ₱1 200 bag is sold at 25% off. What is the sale price?",
+   "c": [
+    "₱950",
+    "₱300",
+    "₱900",
+    "₱1 175"
+   ],
+   "a": 2,
+   "r": "Discount = 0.25 × 1 200 = 300. Sale price = 1 200 − 300 = ₱900.",
+   "w": [
+    "This uses a wrong discount amount.",
+    "₱300 is the discount, not the sale price.",
+    null,
+    "This subtracts 25 pesos instead of 25%."
+   ],
+   "tip": "Sale price = original × (1 − rate)."
+  },
+  {
+   "id": "ma017",
+   "t": "Business math",
+   "d": "average",
+   "q": "Find the simple interest on ₱20 000 at 6% per year for 3 years.",
+   "c": [
+    "₱23 600",
+    "₱1 200",
+    "₱6 000",
+    "₱3 600"
+   ],
+   "a": 3,
+   "r": "I = Prt = 20 000 × 0.06 × 3 = ₱3 600.",
+   "w": [
+    "₱23 600 is the maturity value (P + I), not the interest.",
+    "₱1 200 is interest for one year only.",
+    "This uses 10% per year.",
+    null
+   ],
+   "tip": "Simple interest I = Prt; maturity value F = P + I."
+  },
+  {
+   "id": "ma018",
+   "t": "Business math",
+   "d": "difficult",
+   "q": "₱10 000 is invested at 10% interest compounded annually. How much is it after 2 years?",
+   "c": [
+    "₱12 100",
+    "₱12 000",
+    "₱11 000",
+    "₱12 210"
+   ],
+   "a": 0,
+   "r": "F = P(1 + r)ⁿ = 10 000 × 1.1² = 10 000 × 1.21 = ₱12 100.",
+   "w": [
+    null,
+    "₱12 000 is simple interest for 2 years.",
+    "₱11 000 is the amount after 1 year.",
+    "₱12 210 adds an extra 10% of 100 that does not belong."
+   ],
+   "tip": "Compound: F = P(1 + r)ⁿ."
+  },
+  {
+   "id": "ma019",
+   "t": "Business math",
+   "d": "average",
+   "q": "A store buys an item for ₱400 and sells it for ₱500. What is the markup based on cost?",
+   "c": [
+    "80%",
+    "20%",
+    "100%",
+    "25%"
+   ],
+   "a": 3,
+   "r": "Markup = 100. Based on cost: 100 ÷ 400 = 25%.",
+   "w": [
+    "80% is the cost as a percent of the selling price.",
+    "20% is the markup based on the selling price (100 ÷ 500).",
+    "100% would mean selling at ₱800.",
+    null
+   ],
+   "tip": "Markup on cost = markup ÷ cost; on selling price = markup ÷ selling price."
+  },
+  {
+   "id": "ma020",
+   "t": "Ratio and proportion",
+   "d": "average",
+   "q": "If 3 workers can paint a house in 12 days, how many days will 4 workers take at the same rate?",
+   "c": [
+    "10",
+    "16",
+    "9",
+    "8"
+   ],
+   "a": 2,
+   "r": "The work is 3 × 12 = 36 worker-days. With 4 workers: 36 ÷ 4 = 9 days.",
+   "w": [
+    "10 does not match 36 worker-days.",
+    "16 treats it as direct variation; more workers should take fewer days.",
+    null,
+    "8 would need 4.5 workers."
+   ],
+   "tip": "More workers, fewer days = inverse variation: w₁d₁ = w₂d₂."
+  },
+  {
+   "id": "ma021",
+   "t": "Ratio and proportion",
+   "d": "easy",
+   "q": "Divide ₱3 000 in the ratio 2 : 3. What is the larger share?",
+   "c": [
+    "₱1 800",
+    "₱1 200",
+    "₱2 000",
+    "₱1 500"
+   ],
+   "a": 0,
+   "r": "Total parts = 5. One part = 600. Larger share = 3 × 600 = ₱1 800.",
+   "w": [
+    null,
+    "₱1 200 is the smaller share.",
+    "₱2 000 does not fit the 2 : 3 ratio.",
+    "₱1 500 is an equal split."
+   ],
+   "tip": "Share = total × (its parts ÷ total parts)."
+  },
+  {
+   "id": "ma022",
+   "t": "Algebra",
+   "d": "easy",
+   "q": "Simplify: 3(x − 4) − 2(x + 1).",
+   "c": [
+    "5x − 14",
+    "x − 10",
+    "x − 14",
+    "x + 14"
+   ],
+   "a": 2,
+   "r": "3x − 12 − 2x − 2 = x − 14.",
+   "w": [
+    "This adds 3x and 2x instead of subtracting.",
+    "This forgets to distribute the −2 to the +1.",
+    null,
+    "The constant terms have the wrong sign."
+   ],
+   "tip": "Distribute the negative sign to every term in the parentheses."
+  },
+  {
+   "id": "ma023",
+   "t": "Algebra",
+   "d": "average",
+   "q": "Solve for x: 2x + 5 = 3x − 7.",
+   "c": [
+    "−12",
+    "12",
+    "2",
+    "−2"
+   ],
+   "a": 1,
+   "r": "5 + 7 = 3x − 2x, so x = 12.",
+   "w": [
+    "The sign is flipped.",
+    null,
+    "This mixes up the constants.",
+    "This mixes up the constants and the sign."
+   ],
+   "tip": "Move x-terms to one side and constants to the other, changing signs."
+  },
+  {
+   "id": "ma024",
+   "t": "Algebra",
+   "d": "average",
+   "q": "Factor completely: x² − 49.",
+   "c": [
+    "(x − 49)(x + 1)",
+    "(x − 7)²",
+    "(x + 7)²",
+    "(x + 7)(x − 7)"
+   ],
+   "a": 3,
+   "r": "x² − 49 is a difference of two squares: (x + 7)(x − 7).",
+   "w": [
+    "This expands to x² − 48x − 49.",
+    "(x − 7)² = x² − 14x + 49.",
+    "(x + 7)² = x² + 14x + 49.",
+    null
+   ],
+   "tip": "a² − b² = (a + b)(a − b)."
+  },
+  {
+   "id": "ma025",
+   "t": "Algebra",
+   "d": "average",
+   "q": "What is the value of the discriminant of 2x² − 4x + 5 = 0, and what does it tell you?",
+   "c": [
+    "−24; no real roots",
+    "24; two real roots",
+    "0; one real root",
+    "−24; two equal real roots"
+   ],
+   "a": 0,
+   "r": "b² − 4ac = 16 − 40 = −24. A negative discriminant means no real roots (two complex roots).",
+   "w": [
+    null,
+    "The sign is wrong: 16 − 40 is negative.",
+    "The discriminant is not zero.",
+    "A negative discriminant gives no real roots, not equal ones."
+   ],
+   "tip": "D > 0: 2 real; D = 0: 1 repeated; D < 0: no real (complex)."
+  },
+  {
+   "id": "ma026",
+   "t": "Algebra",
+   "d": "average",
+   "q": "The sum and product of the roots of x² − 7x + 10 = 0 are:",
+   "c": [
+    "Sum 10, product 7",
+    "Sum −7, product 10",
+    "Sum 7, product −10",
+    "Sum 7, product 10"
+   ],
+   "a": 3,
+   "r": "For x² + bx + c, sum = −b = 7 and product = c = 10 (roots 2 and 5).",
+   "w": [
+    "Sum and product are swapped.",
+    "The sum is −b, which is +7.",
+    "The product is +10.",
+    null
+   ],
+   "tip": "ax² + bx + c: sum = −b/a, product = c/a."
+  },
+  {
+   "id": "ma027",
+   "t": "Algebra",
+   "d": "average",
+   "q": "Solve the system: x + y = 10 and x − y = 4.",
+   "c": [
+    "x = 3, y = 7",
+    "x = 7, y = 3",
+    "x = 6, y = 4",
+    "x = 5, y = 5"
+   ],
+   "a": 1,
+   "r": "Adding: 2x = 14, so x = 7; then y = 3.",
+   "w": [
+    "These values give x − y = −4.",
+    null,
+    "These give x − y = 2.",
+    "These give x − y = 0."
+   ],
+   "tip": "Add or subtract the equations to eliminate one variable."
+  },
+  {
+   "id": "ma028",
+   "t": "Algebra",
+   "d": "average",
+   "q": "Simplify: (x³)² · x⁴.",
+   "c": [
+    "x²⁴",
+    "x⁹",
+    "x¹⁰",
+    "x¹²"
+   ],
+   "a": 2,
+   "r": "(x³)² = x⁶; x⁶ · x⁴ = x¹⁰.",
+   "w": [
+    "This multiplies all exponents.",
+    "This adds 3 + 2 + 4 instead of applying the power rule.",
+    null,
+    "This multiplies 3 × 4."
+   ],
+   "tip": "Power of a power: multiply exponents; same base product: add exponents."
+  },
+  {
+   "id": "ma029",
+   "t": "Algebra",
+   "d": "average",
+   "q": "What is the value of 8^(2/3)?",
+   "c": [
+    "4",
+    "16/3",
+    "2",
+    "64"
+   ],
+   "a": 0,
+   "r": "8^(2/3) = (∛8)² = 2² = 4.",
+   "w": [
+    null,
+    "Fractional exponents are not multiplication.",
+    "2 is only the cube root.",
+    "64 is 8², without the cube root."
+   ],
+   "tip": "a^(m/n) = (ⁿ√a)ᵐ."
+  },
+  {
+   "id": "ma030",
+   "t": "Algebra",
+   "d": "average",
+   "q": "Rationalize: 6 / √3.",
+   "c": [
+    "6√3",
+    "2√3",
+    "√3/6",
+    "3√2"
+   ],
+   "a": 1,
+   "r": "6/√3 × √3/√3 = 6√3/3 = 2√3.",
+   "w": [
+    "This forgets to divide by 3.",
+    null,
+    "This inverts the expression.",
+    "This mixes up the radicand."
+   ],
+   "tip": "Multiply top and bottom by the radical to clear it from the denominator."
+  },
+  {
+   "id": "ma031",
+   "t": "Algebra",
+   "d": "average",
+   "q": "Solve |2x − 3| = 7.",
+   "c": [
+    "x = −2 only",
+    "x = 5 only",
+    "x = 2 or x = −5",
+    "x = 5 or x = −2"
+   ],
+   "a": 3,
+   "r": "2x − 3 = 7 gives x = 5; 2x − 3 = −7 gives x = −2.",
+   "w": [
+    "This keeps only the negative case.",
+    "Absolute value equations usually have two cases.",
+    "The signs are swapped.",
+    null
+   ],
+   "tip": "|A| = k → A = k or A = −k."
+  },
+  {
+   "id": "ma032",
+   "t": "Algebra",
+   "d": "average",
+   "q": "Solve the inequality −3x + 2 > 11.",
+   "c": [
+    "x < 3",
+    "x > −3",
+    "x < −3",
+    "x > 3"
+   ],
+   "a": 2,
+   "r": "−3x > 9. Dividing by −3 flips the sign: x < −3.",
+   "w": [
+    "The value is −3, not 3.",
+    "The inequality sign must flip when dividing by a negative.",
+    null,
+    "Both the value and direction are wrong."
+   ],
+   "tip": "Dividing or multiplying by a negative flips the inequality."
+  },
+  {
+   "id": "ma033",
+   "t": "Functions",
+   "d": "average",
+   "q": "If f(x) = 2x² − 3x + 1, what is f(−2)?",
+   "c": [
+    "3",
+    "15",
+    "−1",
+    "13"
+   ],
+   "a": 1,
+   "r": "2(4) − 3(−2) + 1 = 8 + 6 + 1 = 15.",
+   "w": [
+    "This treats −3(−2) as −6.",
+    null,
+    "This squares −2 as −4.",
+    "This subtracts the final 1: 8 + 6 − 1 = 13."
+   ],
+   "tip": "Substitute carefully; (−2)² = 4 and −3(−2) = +6."
+  },
+  {
+   "id": "ma034",
+   "t": "Functions",
+   "d": "average",
+   "q": "If f(x) = x + 3 and g(x) = 2x, what is f(g(4))?",
+   "c": [
+    "10",
+    "14",
+    "11",
+    "8"
+   ],
+   "a": 2,
+   "r": "g(4) = 8; f(8) = 11.",
+   "w": [
+    "10 does not match either composition.",
+    "14 is g(f(4)) = 2(7).",
+    null,
+    "8 is only g(4)."
+   ],
+   "tip": "f(g(x)): do the inside function first."
+  },
+  {
+   "id": "ma035",
+   "t": "Functions",
+   "d": "average",
+   "q": "What is the inverse of f(x) = 3x − 6?",
+   "c": [
+    "f⁻¹(x) = 1/(3x − 6)",
+    "f⁻¹(x) = 3x + 6",
+    "f⁻¹(x) = (x − 6)/3",
+    "f⁻¹(x) = (x + 6)/3"
+   ],
+   "a": 3,
+   "r": "Swap x and y: x = 3y − 6, so y = (x + 6)/3.",
+   "w": [
+    "An inverse function is not a reciprocal.",
+    "This does not undo multiplying by 3.",
+    "The sign of 6 should change when undoing.",
+    null
+   ],
+   "tip": "To find the inverse, swap x and y, then solve for y."
+  },
+  {
+   "id": "ma036",
+   "t": "Functions",
+   "d": "average",
+   "q": "What is the domain of f(x) = √(x − 5)?",
+   "c": [
+    "x ≥ 5",
+    "x > 5",
+    "x ≤ 5",
+    "All real numbers"
+   ],
+   "a": 0,
+   "r": "The expression under the square root must be non-negative: x − 5 ≥ 0, so x ≥ 5.",
+   "w": [
+    null,
+    "x = 5 is allowed since √0 = 0.",
+    "This reverses the inequality.",
+    "Values below 5 give the square root of a negative."
+   ],
+   "tip": "Square root: inside ≥ 0. Fraction: denominator ≠ 0."
+  },
+  {
+   "id": "ma037",
+   "t": "Logarithms",
+   "d": "average",
+   "q": "Solve: log₃ x = 4.",
+   "c": [
+    "12",
+    "81",
+    "64",
+    "7"
+   ],
+   "a": 1,
+   "r": "log₃ x = 4 means x = 3⁴ = 81.",
+   "w": [
+    "12 is 3 × 4.",
+    null,
+    "64 is 4³.",
+    "7 is 3 + 4."
+   ],
+   "tip": "log_b x = y ⟺ bʸ = x."
+  },
+  {
+   "id": "ma038",
+   "t": "Logarithms",
+   "d": "average",
+   "q": "log 2 + log 50 = ?",
+   "c": [
+    "1",
+    "100",
+    "log 52",
+    "2"
+   ],
+   "a": 3,
+   "r": "log 2 + log 50 = log 100 = 2 (base 10).",
+   "w": [
+    "log 10 would be 1.",
+    "100 is the product, not its logarithm.",
+    "The product rule multiplies, it does not add the numbers.",
+    null
+   ],
+   "tip": "log a + log b = log(ab)."
+  },
+  {
+   "id": "ma039",
+   "t": "Sequences",
+   "d": "average",
+   "q": "What is the sum of the first 20 positive integers?",
+   "c": [
+    "190",
+    "200",
+    "210",
+    "420"
+   ],
+   "a": 2,
+   "r": "S = n(n + 1)/2 = 20 × 21 / 2 = 210.",
+   "w": [
+    "190 is the sum of 1 to 19.",
+    "200 is 20 × 10.",
+    null,
+    "420 forgets to divide by 2."
+   ],
+   "tip": "1 + 2 + … + n = n(n + 1)/2."
+  },
+  {
+   "id": "ma040",
+   "t": "Sequences",
+   "d": "average",
+   "q": "What is the 6th term of the geometric sequence 3, 6, 12, …?",
+   "c": [
+    "96",
+    "48",
+    "192",
+    "36"
+   ],
+   "a": 0,
+   "r": "aₙ = a₁rⁿ⁻¹ = 3 × 2⁵ = 96.",
+   "w": [
+    null,
+    "48 is the 5th term.",
+    "192 is the 7th term.",
+    "36 does not follow the doubling pattern."
+   ],
+   "tip": "Geometric nth term: aₙ = a₁ · rⁿ⁻¹."
+  },
+  {
+   "id": "ma041",
+   "t": "Geometry",
+   "d": "easy",
+   "q": "Two angles are supplementary. One measures 65°. What is the other?",
+   "c": [
+    "295°",
+    "25°",
+    "115°",
+    "65°"
+   ],
+   "a": 2,
+   "r": "Supplementary angles add up to 180°: 180 − 65 = 115°.",
+   "w": [
+    "295° uses 360°.",
+    "25° is the complement (adds to 90°).",
+    null,
+    "The angles are not necessarily equal."
+   ],
+   "tip": "Complementary = 90°; supplementary = 180°."
+  },
+  {
+   "id": "ma042",
+   "t": "Geometry",
+   "d": "average",
+   "q": "Each interior angle of a regular octagon measures:",
+   "c": [
+    "135°",
+    "120°",
+    "140°",
+    "108°"
+   ],
+   "a": 0,
+   "r": "Sum = (8 − 2) × 180 = 1 080°. Each = 1 080 ÷ 8 = 135°.",
+   "w": [
+    null,
+    "120° is the interior angle of a regular hexagon.",
+    "140° is the interior angle of a regular nonagon.",
+    "108° is the interior angle of a regular pentagon."
+   ],
+   "tip": "Each interior angle = (n − 2)180 / n; each exterior = 360 / n."
+  },
+  {
+   "id": "ma043",
+   "t": "Geometry",
+   "d": "average",
+   "q": "How many diagonals does a hexagon have?",
+   "c": [
+    "6",
+    "9",
+    "12",
+    "15"
+   ],
+   "a": 1,
+   "r": "Diagonals = n(n − 3)/2 = 6 × 3 / 2 = 9.",
+   "w": [
+    "6 is the number of sides.",
+    null,
+    "12 forgets to divide by 2.",
+    "15 is the number of segments joining any two vertices (6C2), including sides."
+   ],
+   "tip": "Diagonals of an n-gon = n(n − 3)/2."
+  },
+  {
+   "id": "ma044",
+   "t": "Geometry",
+   "d": "easy",
+   "q": "The legs of a right triangle are 9 cm and 12 cm. How long is the hypotenuse?",
+   "c": [
+    "108 cm",
+    "21 cm",
+    "13 cm",
+    "15 cm"
+   ],
+   "a": 3,
+   "r": "c = √(81 + 144) = √225 = 15 cm.",
+   "w": [
+    "108 multiplies the legs.",
+    "21 adds the legs.",
+    "13 is the hypotenuse of a 5-12 triangle.",
+    null
+   ],
+   "tip": "Pythagorean triples: 3-4-5 (×3 = 9-12-15), 5-12-13, 8-15-17."
+  },
+  {
+   "id": "ma045",
+   "t": "Geometry",
+   "d": "average",
+   "q": "In a 30°-60°-90° triangle, the side opposite 30° is 5. What is the hypotenuse?",
+   "c": [
+    "5√2",
+    "5√3",
+    "10",
+    "2.5"
+   ],
+   "a": 2,
+   "r": "The hypotenuse is twice the side opposite 30°: 10.",
+   "w": [
+    "5√2 belongs to a 45-45-90 triangle.",
+    "5√3 is the side opposite 60°.",
+    null,
+    "2.5 halves instead of doubling."
+   ],
+   "tip": "30-60-90 sides: x, x√3, 2x."
+  },
+  {
+   "id": "ma046",
+   "t": "Geometry",
+   "d": "average",
+   "q": "What is the area of a triangle with base 10 cm and height 7 cm?",
+   "c": [
+    "70 cm²",
+    "35 cm²",
+    "17 cm²",
+    "24 cm²"
+   ],
+   "a": 1,
+   "r": "A = ½bh = ½ × 10 × 7 = 35 cm².",
+   "w": [
+    "70 forgets the ½.",
+    null,
+    "17 adds base and height.",
+    "24 is not computed from the formula."
+   ],
+   "tip": "Triangle area = ½ × base × height."
+  },
+  {
+   "id": "ma047",
+   "t": "Geometry",
+   "d": "average",
+   "q": "A trapezoid has bases 8 m and 12 m and a height of 5 m. Its area is:",
+   "c": [
+    "50 m²",
+    "100 m²",
+    "60 m²",
+    "40 m²"
+   ],
+   "a": 0,
+   "r": "A = ½(b₁ + b₂)h = ½(20)(5) = 50 m².",
+   "w": [
+    null,
+    "100 forgets the ½.",
+    "60 uses only the longer base times height.",
+    "40 uses only the shorter base times height."
+   ],
+   "tip": "Trapezoid = average of the bases × height."
+  },
+  {
+   "id": "ma048",
+   "t": "Geometry",
+   "d": "average",
+   "q": "The circumference of a circle is 31.4 cm. What is its radius? (Use π = 3.14.)",
+   "c": [
+    "2.5 cm",
+    "10 cm",
+    "3.14 cm",
+    "5 cm"
+   ],
+   "a": 3,
+   "r": "C = 2πr, so r = 31.4 ÷ 6.28 = 5 cm.",
+   "w": [
+    "2.5 cm is half the radius.",
+    "10 cm is the diameter.",
+    "3.14 is π, not the radius.",
+    null
+   ],
+   "tip": "C = 2πr = πd."
+  },
+  {
+   "id": "ma049",
+   "t": "Solid geometry",
+   "d": "average",
+   "q": "Find the volume of a cylinder with radius 3 cm and height 10 cm. (Use π = 3.14.)",
+   "c": [
+    "188.4 cm³",
+    "94.2 cm³",
+    "282.6 cm³",
+    "847.8 cm³"
+   ],
+   "a": 2,
+   "r": "V = πr²h = 3.14 × 9 × 10 = 282.6 cm³.",
+   "w": [
+    "188.4 is the lateral area (2πrh).",
+    "94.2 uses r instead of r².",
+    null,
+    "This cubes the radius instead of squaring it."
+   ],
+   "tip": "Cylinder V = πr²h; cone V = ⅓πr²h."
+  },
+  {
+   "id": "ma050",
+   "t": "Solid geometry",
+   "d": "average",
+   "q": "What is the volume of a sphere with radius 3 cm? (Leave in terms of π.)",
+   "c": [
+    "27π cm³",
+    "12π cm³",
+    "108π cm³",
+    "36π cm³"
+   ],
+   "a": 3,
+   "r": "V = (4/3)πr³ = (4/3)π(27) = 36π cm³.",
+   "w": [
+    "27π drops the 4/3.",
+    "12π uses r² instead of r³.",
+    "108π forgets the ⅓.",
+    null
+   ],
+   "tip": "Sphere: V = (4/3)πr³, SA = 4πr²."
+  },
+  {
+   "id": "ma051",
+   "t": "Solid geometry",
+   "d": "average",
+   "q": "If each edge of a cube is doubled, its volume becomes:",
+   "c": [
+    "2 times as large",
+    "8 times as large",
+    "4 times as large",
+    "6 times as large"
+   ],
+   "a": 1,
+   "r": "V = s³. Doubling s gives (2s)³ = 8s³.",
+   "w": [
+    "Volume depends on s³, not s.",
+    null,
+    "4 times applies to area (s²).",
+    "6 relates to the number of faces, not scaling."
+   ],
+   "tip": "Scale factor k: lengths × k, areas × k², volumes × k³."
+  },
+  {
+   "id": "ma052",
+   "t": "Solid geometry",
+   "d": "average",
+   "q": "A cone has radius 6 cm and height 8 cm. What is its slant height?",
+   "c": [
+    "10 cm",
+    "14 cm",
+    "√28 cm",
+    "48 cm"
+   ],
+   "a": 0,
+   "r": "l = √(r² + h²) = √(36 + 64) = 10 cm.",
+   "w": [
+    null,
+    "14 adds r and h.",
+    "√28 subtracts the squares.",
+    "48 multiplies r and h."
+   ],
+   "tip": "Slant height of a cone: l² = r² + h²."
+  },
+  {
+   "id": "ma053",
+   "t": "Trigonometry",
+   "d": "average",
+   "q": "cos 60° = ?",
+   "c": [
+    "1",
+    "√3/2",
+    "√2/2",
+    "1/2"
+   ],
+   "a": 3,
+   "r": "cos 60° = 1/2.",
+   "w": [
+    "1 is cos 0°.",
+    "√3/2 is cos 30° (or sin 60°).",
+    "√2/2 is cos 45°.",
+    null
+   ],
+   "tip": "sin 30 = cos 60 = ½; sin 60 = cos 30 = √3/2; sin 45 = cos 45 = √2/2."
+  },
+  {
+   "id": "ma054",
+   "t": "Trigonometry",
+   "d": "average",
+   "q": "tan 45° = ?",
+   "c": [
+    "1",
+    "0",
+    "√3",
+    "1/√3"
+   ],
+   "a": 0,
+   "r": "tan 45° = sin 45 / cos 45 = 1.",
+   "w": [
+    null,
+    "tan 0° = 0.",
+    "tan 60° = √3.",
+    "tan 30° = 1/√3."
+   ],
+   "tip": "tan = sin / cos (SOH-CAH-TOA)."
+  },
+  {
+   "id": "ma055",
+   "t": "Trigonometry",
+   "d": "average",
+   "q": "Which identity is always true?",
+   "c": [
+    "tan²θ + 1 = cos²θ",
+    "sin θ + cos θ = 1",
+    "sin²θ + cos²θ = 1",
+    "sin 2θ = 2 sin θ"
+   ],
+   "a": 2,
+   "r": "sin²θ + cos²θ = 1 is the fundamental Pythagorean identity.",
+   "w": [
+    "The correct identity is tan²θ + 1 = sec²θ.",
+    "This fails at θ = 45°, where the sum is √2.",
+    null,
+    "The correct identity is sin 2θ = 2 sin θ cos θ."
+   ],
+   "tip": "Pythagorean identities: sin² + cos² = 1; 1 + tan² = sec²; 1 + cot² = csc²."
+  },
+  {
+   "id": "ma056",
+   "t": "Trigonometry",
+   "d": "average",
+   "q": "Convert 150° to radians.",
+   "c": [
+    "3π/4",
+    "5π/6",
+    "2π/3",
+    "5π/3"
+   ],
+   "a": 1,
+   "r": "150 × π/180 = 5π/6.",
+   "w": [
+    "3π/4 is 135°.",
+    null,
+    "2π/3 is 120°.",
+    "5π/3 is 300°."
+   ],
+   "tip": "Degrees × π/180 = radians."
+  },
+  {
+   "id": "ma057",
+   "t": "Trigonometry",
+   "d": "difficult",
+   "q": "A 10 m ladder leans against a wall, making a 60° angle with the ground. How high up the wall does it reach?",
+   "c": [
+    "20 m",
+    "5 m",
+    "10√3 m",
+    "5√3 m"
+   ],
+   "a": 3,
+   "r": "Height = 10 sin 60° = 10(√3/2) = 5√3 m ≈ 8.66 m.",
+   "w": [
+    "The height cannot exceed the ladder's length.",
+    "5 m is the distance from the wall (10 cos 60°).",
+    "10√3 forgets the ½.",
+    null
+   ],
+   "tip": "Opposite = hypotenuse × sin θ; adjacent = hypotenuse × cos θ."
+  },
+  {
+   "id": "ma058",
+   "t": "Trigonometry",
+   "d": "average",
+   "q": "In which quadrant are both sine and cosine negative?",
+   "c": [
+    "II",
+    "III",
+    "IV",
+    "I"
+   ],
+   "a": 1,
+   "r": "In Quadrant III, x and y are both negative, so sine and cosine are both negative (tangent is positive).",
+   "w": [
+    "In QII only sine is positive.",
+    null,
+    "In QIV only cosine is positive.",
+    "In QI all are positive."
+   ],
+   "tip": "All Students Take Calculus: QI all, QII sin, QIII tan, QIV cos positive."
+  },
+  {
+   "id": "ma059",
+   "t": "Analytic geometry",
+   "d": "average",
+   "q": "What is the midpoint of the segment joining (2, −3) and (8, 5)?",
+   "c": [
+    "(10, 2)",
+    "(3, 4)",
+    "(5, 1)",
+    "(6, 8)"
+   ],
+   "a": 2,
+   "r": "Midpoint = ((2 + 8)/2, (−3 + 5)/2) = (5, 1).",
+   "w": [
+    "These are sums, not averages.",
+    "These are half the differences, not averages.",
+    null,
+    "These are differences."
+   ],
+   "tip": "Midpoint = average of the x's and average of the y's."
+  },
+  {
+   "id": "ma060",
+   "t": "Analytic geometry",
+   "d": "average",
+   "q": "What is the equation of the line through (0, 3) with slope 2?",
+   "c": [
+    "y = 2x + 3",
+    "y = 3x + 2",
+    "y = 2x − 3",
+    "y = −2x + 3"
+   ],
+   "a": 0,
+   "r": "Slope-intercept form y = mx + b with m = 2 and b = 3.",
+   "w": [
+    null,
+    "Slope and intercept are swapped.",
+    "The y-intercept is +3.",
+    "The slope is +2."
+   ],
+   "tip": "y = mx + b: m = slope, b = y-intercept."
+  },
+  {
+   "id": "ma061",
+   "t": "Analytic geometry",
+   "d": "average",
+   "q": "Lines with slopes 3/4 and −4/3 are:",
+   "c": [
+    "Perpendicular",
+    "Parallel",
+    "The same line",
+    "Neither parallel nor perpendicular"
+   ],
+   "a": 0,
+   "r": "The product of the slopes is −1, so the lines are perpendicular.",
+   "w": [
+    null,
+    "Parallel lines have equal slopes.",
+    "The same line has equal slopes and intercepts.",
+    "Their product is exactly −1, so they are perpendicular."
+   ],
+   "tip": "Parallel: m₁ = m₂. Perpendicular: m₁ · m₂ = −1."
+  },
+  {
+   "id": "ma062",
+   "t": "Analytic geometry",
+   "d": "average",
+   "q": "What are the center and radius of x² + y² − 6x + 4y − 12 = 0?",
+   "c": [
+    "Center (6, −4), radius √12",
+    "Center (−3, 2), radius 5",
+    "Center (3, −2), radius 25",
+    "Center (3, −2), radius 5"
+   ],
+   "a": 3,
+   "r": "Complete the squares: (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25. Center (3, −2), r = 5.",
+   "w": [
+    "The center is half the opposite of the coefficients.",
+    "The signs of the center are flipped.",
+    "25 is r², not r.",
+    null
+   ],
+   "tip": "x² + y² + Dx + Ey + F = 0 → center (−D/2, −E/2)."
+  },
+  {
+   "id": "ma063",
+   "t": "Analytic geometry",
+   "d": "difficult",
+   "q": "The parabola y² = 8x opens:",
+   "c": [
+    "To the left",
+    "To the right",
+    "Upward",
+    "Downward"
+   ],
+   "a": 1,
+   "r": "y² = 4px with 4p = 8 > 0 opens to the right; focus (2, 0).",
+   "w": [
+    "It would open left if the coefficient of x were negative.",
+    null,
+    "x² = 4py opens upward.",
+    "x² = −4py opens downward."
+   ],
+   "tip": "y² → opens left/right; x² → opens up/down; sign decides direction."
+  },
+  {
+   "id": "ma064",
+   "t": "Analytic geometry",
+   "d": "average",
+   "q": "What is the distance from the point (3, 4) to the origin?",
+   "c": [
+    "25",
+    "7",
+    "5",
+    "√7"
+   ],
+   "a": 2,
+   "r": "d = √(3² + 4²) = √25 = 5.",
+   "w": [
+    "25 is d², not d.",
+    "7 adds the coordinates.",
+    null,
+    "√7 adds the coordinates under the root."
+   ],
+   "tip": "Distance formula comes from the Pythagorean theorem."
+  },
+  {
+   "id": "ma065",
+   "t": "Counting",
+   "d": "average",
+   "q": "How many ways can a president, vice president and secretary be chosen from 8 members?",
+   "c": [
+    "336",
+    "56",
+    "24",
+    "512"
+   ],
+   "a": 0,
+   "r": "Order matters (different positions): ₈P₃ = 8 × 7 × 6 = 336.",
+   "w": [
+    null,
+    "56 is ₈C₃, which ignores order.",
+    "24 is 4!, unrelated.",
+    "512 is 8³, which allows the same person in all positions."
+   ],
+   "tip": "Positions/order matter = permutation; just a group = combination."
+  },
+  {
+   "id": "ma066",
+   "t": "Counting",
+   "d": "average",
+   "q": "How many committees of 3 can be formed from 7 people?",
+   "c": [
+    "210",
+    "35",
+    "21",
+    "343"
+   ],
+   "a": 1,
+   "r": "Order doesn't matter: ₇C₃ = 7!/(3!4!) = 35.",
+   "w": [
+    "210 is ₇P₃, which counts order.",
+    null,
+    "21 is ₇C₂.",
+    "343 is 7³."
+   ],
+   "tip": "nCr = n! / (r!(n − r)!)."
+  },
+  {
+   "id": "ma067",
+   "t": "Counting",
+   "d": "difficult",
+   "q": "How many distinct arrangements of the letters of BANANA are there?",
+   "c": [
+    "120",
+    "720",
+    "60",
+    "36"
+   ],
+   "a": 2,
+   "r": "6!/(3!·2!) = 720/12 = 60 (A repeats 3 times, N twice).",
+   "w": [
+    "120 only divides by 3!.",
+    "720 treats all letters as different.",
+    null,
+    "36 is not the correct count."
+   ],
+   "tip": "Repeated letters: divide n! by the factorial of each repeat count."
+  },
+  {
+   "id": "ma068",
+   "t": "Counting",
+   "d": "average",
+   "q": "In how many ways can 5 people sit around a round table?",
+   "c": [
+    "5",
+    "120",
+    "60",
+    "24"
+   ],
+   "a": 3,
+   "r": "Circular permutations: (n − 1)! = 4! = 24.",
+   "w": [
+    "5 is the number of people.",
+    "120 is 5!, a straight-line arrangement.",
+    "60 is not a circular count for 5.",
+    null
+   ],
+   "tip": "Circular arrangement = (n − 1)!."
+  },
+  {
+   "id": "ma069",
+   "t": "Calculus",
+   "d": "average",
+   "q": "Evaluate: lim (x→2) (x² − 4)/(x − 2).",
+   "c": [
+    "4",
+    "0",
+    "Undefined",
+    "2"
+   ],
+   "a": 0,
+   "r": "Factor: (x + 2)(x − 2)/(x − 2) = x + 2 → 4.",
+   "w": [
+    null,
+    "0/0 is an indeterminate form, not the limit.",
+    "The limit exists even though the function is undefined at 2.",
+    "2 is the value of x, not the limit."
+   ],
+   "tip": "0/0 → factor and cancel, then substitute."
+  },
+  {
+   "id": "ma070",
+   "t": "Calculus",
+   "d": "average",
+   "q": "What is the derivative of f(x) = 5x³ − 2x + 7?",
+   "c": [
+    "5x² − 2",
+    "15x² − 2x",
+    "15x² − 2",
+    "15x³ − 2"
+   ],
+   "a": 2,
+   "r": "d/dx(5x³) = 15x², d/dx(−2x) = −2, and the constant's derivative is 0.",
+   "w": [
+    "The coefficient must be multiplied by the exponent 3.",
+    "The derivative of −2x is −2, not −2x.",
+    null,
+    "The exponent must drop by 1."
+   ],
+   "tip": "Power rule: d/dx(axⁿ) = naxⁿ⁻¹; constant → 0."
+  },
+  {
+   "id": "ma071",
+   "t": "Calculus",
+   "d": "average",
+   "q": "What is the derivative of sin x?",
+   "c": [
+    "tan x",
+    "−cos x",
+    "−sin x",
+    "cos x"
+   ],
+   "a": 3,
+   "r": "d/dx(sin x) = cos x.",
+   "w": [
+    "tan x is not the derivative of sin x.",
+    "−cos x is the antiderivative of sin x.",
+    "−sin x is the derivative of cos x.",
+    null
+   ],
+   "tip": "(sin x)' = cos x; (cos x)' = −sin x."
+  },
+  {
+   "id": "ma072",
+   "t": "Calculus",
+   "d": "average",
+   "q": "Find the slope of the tangent to y = x² at x = 3.",
+   "c": [
+    "9",
+    "6",
+    "3",
+    "2"
+   ],
+   "a": 1,
+   "r": "y' = 2x; at x = 3, the slope is 6.",
+   "w": [
+    "9 is the y-value at x = 3.",
+    null,
+    "3 is the x-value.",
+    "2 is the coefficient in 2x, not evaluated."
+   ],
+   "tip": "Slope of the tangent = derivative evaluated at the point."
+  },
+  {
+   "id": "ma073",
+   "t": "Calculus",
+   "d": "average",
+   "q": "∫ 3x² dx = ?",
+   "c": [
+    "6x + C",
+    "x³ + C",
+    "3x³ + C",
+    "x³"
+   ],
+   "a": 1,
+   "r": "Increase the exponent by 1 and divide: 3x³/3 = x³, plus the constant C.",
+   "w": [
+    "6x is the derivative of 3x², not its integral.",
+    null,
+    "This forgets to divide by the new exponent.",
+    "An indefinite integral needs + C."
+   ],
+   "tip": "∫xⁿ dx = xⁿ⁺¹/(n + 1) + C."
+  },
+  {
+   "id": "ma074",
+   "t": "Calculus",
+   "d": "difficult",
+   "q": "Evaluate ∫₀² (2x) dx.",
+   "c": [
+    "0",
+    "2",
+    "8",
+    "4"
+   ],
+   "a": 3,
+   "r": "Antiderivative x²; from 0 to 2: 4 − 0 = 4.",
+   "w": [
+    "0 would mean equal areas above and below the axis.",
+    "2 is the upper limit.",
+    "8 doubles the result.",
+    null
+   ],
+   "tip": "Definite integral = F(b) − F(a)."
+  },
+  {
+   "id": "ma075",
+   "t": "Calculus",
+   "d": "difficult",
+   "q": "The function f(x) = x² − 4x + 1 has a minimum at x = ?",
+   "c": [
+    "4",
+    "−2",
+    "2",
+    "1"
+   ],
+   "a": 2,
+   "r": "f'(x) = 2x − 4 = 0 gives x = 2; f'' = 2 > 0, so it is a minimum.",
+   "w": [
+    "4 is the coefficient, not the critical point.",
+    "The sign is wrong.",
+    null,
+    "1 is the constant term."
+   ],
+   "tip": "Set f'(x) = 0 to find critical points; for ax² + bx + c, vertex at x = −b/2a."
+  },
+  {
+   "id": "ma076",
+   "t": "Statistics",
+   "d": "easy",
+   "q": "Find the median of 7, 3, 9, 5, 11, 2.",
+   "c": [
+    "6",
+    "5",
+    "7",
+    "6.17"
+   ],
+   "a": 0,
+   "r": "Sorted: 2, 3, 5, 7, 9, 11. The middle two are 5 and 7; median = 6.",
+   "w": [
+    null,
+    "5 is one of the two middle values only.",
+    "7 is the other middle value only.",
+    "6.17 is the mean (37 ÷ 6)."
+   ],
+   "tip": "Sort first; even count → average the two middle values."
+  },
+  {
+   "id": "ma077",
+   "t": "Statistics",
+   "d": "easy",
+   "q": "What is the mode of 4, 6, 6, 8, 9, 9, 9, 10?",
+   "c": [
+    "6",
+    "9",
+    "8",
+    "7.625"
+   ],
+   "a": 1,
+   "r": "9 appears most often (three times).",
+   "w": [
+    "6 appears twice, fewer than 9.",
+    null,
+    "8 is the median of the middle pair.",
+    "7.625 is the mean."
+   ],
+   "tip": "Mode = most frequent value."
+  },
+  {
+   "id": "ma078",
+   "t": "Statistics",
+   "d": "average",
+   "q": "The mean of five numbers is 12. Four of them are 10, 15, 8 and 14. What is the fifth?",
+   "c": [
+    "13",
+    "12",
+    "11",
+    "60"
+   ],
+   "a": 0,
+   "r": "Total = 5 × 12 = 60. 60 − (10 + 15 + 8 + 14) = 60 − 47 = 13.",
+   "w": [
+    null,
+    "12 is the mean, not the missing number.",
+    "11 is a subtraction error.",
+    "60 is the total."
+   ],
+   "tip": "Missing value = (mean × n) − sum of the known values."
+  },
+  {
+   "id": "ma079",
+   "t": "Statistics",
+   "d": "average",
+   "q": "Which measure of variability is most affected by extreme values?",
+   "c": [
+    "Median absolute deviation",
+    "Interquartile range",
+    "Quartile deviation",
+    "Range"
+   ],
+   "a": 3,
+   "r": "The range uses only the highest and lowest values, so one outlier changes it greatly.",
+   "w": [
+    "Median-based measures resist outliers.",
+    "The IQR uses the middle 50% and resists outliers.",
+    "Quartile deviation is half the IQR and resists outliers.",
+    null
+   ],
+   "tip": "Range = highest − lowest, very sensitive to outliers."
+  },
+  {
+   "id": "ma080",
+   "t": "Statistics",
+   "d": "average",
+   "q": "In a normal distribution, about what percent of scores fall within one standard deviation of the mean?",
+   "c": [
+    "99.7%",
+    "95%",
+    "68%",
+    "50%"
+   ],
+   "a": 2,
+   "r": "The empirical rule: about 68% within ±1 SD.",
+   "w": [
+    "99.7% is within ±3 SD.",
+    "95% is within ±2 SD.",
+    null,
+    "50% is below (or above) the mean."
+   ],
+   "tip": "68-95-99.7 rule."
+  },
+  {
+   "id": "ma081",
+   "t": "Statistics",
+   "d": "average",
+   "q": "A student's z-score is +1.5. This means the score is:",
+   "c": [
+    "At the 15th percentile",
+    "1.5 points above the mean",
+    "1.5 standard deviations above the mean",
+    "1.5 times the mean"
+   ],
+   "a": 2,
+   "r": "z = (x − mean)/SD, so +1.5 means 1.5 SDs above the mean.",
+   "w": [
+    "A positive z is above the 50th percentile (about the 93rd).",
+    "z is in SD units, not raw points.",
+    null,
+    "z is not a multiple of the mean."
+   ],
+   "tip": "z = (x − μ)/σ: how many SDs from the mean."
+  },
+  {
+   "id": "ma082",
+   "t": "Statistics",
+   "d": "average",
+   "q": "A correlation coefficient of r = −0.92 shows:",
+   "c": [
+    "A very weak relationship",
+    "A very strong negative relationship",
+    "No relationship",
+    "A strong positive relationship"
+   ],
+   "a": 1,
+   "r": "|r| close to 1 is strong; the negative sign means one variable goes up as the other goes down.",
+   "w": [
+    "0.92 in absolute value is strong, not weak.",
+    null,
+    "No relationship would be r near 0.",
+    "The sign is negative."
+   ],
+   "tip": "Sign = direction; size = strength (closer to ±1, stronger)."
+  },
+  {
+   "id": "ma083",
+   "t": "Statistics",
+   "d": "average",
+   "q": "Which graph is best for showing parts of a whole?",
+   "c": [
+    "Pie chart",
+    "Line graph",
+    "Scatter plot",
+    "Histogram"
+   ],
+   "a": 0,
+   "r": "A pie chart shows each category as a share of 100%.",
+   "w": [
+    null,
+    "Line graphs show change over time.",
+    "Scatter plots show the relationship between two variables.",
+    "Histograms show the distribution of continuous data."
+   ],
+   "tip": "Parts of a whole = pie; trend over time = line; relationship = scatter."
+  },
+  {
+   "id": "ma084",
+   "t": "Probability",
+   "d": "easy",
+   "q": "A bag has 4 red, 5 blue and 1 green marble. What is the probability of drawing a blue marble?",
+   "c": [
+    "5/4",
+    "5/9",
+    "1/5",
+    "1/2"
+   ],
+   "a": 3,
+   "r": "P = 5/10 = 1/2.",
+   "w": [
+    "A probability cannot be greater than 1.",
+    "5/9 divides by 9, but there are 10 marbles in total.",
+    "1/5 does not match the counts.",
+    null
+   ],
+   "tip": "P = favorable outcomes / total outcomes."
+  },
+  {
+   "id": "ma085",
+   "t": "Probability",
+   "d": "average",
+   "q": "Two coins are tossed. What is the probability of getting at least one head?",
+   "c": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "2/3"
+   ],
+   "a": 2,
+   "r": "Outcomes: HH, HT, TH, TT. Three have at least one head: 3/4.",
+   "w": [
+    "1/4 is the chance of two heads (or of no heads).",
+    "1/2 is the chance of exactly one head.",
+    null,
+    "There are 4 outcomes, not 3."
+   ],
+   "tip": "At least one = 1 − P(none) = 1 − 1/4."
+  },
+  {
+   "id": "ma086",
+   "t": "Probability",
+   "d": "average",
+   "q": "Two dice are rolled. What is the probability that the sum is 7?",
+   "c": [
+    "1/36",
+    "1/12",
+    "7/36",
+    "1/6"
+   ],
+   "a": 3,
+   "r": "There are 6 ways out of 36 to get 7: 6/36 = 1/6.",
+   "w": [
+    "1/36 is a single specific outcome, like (1, 1).",
+    "1/12 is the probability of a sum of 4 (3 ways) or of 10.",
+    "7/36 confuses the sum with the count.",
+    null
+   ],
+   "tip": "Sum of 7 is the most likely total with two dice: 6 ways."
+  },
+  {
+   "id": "ma087",
+   "t": "Probability",
+   "d": "difficult",
+   "q": "A card is drawn from a standard deck of 52. What is the probability it is a king or a heart?",
+   "c": [
+    "4/13",
+    "17/52",
+    "1/4",
+    "1/52"
+   ],
+   "a": 0,
+   "r": "P = 4/52 + 13/52 − 1/52 = 16/52 = 4/13 (subtract the king of hearts counted twice).",
+   "w": [
+    null,
+    "17/52 counts the king of hearts twice.",
+    "1/4 is the probability of a heart only.",
+    "1/52 is the king of hearts only."
+   ],
+   "tip": "P(A or B) = P(A) + P(B) − P(A and B)."
+  },
+  {
+   "id": "ma088",
+   "t": "Probability",
+   "d": "average",
+   "q": "Events A and B are independent, with P(A) = 0.5 and P(B) = 0.4. What is P(A and B)?",
+   "c": [
+    "0.9",
+    "0.2",
+    "0.1",
+    "0.45"
+   ],
+   "a": 1,
+   "r": "For independent events, P(A and B) = P(A) × P(B) = 0.2.",
+   "w": [
+    "0.9 adds the probabilities.",
+    null,
+    "0.1 subtracts them.",
+    "0.45 averages them."
+   ],
+   "tip": "Independent and = multiply; mutually exclusive or = add."
+  },
+  {
+   "id": "ma089",
+   "t": "Modern mathematics",
+   "d": "average",
+   "q": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, what is A ∩ B?",
+   "c": [
+    "{1, 2}",
+    "{1, 2, 3, 4, 5}",
+    "{3, 4}",
+    "{5}"
+   ],
+   "a": 2,
+   "r": "The intersection is the set of elements in both: {3, 4}.",
+   "w": [
+    "That is A − B.",
+    "That is the union A ∪ B.",
+    null,
+    "That is B − A."
+   ],
+   "tip": "∩ = in both; ∪ = in either."
+  },
+  {
+   "id": "ma090",
+   "t": "Modern mathematics",
+   "d": "average",
+   "q": "How many subsets does a set with 4 elements have?",
+   "c": [
+    "16",
+    "8",
+    "4",
+    "15"
+   ],
+   "a": 0,
+   "r": "Number of subsets = 2ⁿ = 2⁴ = 16, including the empty set and the set itself.",
+   "w": [
+    null,
+    "8 is 2³.",
+    "4 is the number of elements.",
+    "15 is the number of non-empty subsets, or proper subsets."
+   ],
+   "tip": "Subsets = 2ⁿ; proper subsets = 2ⁿ − 1."
+  },
+  {
+   "id": "ma091",
+   "t": "Modern mathematics",
+   "d": "average",
+   "q": "Convert the binary number 1011₂ to base 10.",
+   "c": [
+    "1 011",
+    "13",
+    "9",
+    "11"
+   ],
+   "a": 3,
+   "r": "1×8 + 0×4 + 1×2 + 1×1 = 11.",
+   "w": [
+    "The digits are not read as a base-10 number.",
+    "13 is 1101₂.",
+    "9 is 1001₂.",
+    null
+   ],
+   "tip": "Binary place values: 8, 4, 2, 1."
+  },
+  {
+   "id": "ma092",
+   "t": "Logic",
+   "d": "average",
+   "q": "What is the contrapositive of “If it rains, then the ground is wet”?",
+   "c": [
+    "If the ground is wet, then it rained.",
+    "If the ground is not wet, then it did not rain.",
+    "If it does not rain, then the ground is not wet.",
+    "It rains and the ground is not wet."
+   ],
+   "a": 1,
+   "r": "The contrapositive negates and reverses: if not q, then not p. It is logically equivalent to the original.",
+   "w": [
+    "This is the converse (q → p).",
+    null,
+    "This is the inverse (not p → not q).",
+    "This is the negation of the conditional."
+   ],
+   "tip": "Contrapositive (¬q → ¬p) always has the same truth value as p → q."
+  },
+  {
+   "id": "ma093",
+   "t": "Logic",
+   "d": "average",
+   "q": "A conditional statement p → q is false only when:",
+   "c": [
+    "both are true",
+    "p is false and q is true",
+    "both are false",
+    "p is true and q is false"
+   ],
+   "a": 3,
+   "r": "An implication fails only when a true premise leads to a false conclusion.",
+   "w": [
+    "True premise and true conclusion make it true.",
+    "A false premise makes the conditional true.",
+    "A false premise makes the conditional true.",
+    null
+   ],
+   "tip": "p → q is false only for T → F."
+  },
+  {
+   "id": "ma094",
+   "t": "Linear algebra",
+   "d": "average",
+   "q": "Find the determinant of the matrix [[3, 2], [1, 4]].",
+   "c": [
+    "14",
+    "10",
+    "−10",
+    "11"
+   ],
+   "a": 1,
+   "r": "det = ad − bc = 3(4) − 2(1) = 12 − 2 = 10.",
+   "w": [
+    "14 adds instead of subtracting.",
+    null,
+    "The sign is flipped.",
+    "11 is not ad − bc."
+   ],
+   "tip": "2×2 determinant = ad − bc."
+  },
+  {
+   "id": "ma095",
+   "t": "History of mathematics",
+   "d": "average",
+   "q": "Who is called the “Father of Geometry” and wrote “Elements”?",
+   "c": [
+    "Archimedes",
+    "Pythagoras",
+    "Euclid",
+    "Descartes"
+   ],
+   "a": 2,
+   "r": "Euclid of Alexandria organized geometry in his 13-book “Elements” (about 300 BCE).",
+   "w": [
+    "Archimedes worked on areas, volumes and π.",
+    "Pythagoras is known for the right-triangle theorem.",
+    null,
+    "Descartes founded analytic geometry."
+   ],
+   "tip": "Elements = Euclid; analytic geometry = Descartes."
+  },
+  {
+   "id": "ma096",
+   "t": "History of mathematics",
+   "d": "average",
+   "q": "Calculus was developed independently by Isaac Newton and:",
+   "c": [
+    "Gottfried Leibniz",
+    "Leonhard Euler",
+    "Carl Gauss",
+    "Blaise Pascal"
+   ],
+   "a": 0,
+   "r": "Newton and Leibniz independently developed calculus in the late 1600s; Leibniz's notation (dy/dx, ∫) is still used.",
+   "w": [
+    null,
+    "Euler came later and contributed widely to analysis.",
+    "Gauss is known as the Prince of Mathematicians, later.",
+    "Pascal is known for probability and Pascal's triangle."
+   ],
+   "tip": "Calculus = Newton and Leibniz."
+  },
+  {
+   "id": "ma097",
+   "t": "Teaching mathematics",
+   "d": "average",
+   "q": "Using blocks and counters before pictures and symbols follows which sequence?",
+   "c": [
+    "Abstract – Concrete – Pictorial",
+    "Abstract – Pictorial – Concrete",
+    "Pictorial – Concrete – Abstract",
+    "Concrete – Pictorial – Abstract"
+   ],
+   "a": 3,
+   "r": "The CPA approach, inspired by Bruner, moves from hands-on objects to drawings to symbols.",
+   "w": [
+    "Abstract should come last.",
+    "This is reversed.",
+    "Concrete should come first.",
+    null
+   ],
+   "tip": "CPA: Concrete → Pictorial → Abstract (Bruner's enactive → iconic → symbolic)."
+  },
+  {
+   "id": "ma098",
+   "t": "Teaching mathematics",
+   "d": "average",
+   "q": "Pólya's four steps of problem solving are:",
+   "c": [
+    "Estimate, compute, verify, explain",
+    "Read, guess, check, answer",
+    "Understand, plan, carry out, look back",
+    "Identify, list, solve, report"
+   ],
+   "a": 2,
+   "r": "George Pólya's “How to Solve It”: understand the problem, devise a plan, carry out the plan, look back.",
+   "w": [
+    "These are not Pólya's steps.",
+    "Guess-and-check is one strategy, not Pólya's four steps.",
+    null,
+    "These are not Pólya's steps."
+   ],
+   "tip": "Pólya: Understand → Plan → Carry out → Look back."
+  },
+  {
+   "id": "ma099",
+   "t": "Teaching mathematics",
+   "d": "average",
+   "q": "Van Hiele's levels describe how students develop understanding of:",
+   "c": [
+    "Algebra",
+    "Geometry",
+    "Statistics",
+    "Arithmetic"
+   ],
+   "a": 1,
+   "r": "Pierre and Dina van Hiele described levels of geometric thinking: visualization, analysis, abstraction, deduction and rigor.",
+   "w": [
+    "Van Hiele levels are specific to geometry.",
+    null,
+    "Van Hiele levels are specific to geometry.",
+    "Van Hiele levels are specific to geometry."
+   ],
+   "tip": "Van Hiele = levels of geometric thinking."
+  },
+  {
+   "id": "ma100",
+   "t": "Teaching mathematics",
+   "d": "average",
+   "q": "A student writes 1/2 + 1/3 = 2/5. The misconception is:",
+   "c": [
+    "Adding numerators and denominators separately",
+    "Not reducing to lowest terms",
+    "Multiplying instead of adding",
+    "Confusing fractions with decimals"
+   ],
+   "a": 0,
+   "r": "The student added tops and bottoms. The correct sum uses a common denominator: 3/6 + 2/6 = 5/6.",
+   "w": [
+    null,
+    "2/5 is already in lowest terms; the issue is the method.",
+    "1/2 × 1/3 = 1/6, not 2/5.",
+    "No decimals are involved."
+   ],
+   "tip": "Fractions need a common denominator before adding."
+  }
+ ]
 }
