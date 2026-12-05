@@ -1,0 +1,2107 @@
+{
+ "area": "major-socstud",
+ "lessons": [],
+ "cards": [],
+ "items": [
+  {
+   "id": "ss001",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Who led the Spanish expedition that reached the Philippines in 1521?",
+   "c": [
+    "Ruy López de Villalobos",
+    "Miguel López de Legazpi",
+    "Ferdinand Magellan",
+    "Juan de Salcedo"
+   ],
+   "a": 2,
+   "r": "Magellan's expedition arrived in 1521; he was killed in the Battle of Mactan.",
+   "w": [
+    "Villalobos named the islands “Las Islas Filipinas” in 1543.",
+    "Legazpi founded the first permanent Spanish settlement in Cebu in 1565.",
+    null,
+    "Salcedo was Legazpi's grandson who explored Luzon."
+   ],
+   "tip": "1521 Magellan; 1543 Villalobos names islands; 1565 Legazpi colonizes."
+  },
+  {
+   "id": "ss002",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Who named the islands “Las Islas Filipinas” in honor of Prince Philip of Spain?",
+   "c": [
+    "Andrés de Urdaneta",
+    "Ferdinand Magellan",
+    "Miguel López de Legazpi",
+    "Ruy López de Villalobos"
+   ],
+   "a": 3,
+   "r": "Villalobos named Leyte and Samar “Felipinas” in 1543, a name later applied to the whole archipelago.",
+   "w": [
+    "Urdaneta was the navigator who found the return route to Mexico.",
+    "Magellan named the islands “Archipelago of San Lazaro.”",
+    "Legazpi became the first governor-general.",
+    null
+   ],
+   "tip": "Villalobos = name; Legazpi = first governor-general."
+  },
+  {
+   "id": "ss003",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The Galleon Trade connected Manila with which port?",
+   "c": [
+    "Acapulco, Mexico",
+    "Seville, Spain",
+    "Canton, China",
+    "Batavia, Indonesia"
+   ],
+   "a": 0,
+   "r": "The Manila–Acapulco Galleon Trade ran from 1565 to 1815.",
+   "w": [
+    null,
+    "Goods reached Spain through Mexico, not directly.",
+    "Chinese goods came to Manila, but the galleon sailed to Acapulco.",
+    "Batavia was a Dutch port."
+   ],
+   "tip": "Galleon Trade: Manila–Acapulco, 1565–1815."
+  },
+  {
+   "id": "ss004",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The execution of the three priests Gomez, Burgos and Zamora (GOMBURZA) happened in:",
+   "c": [
+    "1896",
+    "1872",
+    "1898",
+    "1882"
+   ],
+   "a": 1,
+   "r": "GOMBURZA were executed in 1872 after being linked to the Cavite Mutiny.",
+   "w": [
+    "1896 is the start of the Revolution and Rizal's execution.",
+    null,
+    "1898 is the year of the Declaration of Independence.",
+    "1882 is the year Rizal left for Spain."
+   ],
+   "tip": "1872 GOMBURZA → inspired Rizal's El Filibusterismo."
+  },
+  {
+   "id": "ss005",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The Katipunan was founded on July 7, 1892, shortly after:",
+   "c": [
+    "The signing of the Treaty of Paris",
+    "The Battle of Mactan",
+    "Jose Rizal's arrest and exile to Dapitan",
+    "The Cavite Mutiny"
+   ],
+   "a": 2,
+   "r": "Rizal was arrested on July 6–7, 1892, and Bonifacio and others founded the Katipunan that night.",
+   "w": [
+    "The Treaty of Paris was in 1898.",
+    "Mactan was in 1521.",
+    null,
+    "The Cavite Mutiny was in 1872."
+   ],
+   "tip": "La Liga Filipina (July 3) → Rizal arrested → Katipunan (July 7, 1892)."
+  },
+  {
+   "id": "ss006",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Philippine independence from Spain was declared on June 12, 1898, in:",
+   "c": [
+    "Kawit, Cavite",
+    "Malolos, Bulacan",
+    "Biak-na-Bato, Bulacan",
+    "Tejeros, Cavite"
+   ],
+   "a": 0,
+   "r": "Aguinaldo proclaimed independence from the window of his house in Kawit, Cavite.",
+   "w": [
+    null,
+    "Malolos was the site of the First Philippine Republic's congress.",
+    "Biak-na-Bato was the site of a pact and a short-lived republic in 1897.",
+    "The Tejeros Convention (1897) elected Aguinaldo as president."
+   ],
+   "tip": "June 12, 1898 = Kawit, Cavite."
+  },
+  {
+   "id": "ss007",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The treaty in which Spain ceded the Philippines to the United States for $20 million is the:",
+   "c": [
+    "Treaty of Tordesillas",
+    "Treaty of Paris (1898)",
+    "Treaty of Zaragoza",
+    "Bates Treaty"
+   ],
+   "a": 1,
+   "r": "The Treaty of Paris (December 10, 1898) ended the Spanish–American War.",
+   "w": [
+    "Tordesillas (1494) divided the world between Spain and Portugal.",
+    null,
+    "Zaragoza (1529) settled the Moluccas dispute.",
+    "The Bates Treaty (1899) was with the Sultan of Sulu."
+   ],
+   "tip": "Treaty of Paris 1898 = $20 million."
+  },
+  {
+   "id": "ss008",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The law that provided for a 10-year transition period leading to Philippine independence is the:",
+   "c": [
+    "Hare–Hawes–Cutting Act",
+    "Jones Law",
+    "Philippine Bill of 1902",
+    "Tydings–McDuffie Act"
+   ],
+   "a": 3,
+   "r": "The Tydings–McDuffie Act (1934) created the Commonwealth with a 10-year transition.",
+   "w": [
+    "The Hare–Hawes–Cutting Act was rejected by the Philippine Legislature.",
+    "The Jones Law (1916) promised independence once a stable government existed.",
+    "The Philippine Bill of 1902 created the Philippine Assembly.",
+    null
+   ],
+   "tip": "Tydings–McDuffie → Commonwealth (1935) → independence (1946)."
+  },
+  {
+   "id": "ss009",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Who was the first President of the Commonwealth of the Philippines?",
+   "c": [
+    "Sergio Osmeña",
+    "Emilio Aguinaldo",
+    "Manuel L. Quezon",
+    "Manuel Roxas"
+   ],
+   "a": 2,
+   "r": "Quezon became Commonwealth President in 1935.",
+   "w": [
+    "Osmeña succeeded Quezon in 1944.",
+    "Aguinaldo was President of the First Republic.",
+    null,
+    "Roxas was the first President of the Third Republic (1946)."
+   ],
+   "tip": "Aguinaldo (1st Republic) → Quezon (Commonwealth) → Roxas (1946)."
+  },
+  {
+   "id": "ss010",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The Philippines gained independence from the United States on:",
+   "c": [
+    "June 12, 1898",
+    "July 4, 1946",
+    "December 10, 1898",
+    "November 15, 1935"
+   ],
+   "a": 1,
+   "r": "The US granted independence on July 4, 1946. In 1962, Independence Day was moved to June 12.",
+   "w": [
+    "June 12, 1898 is the declaration of independence from Spain.",
+    null,
+    "December 10, 1898 is the Treaty of Paris.",
+    "November 15, 1935 is the inauguration of the Commonwealth."
+   ],
+   "tip": "July 4 is now Philippine–American Friendship Day."
+  },
+  {
+   "id": "ss011",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Martial law was declared by President Ferdinand Marcos through:",
+   "c": [
+    "Republic Act No. 1425",
+    "Proclamation No. 1041",
+    "Executive Order No. 1",
+    "Proclamation No. 1081"
+   ],
+   "a": 3,
+   "r": "Proclamation No. 1081 (dated September 21, 1972) placed the Philippines under martial law.",
+   "w": [
+    "RA 1425 is the Rizal Law.",
+    "Proclamation 1041 declared August as Buwan ng Wika.",
+    "EO 1 is a generic number for many administrations.",
+    null
+   ],
+   "tip": "1081 = martial law (1972)."
+  },
+  {
+   "id": "ss012",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The peaceful 1986 uprising that ended the Marcos regime is known as the:",
+   "c": [
+    "EDSA People Power Revolution",
+    "First Quarter Storm",
+    "Cry of Pugad Lawin",
+    "Ilocos Revolt"
+   ],
+   "a": 0,
+   "r": "The EDSA People Power Revolution (February 22–25, 1986) installed Corazon Aquino as president.",
+   "w": [
+    null,
+    "The First Quarter Storm (1970) was a series of student protests.",
+    "The Cry of Pugad Lawin (1896) began the revolution against Spain.",
+    "The Ilocos Revolt (1762) was led by Diego Silang."
+   ],
+   "tip": "EDSA I (1986) → Cory Aquino."
+  },
+  {
+   "id": "ss013",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "RA 1425 (the Rizal Law) requires schools to:",
+   "c": [
+    "Teach only in Filipino",
+    "Celebrate Rizal Day with a parade",
+    "Name a building after Rizal",
+    "Include courses on Rizal's life, works and writings"
+   ],
+   "a": 3,
+   "r": "RA 1425 (1956) mandates the teaching of Rizal's life and works, including the Noli and Fili.",
+   "w": [
+    "The law is not about the language of instruction.",
+    "Parades are not required by the law.",
+    "Naming buildings is not required.",
+    null
+   ],
+   "tip": "RA 1425 = Rizal course; sponsored by Sen. Claro M. Recto."
+  },
+  {
+   "id": "ss014",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Which pre-colonial social class consisted of nobles and rulers?",
+   "c": [
+    "Alipin",
+    "Timawa",
+    "Maharlika and datu (principalia)",
+    "Babaylan only"
+   ],
+   "a": 2,
+   "r": "In Tagalog society, the datu ruled, with the maharlika as a warrior nobility.",
+   "w": [
+    "The alipin were dependents or servants.",
+    "The timawa were free commoners.",
+    null,
+    "The babaylan were spiritual leaders, not a social class of rulers."
+   ],
+   "tip": "Datu/maharlika (nobles) → timawa (freemen) → alipin (dependents)."
+  },
+  {
+   "id": "ss015",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The two types of alipin in pre-colonial Tagalog society were:",
+   "c": [
+    "Timawa and maharlika",
+    "Namamahay and saguiguilid",
+    "Datu and rajah",
+    "Babaylan and katalonan"
+   ],
+   "a": 1,
+   "r": "The aliping namamahay had their own homes; the aliping saguiguilid lived in the master's house.",
+   "w": [
+    "These were higher classes.",
+    null,
+    "These were rulers.",
+    "These were religious leaders."
+   ],
+   "tip": "Namamahay = own house; saguiguilid = lives with master."
+  },
+  {
+   "id": "ss016",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "Under the 1987 Constitution, the President serves a term of:",
+   "c": [
+    "Six years without re-election",
+    "Four years with one re-election",
+    "Six years with one re-election",
+    "Three years with two re-elections"
+   ],
+   "a": 0,
+   "r": "Article VII: the President is elected for a single six-year term with no re-election.",
+   "w": [
+    null,
+    "This is the US system.",
+    "No re-election is allowed for the President.",
+    "This applies to local officials and House members (three-year terms, up to three consecutive)."
+   ],
+   "tip": "President 6 yrs, no re-election; senators 6 yrs, max 2 consecutive terms."
+  },
+  {
+   "id": "ss017",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "How many senators does the Philippine Senate have?",
+   "c": [
+    "50",
+    "12",
+    "25",
+    "24"
+   ],
+   "a": 3,
+   "r": "The Senate has 24 members elected nationally; 12 are elected every three years.",
+   "w": [
+    "The Senate is far smaller.",
+    "12 are elected each cycle, but there are 24 in total.",
+    "There are 24, not 25.",
+    null
+   ],
+   "tip": "24 senators; 12 elected every 3 years."
+  },
+  {
+   "id": "ss018",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "The power of the Supreme Court to declare a law unconstitutional is called:",
+   "c": [
+    "Judicial review",
+    "Impeachment",
+    "Veto power",
+    "Pardoning power"
+   ],
+   "a": 0,
+   "r": "Judicial review is the courts' power to strike down acts that violate the Constitution.",
+   "w": [
+    null,
+    "Impeachment removes officials; it is done by Congress.",
+    "Veto is the President's power to reject bills.",
+    "Pardon is the President's power to forgive offenses."
+   ],
+   "tip": "Judicial review = check on Congress and the President."
+  },
+  {
+   "id": "ss019",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "Which body has the exclusive power to initiate impeachment cases?",
+   "c": [
+    "Supreme Court",
+    "Senate",
+    "House of Representatives",
+    "Office of the Ombudsman"
+   ],
+   "a": 2,
+   "r": "The House initiates impeachment; the Senate tries and decides the case.",
+   "w": [
+    "The Supreme Court does not initiate impeachment.",
+    "The Senate acts as the impeachment court.",
+    null,
+    "The Ombudsman investigates but does not impeach."
+   ],
+   "tip": "House impeaches, Senate convicts (2/3 vote)."
+  },
+  {
+   "id": "ss020",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "Article III of the 1987 Constitution contains the:",
+   "c": [
+    "Declaration of Principles and State Policies",
+    "Bill of Rights",
+    "National Territory",
+    "Citizenship provisions"
+   ],
+   "a": 1,
+   "r": "Article III is the Bill of Rights.",
+   "w": [
+    "That is Article II.",
+    null,
+    "That is Article I.",
+    "Citizenship is Article IV."
+   ],
+   "tip": "Art I territory; II principles; III Bill of Rights; IV citizenship; V suffrage."
+  },
+  {
+   "id": "ss021",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "Which principle divides government power among the executive, legislative and judicial branches?",
+   "c": [
+    "Separation of powers",
+    "Federalism",
+    "Martial law",
+    "Delegation of powers to the barangay"
+   ],
+   "a": 0,
+   "r": "Separation of powers prevents concentration of power, supported by checks and balances.",
+   "w": [
+    null,
+    "Federalism divides power between national and regional governments.",
+    "Martial law concentrates power.",
+    "Delegation to local units is decentralization."
+   ],
+   "tip": "Separation of powers + checks and balances."
+  },
+  {
+   "id": "ss022",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "The Local Government Code of 1991 is:",
+   "c": [
+    "RA 9155",
+    "RA 7610",
+    "RA 7160",
+    "RA 10533"
+   ],
+   "a": 2,
+   "r": "RA 7160 gave local government units more autonomy and powers.",
+   "w": [
+    "RA 9155 is the Governance of Basic Education Act.",
+    "RA 7610 is the special protection of children law.",
+    null,
+    "RA 10533 is the K–12 law."
+   ],
+   "tip": "RA 7160 = Local Government Code."
+  },
+  {
+   "id": "ss023",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "What is the smallest political unit in the Philippines?",
+   "c": [
+    "Municipality",
+    "Barangay",
+    "Purok",
+    "Province"
+   ],
+   "a": 1,
+   "r": "The barangay is the basic political unit.",
+   "w": [
+    "A municipality is made of barangays.",
+    null,
+    "A purok is a subdivision of a barangay, not a political unit.",
+    "A province is made of municipalities and cities."
+   ],
+   "tip": "Barangay → municipality/city → province → region."
+  },
+  {
+   "id": "ss024",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "The minimum age to be elected Senator of the Philippines is:",
+   "c": [
+    "30",
+    "40",
+    "25",
+    "35"
+   ],
+   "a": 3,
+   "r": "A senator must be at least 35 years old on election day.",
+   "w": [
+    "30 is not the constitutional minimum for senators.",
+    "40 is the minimum for President and Vice President.",
+    "25 is the minimum for House members.",
+    null
+   ],
+   "tip": "President/VP 40; Senator 35; Representative 25."
+  },
+  {
+   "id": "ss025",
+   "t": "Geography",
+   "d": "average",
+   "q": "The Philippines is composed of about how many islands?",
+   "c": [
+    "7,641",
+    "7,107",
+    "1,707",
+    "10,000"
+   ],
+   "a": 0,
+   "r": "NAMRIA's 2016 count lists about 7,641 islands.",
+   "w": [
+    null,
+    "7,107 was the older, widely cited figure.",
+    "1,707 is not the count.",
+    "The count is not 10,000."
+   ],
+   "tip": "Updated count (NAMRIA): 7,641 islands."
+  },
+  {
+   "id": "ss026",
+   "t": "Geography",
+   "d": "average",
+   "q": "What is the highest mountain in the Philippines?",
+   "c": [
+    "Mount Dulang-dulang",
+    "Mount Pulag",
+    "Mount Mayon",
+    "Mount Apo"
+   ],
+   "a": 3,
+   "r": "Mount Apo in Mindanao is the highest at about 2,954 m.",
+   "w": [
+    "Dulang-dulang is the second highest.",
+    "Mount Pulag is the highest in Luzon.",
+    "Mayon is a famous volcano but not the highest.",
+    null
+   ],
+   "tip": "Apo (Mindanao) highest; Pulag (Luzon) highest in Luzon."
+  },
+  {
+   "id": "ss027",
+   "t": "Geography",
+   "d": "average",
+   "q": "The longest river in the Philippines is the:",
+   "c": [
+    "Pasig River",
+    "Cagayan River",
+    "Agusan River",
+    "Pampanga River"
+   ],
+   "a": 1,
+   "r": "The Cagayan River in northern Luzon is the longest and largest by drainage basin.",
+   "w": [
+    "The Pasig is short and flows through Manila.",
+    null,
+    "The Agusan is the longest in Mindanao but second overall.",
+    "The Pampanga is shorter."
+   ],
+   "tip": "Cagayan River = longest."
+  },
+  {
+   "id": "ss028",
+   "t": "Geography",
+   "d": "average",
+   "q": "The largest lake in the Philippines is:",
+   "c": [
+    "Taal Lake",
+    "Lake Lanao",
+    "Laguna de Bay",
+    "Lake Sebu"
+   ],
+   "a": 2,
+   "r": "Laguna de Bay is the largest lake by area.",
+   "w": [
+    "Taal Lake contains Taal Volcano.",
+    "Lake Lanao is the second largest and the largest in Mindanao.",
+    null,
+    "Lake Sebu is much smaller."
+   ],
+   "tip": "Laguna de Bay = largest; Lanao = 2nd."
+  },
+  {
+   "id": "ss029",
+   "t": "Geography",
+   "d": "average",
+   "q": "Lines of latitude measure distance:",
+   "c": [
+    "North or south of the equator",
+    "East or west of the Prime Meridian",
+    "From the International Date Line only",
+    "From the North Pole only"
+   ],
+   "a": 0,
+   "r": "Latitude lines (parallels) run east–west and measure north–south position.",
+   "w": [
+    null,
+    "Longitude measures east–west position.",
+    "The Date Line is a reference for longitude and days.",
+    "Latitude is measured from the equator."
+   ],
+   "tip": "Latitude = ladder rungs (N/S); longitude = long lines (E/W)."
+  },
+  {
+   "id": "ss030",
+   "t": "Geography",
+   "d": "average",
+   "q": "Which of the seven continents is the largest by land area?",
+   "c": [
+    "Africa",
+    "Asia",
+    "North America",
+    "Antarctica"
+   ],
+   "a": 1,
+   "r": "Asia is the largest continent by area and population.",
+   "w": [
+    "Africa is second.",
+    null,
+    "North America is third.",
+    "Antarctica is fifth."
+   ],
+   "tip": "Asia > Africa > N. America > S. America > Antarctica > Europe > Australia."
+  },
+  {
+   "id": "ss031",
+   "t": "World history",
+   "d": "average",
+   "q": "Mesopotamia, one of the earliest civilizations, developed between which two rivers?",
+   "c": [
+    "Huang He and Yangtze",
+    "Nile and Congo",
+    "Indus and Ganges",
+    "Tigris and Euphrates"
+   ],
+   "a": 3,
+   "r": "“Mesopotamia” means “land between the rivers,” the Tigris and Euphrates.",
+   "w": [
+    "Chinese civilization began along the Huang He.",
+    "Egypt developed along the Nile.",
+    "The Indus Valley civilization was along the Indus.",
+    null
+   ],
+   "tip": "Mesopotamia: Sumer, cuneiform, Code of Hammurabi."
+  },
+  {
+   "id": "ss032",
+   "t": "World history",
+   "d": "average",
+   "q": "The Code of Hammurabi is known for the principle of:",
+   "c": [
+    "Equal rights for all",
+    "Separation of church and state",
+    "“An eye for an eye”",
+    "Democracy"
+   ],
+   "a": 2,
+   "r": "Hammurabi's code from Babylon applied retributive justice.",
+   "w": [
+    "The code gave different penalties by class.",
+    "Separation of church and state is a modern idea.",
+    null,
+    "Democracy came from Athens."
+   ],
+   "tip": "Hammurabi = Babylon, written law, retributive justice."
+  },
+  {
+   "id": "ss033",
+   "t": "World history",
+   "d": "average",
+   "q": "Democracy first developed in which ancient city-state?",
+   "c": [
+    "Sparta",
+    "Athens",
+    "Rome",
+    "Babylon"
+   ],
+   "a": 1,
+   "r": "Athens developed direct democracy in the 5th century BCE.",
+   "w": [
+    "Sparta was a military oligarchy.",
+    null,
+    "Rome developed a republic.",
+    "Babylon was a monarchy."
+   ],
+   "tip": "Athens = democracy; Rome = republic."
+  },
+  {
+   "id": "ss034",
+   "t": "World history",
+   "d": "average",
+   "q": "The period of renewed interest in classical learning and art in Europe (14th–17th centuries) is the:",
+   "c": [
+    "Industrial Revolution",
+    "Reformation",
+    "Renaissance",
+    "Enlightenment"
+   ],
+   "a": 2,
+   "r": "The Renaissance (“rebirth”) began in Italy and produced Leonardo da Vinci and Michelangelo.",
+   "w": [
+    "The Industrial Revolution began in 18th-century Britain.",
+    "The Reformation was a religious movement started by Martin Luther.",
+    null,
+    "The Enlightenment (18th century) emphasized reason."
+   ],
+   "tip": "Renaissance = rebirth of art and learning."
+  },
+  {
+   "id": "ss035",
+   "t": "World history",
+   "d": "average",
+   "q": "Who started the Protestant Reformation by posting the 95 Theses in 1517?",
+   "c": [
+    "Ignatius of Loyola",
+    "John Calvin",
+    "Henry VIII",
+    "Martin Luther"
+   ],
+   "a": 3,
+   "r": "Luther criticized the sale of indulgences.",
+   "w": [
+    "Loyola founded the Jesuits during the Counter-Reformation.",
+    "Calvin was a later reformer in Geneva.",
+    "Henry VIII founded the Church of England.",
+    null
+   ],
+   "tip": "1517 Luther; Jesuits = Counter-Reformation."
+  },
+  {
+   "id": "ss036",
+   "t": "World history",
+   "d": "average",
+   "q": "The Industrial Revolution began in the 18th century in:",
+   "c": [
+    "Great Britain",
+    "France",
+    "Germany",
+    "United States"
+   ],
+   "a": 0,
+   "r": "Britain had coal, iron, capital and colonies, and it led in steam power and textile machines.",
+   "w": [
+    null,
+    "France industrialized later.",
+    "Germany industrialized in the 19th century.",
+    "The US industrialized after Britain."
+   ],
+   "tip": "Industrial Revolution: Britain, steam engine (James Watt)."
+  },
+  {
+   "id": "ss037",
+   "t": "World history",
+   "d": "average",
+   "q": "The assassination of Archduke Franz Ferdinand in 1914 triggered:",
+   "c": [
+    "World War II",
+    "World War I",
+    "The French Revolution",
+    "The Cold War"
+   ],
+   "a": 1,
+   "r": "His assassination in Sarajevo set off the alliances that led to WWI.",
+   "w": [
+    "WWII began in 1939 with Germany's invasion of Poland.",
+    null,
+    "The French Revolution began in 1789.",
+    "The Cold War followed WWII."
+   ],
+   "tip": "WWI: 1914–1918; WWII: 1939–1945."
+  },
+  {
+   "id": "ss038",
+   "t": "World history",
+   "d": "average",
+   "q": "The international organization founded in 1945 to maintain world peace is the:",
+   "c": [
+    "ASEAN",
+    "League of Nations",
+    "NATO",
+    "United Nations"
+   ],
+   "a": 3,
+   "r": "The UN was founded in 1945 after WWII; the Philippines is a founding member.",
+   "w": [
+    "ASEAN (1967) is a regional organization.",
+    "The League of Nations (1920) failed to prevent WWII.",
+    "NATO (1949) is a military alliance.",
+    null
+   ],
+   "tip": "UN 1945, replaced the League of Nations."
+  },
+  {
+   "id": "ss039",
+   "t": "World history",
+   "d": "average",
+   "q": "ASEAN was established in 1967 through the:",
+   "c": [
+    "Jakarta Accord",
+    "Manila Declaration",
+    "Bangkok Declaration",
+    "Kuala Lumpur Treaty"
+   ],
+   "a": 2,
+   "r": "The Bangkok Declaration founded ASEAN with five members: Indonesia, Malaysia, Philippines, Singapore and Thailand.",
+   "w": [
+    "This is not the founding document.",
+    "There is no ASEAN-founding Manila Declaration.",
+    null,
+    "This is not the founding document."
+   ],
+   "tip": "ASEAN: 1967, Bangkok, 5 founders; now 11 members with Timor-Leste."
+  },
+  {
+   "id": "ss040",
+   "t": "World history",
+   "d": "average",
+   "q": "The Cold War was a period of tension mainly between:",
+   "c": [
+    "The United States and the Soviet Union",
+    "Germany and France",
+    "Japan and China",
+    "Britain and Spain"
+   ],
+   "a": 0,
+   "r": "The Cold War (about 1947–1991) was a political and ideological rivalry between the US and USSR.",
+   "w": [
+    null,
+    "Germany and France were Western allies during the Cold War.",
+    "Japan and China were not the main rivals.",
+    "Britain and Spain were not the main rivals."
+   ],
+   "tip": "Cold War ended with the USSR's collapse in 1991."
+  },
+  {
+   "id": "ss041",
+   "t": "Economics",
+   "d": "average",
+   "q": "The basic economic problem that all societies face is:",
+   "c": [
+    "Unemployment",
+    "Inflation",
+    "Scarcity",
+    "Trade deficit"
+   ],
+   "a": 2,
+   "r": "Scarcity means unlimited wants but limited resources, so choices must be made.",
+   "w": [
+    "Unemployment is one economic issue.",
+    "Inflation is one economic issue, not the basic problem.",
+    null,
+    "A trade deficit is an issue in international trade."
+   ],
+   "tip": "Scarcity → choice → opportunity cost."
+  },
+  {
+   "id": "ss042",
+   "t": "Economics",
+   "d": "average",
+   "q": "The value of the next best alternative given up when making a choice is called:",
+   "c": [
+    "Opportunity cost",
+    "Sunk cost",
+    "Marginal cost",
+    "Fixed cost"
+   ],
+   "a": 0,
+   "r": "Opportunity cost is what you sacrifice by choosing one option over another.",
+   "w": [
+    null,
+    "Sunk cost is a past cost that cannot be recovered.",
+    "Marginal cost is the cost of producing one more unit.",
+    "Fixed cost does not change with output."
+   ],
+   "tip": "Opportunity cost = next best option forgone."
+  },
+  {
+   "id": "ss043",
+   "t": "Economics",
+   "d": "average",
+   "q": "According to the law of demand, when the price of a good increases, the quantity demanded:",
+   "c": [
+    "Increases",
+    "Decreases",
+    "Stays the same",
+    "Doubles"
+   ],
+   "a": 1,
+   "r": "Price and quantity demanded are inversely related, other factors held constant.",
+   "w": [
+    "Higher price reduces quantity demanded.",
+    null,
+    "Demand responds to price.",
+    "There is no fixed doubling rule."
+   ],
+   "tip": "Demand: inverse. Supply: direct."
+  },
+  {
+   "id": "ss044",
+   "t": "Economics",
+   "d": "average",
+   "q": "According to the law of supply, when price rises, the quantity supplied:",
+   "c": [
+    "Becomes zero",
+    "Decreases",
+    "Stays the same",
+    "Increases"
+   ],
+   "a": 3,
+   "r": "Producers supply more at higher prices because of greater profit.",
+   "w": [
+    "Higher prices encourage more supply.",
+    "That describes demand's response.",
+    "Supply responds to price.",
+    null
+   ],
+   "tip": "Supply and price move in the same direction."
+  },
+  {
+   "id": "ss045",
+   "t": "Economics",
+   "d": "average",
+   "q": "A market with only one seller and no close substitutes is a:",
+   "c": [
+    "Perfect competition",
+    "Oligopoly",
+    "Monopoly",
+    "Monopsony"
+   ],
+   "a": 2,
+   "r": "A monopoly has a single seller controlling supply.",
+   "w": [
+    "Perfect competition has many sellers of identical goods.",
+    "An oligopoly has a few large sellers.",
+    null,
+    "A monopsony has only one buyer."
+   ],
+   "tip": "Mono-poly = one seller; mono-psony = one buyer."
+  },
+  {
+   "id": "ss046",
+   "t": "Economics",
+   "d": "average",
+   "q": "A general and sustained rise in the price level is called:",
+   "c": [
+    "Deflation",
+    "Inflation",
+    "Recession",
+    "Depreciation"
+   ],
+   "a": 1,
+   "r": "Inflation reduces purchasing power.",
+   "w": [
+    "Deflation is a general fall in prices.",
+    null,
+    "A recession is a decline in economic activity.",
+    "Depreciation is a loss in value of an asset or currency."
+   ],
+   "tip": "Inflation → peso buys less."
+  },
+  {
+   "id": "ss047",
+   "t": "Economics",
+   "d": "average",
+   "q": "Gross Domestic Product (GDP) measures the total value of:",
+   "c": [
+    "Final goods and services produced within a country in a period",
+    "All goods produced by citizens abroad only",
+    "Government spending only",
+    "Imports minus exports"
+   ],
+   "a": 0,
+   "r": "GDP counts final output produced inside the country's borders.",
+   "w": [
+    null,
+    "Output of citizens abroad is part of GNI/GNP, not GDP.",
+    "Government spending is only one part of GDP.",
+    "Net exports are exports minus imports, one part of GDP."
+   ],
+   "tip": "GDP = within borders; GNI = by citizens, wherever."
+  },
+  {
+   "id": "ss048",
+   "t": "Economics",
+   "d": "average",
+   "q": "The central monetary authority of the Philippines is the:",
+   "c": [
+    "Bureau of Internal Revenue",
+    "Department of Finance",
+    "Land Bank of the Philippines",
+    "Bangko Sentral ng Pilipinas"
+   ],
+   "a": 3,
+   "r": "The BSP manages monetary policy, issues currency and supervises banks.",
+   "w": [
+    "The BIR collects taxes.",
+    "The DOF handles fiscal policy.",
+    "Land Bank is a government-owned bank.",
+    null
+   ],
+   "tip": "BSP = monetary policy; DOF/DBM = fiscal."
+  },
+  {
+   "id": "ss049",
+   "t": "Economics",
+   "d": "average",
+   "q": "Government decisions on taxes and spending to influence the economy are called:",
+   "c": [
+    "Trade policy",
+    "Monetary policy",
+    "Fiscal policy",
+    "Labor policy"
+   ],
+   "a": 2,
+   "r": "Fiscal policy uses government taxation and spending.",
+   "w": [
+    "Trade policy is about imports and exports.",
+    "Monetary policy uses money supply and interest rates (BSP).",
+    null,
+    "Labor policy is about workers."
+   ],
+   "tip": "Fiscal = taxes and spending; monetary = interest and money."
+  },
+  {
+   "id": "ss050",
+   "t": "Economics",
+   "d": "average",
+   "q": "The economic system where the government owns and controls the means of production is:",
+   "c": [
+    "Laissez-faire",
+    "Market economy",
+    "Traditional economy",
+    "Command economy"
+   ],
+   "a": 3,
+   "r": "In a command economy, the state plans production and prices.",
+   "w": [
+    "Laissez-faire means minimal government interference.",
+    "A market economy relies on private ownership and prices.",
+    "A traditional economy is based on customs.",
+    null
+   ],
+   "tip": "Command = state; market = private; mixed = both."
+  },
+  {
+   "id": "ss051",
+   "t": "Sociology",
+   "d": "average",
+   "q": "The process by which individuals learn the norms and values of their society is:",
+   "c": [
+    "Acculturation",
+    "Socialization",
+    "Assimilation",
+    "Diffusion"
+   ],
+   "a": 1,
+   "r": "Socialization happens through family, school, peers, media and religion.",
+   "w": [
+    "Acculturation is adopting traits from another culture through contact.",
+    null,
+    "Assimilation is fully absorbing into another culture.",
+    "Diffusion is the spread of culture traits."
+   ],
+   "tip": "Family = primary agent of socialization."
+  },
+  {
+   "id": "ss052",
+   "t": "Sociology",
+   "d": "average",
+   "q": "Judging another culture by the standards of one's own culture is:",
+   "c": [
+    "Ethnocentrism",
+    "Cultural relativism",
+    "Xenocentrism",
+    "Multiculturalism"
+   ],
+   "a": 0,
+   "r": "Ethnocentrism views one's own culture as superior.",
+   "w": [
+    null,
+    "Cultural relativism judges a culture by its own standards.",
+    "Xenocentrism prefers foreign culture over one's own.",
+    "Multiculturalism values diverse cultures."
+   ],
+   "tip": "Ethno = own; xeno = foreign."
+  },
+  {
+   "id": "ss053",
+   "t": "Sociology",
+   "d": "average",
+   "q": "The Filipino value of returning a favor out of a sense of obligation is:",
+   "c": [
+    "Pakikisama",
+    "Hiya",
+    "Bahala na",
+    "Utang na loob"
+   ],
+   "a": 3,
+   "r": "Utang na loob is a debt of gratitude that must be repaid.",
+   "w": [
+    "Pakikisama is getting along with the group.",
+    "Hiya is a sense of shame or propriety.",
+    "Bahala na is fatalism or leaving things to fate.",
+    null
+   ],
+   "tip": "Utang na loob = reciprocity."
+  },
+  {
+   "id": "ss054",
+   "t": "Sociology",
+   "d": "average",
+   "q": "Material culture includes:",
+   "c": [
+    "Tools, clothing and buildings",
+    "Beliefs and values",
+    "Language and norms",
+    "Customs and traditions"
+   ],
+   "a": 0,
+   "r": "Material culture consists of physical objects people make and use.",
+   "w": [
+    null,
+    "Beliefs are nonmaterial culture.",
+    "Language and norms are nonmaterial.",
+    "Customs are nonmaterial."
+   ],
+   "tip": "Material = tangible; nonmaterial = ideas."
+  },
+  {
+   "id": "ss055",
+   "t": "Anthropology",
+   "d": "average",
+   "q": "The study of human cultures through direct, long-term observation and participation is:",
+   "c": [
+    "Paleontology",
+    "Archaeology",
+    "Ethnography",
+    "Linguistics"
+   ],
+   "a": 2,
+   "r": "Ethnography involves fieldwork and participant observation.",
+   "w": [
+    "Paleontology studies fossils.",
+    "Archaeology studies past cultures through material remains.",
+    null,
+    "Linguistics studies language."
+   ],
+   "tip": "Ethnography = participant observation."
+  },
+  {
+   "id": "ss056",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The Tabon Man fossils were found in:",
+   "c": [
+    "Cagayan",
+    "Palawan",
+    "Bohol",
+    "Rizal"
+   ],
+   "a": 1,
+   "r": "The Tabon Caves in Quezon, Palawan, contain human remains dated to tens of thousands of years ago.",
+   "w": [
+    "Cagayan's Callao Cave yielded Homo luzonensis.",
+    null,
+    "Bohol is not the site.",
+    "Rizal province is not the site."
+   ],
+   "tip": "Tabon Man = Palawan; Homo luzonensis = Callao Cave, Cagayan."
+  },
+  {
+   "id": "ss057",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The oldest known written document found in the Philippines, dated 900 CE, is the:",
+   "c": [
+    "Calatagan Pot",
+    "Butuan Boat",
+    "Manunggul Jar",
+    "Laguna Copperplate Inscription"
+   ],
+   "a": 3,
+   "r": "The Laguna Copperplate Inscription records the cancellation of a debt.",
+   "w": [
+    "The Calatagan Pot has an inscription but is not dated to 900 CE.",
+    "The Butuan Boat (balangay) is a boat, not a document.",
+    "The Manunggul Jar is a burial jar from Palawan.",
+    null
+   ],
+   "tip": "Laguna Copperplate = 900 CE, debt record."
+  },
+  {
+   "id": "ss058",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The Manunggul Jar, a secondary burial jar from Palawan, shows two figures on a boat. It represents:",
+   "c": [
+    "A fishing expedition",
+    "The journey of the soul to the afterlife",
+    "A royal wedding",
+    "Trade with China"
+   ],
+   "a": 1,
+   "r": "The jar's lid shows a “ship of the dead,” reflecting early beliefs in an afterlife.",
+   "w": [
+    "It is a burial symbol, not fishing.",
+    null,
+    "It is not a wedding scene.",
+    "It is not about trade."
+   ],
+   "tip": "Manunggul Jar = afterlife belief."
+  },
+  {
+   "id": "ss059",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Who led the 1898 First Philippine Republic's constitutional convention, known as the Malolos Congress?",
+   "c": [
+    "Jose Rizal",
+    "Andres Bonifacio",
+    "Pedro Paterno (president of the Congress)",
+    "Antonio Luna"
+   ],
+   "a": 2,
+   "r": "Pedro Paterno served as president of the Malolos Congress; Felipe Calderón was a main author of the Malolos Constitution.",
+   "w": [
+    "Rizal was executed in 1896.",
+    "Bonifacio was executed in 1897.",
+    null,
+    "Luna was a general, not head of the Congress."
+   ],
+   "tip": "Malolos Congress: Paterno (president); Calderón (main author)."
+  },
+  {
+   "id": "ss060",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The Philippine–American War began in:",
+   "c": [
+    "1899",
+    "1898",
+    "1902",
+    "1896"
+   ],
+   "a": 0,
+   "r": "Hostilities began on February 4, 1899.",
+   "w": [
+    null,
+    "In 1898, the conflict was with Spain.",
+    "1902 is when the US declared the war over.",
+    "1896 is the start of the revolution against Spain."
+   ],
+   "tip": "1899–1902 Philippine–American War."
+  },
+  {
+   "id": "ss061",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Which American teachers arrived in 1901 aboard the USAT Thomas to set up public schools?",
+   "c": [
+    "Thomasites",
+    "Jesuits",
+    "Peace Corps",
+    "Recollects"
+   ],
+   "a": 0,
+   "r": "About 500 American teachers, the Thomasites, established the public school system using English.",
+   "w": [
+    null,
+    "The Jesuits are Catholic missionaries.",
+    "The Peace Corps began in 1961.",
+    "The Recollects were Spanish friars."
+   ],
+   "tip": "Thomasites 1901 = public education in English."
+  },
+  {
+   "id": "ss062",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The Death March in 1942 started from:",
+   "c": [
+    "Manila",
+    "Corregidor",
+    "Leyte",
+    "Bataan"
+   ],
+   "a": 3,
+   "r": "After the fall of Bataan, Filipino and American prisoners were forced to march to Capas, Tarlac.",
+   "w": [
+    "Manila was occupied but was not the starting point.",
+    "Corregidor fell a month later.",
+    "Leyte was where MacArthur landed in 1944.",
+    null
+   ],
+   "tip": "April 9 = Araw ng Kagitingan (Fall of Bataan)."
+  },
+  {
+   "id": "ss063",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Who was the first female President of the Philippines?",
+   "c": [
+    "Gloria Macapagal Arroyo",
+    "Corazon Aquino",
+    "Imelda Marcos",
+    "Leni Robredo"
+   ],
+   "a": 1,
+   "r": "Corazon Aquino served from 1986 to 1992 and was the first female president in Asia.",
+   "w": [
+    "Arroyo was the second female president.",
+    null,
+    "Imelda Marcos was First Lady.",
+    "Robredo was Vice President."
+   ],
+   "tip": "Cory Aquino (1986) = first female president."
+  },
+  {
+   "id": "ss064",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "Diego Silang's revolt in Ilocos took place during the British occupation of Manila in:",
+   "c": [
+    "1521",
+    "1872",
+    "1762",
+    "1896"
+   ],
+   "a": 2,
+   "r": "The British occupied Manila in 1762–1764 during the Seven Years' War; Silang revolted at that time.",
+   "w": [
+    "1521 is Magellan's arrival.",
+    "1872 is GOMBURZA.",
+    null,
+    "1896 is the Philippine Revolution."
+   ],
+   "tip": "British occupation of Manila: 1762–1764."
+  },
+  {
+   "id": "ss065",
+   "t": "Philippine history",
+   "d": "average",
+   "q": "The longest revolt in Philippine history, lasting 85 years, was led by:",
+   "c": [
+    "Francisco Dagohoy",
+    "Diego Silang",
+    "Apolinario dela Cruz",
+    "Lakandula"
+   ],
+   "a": 0,
+   "r": "Dagohoy's revolt in Bohol (1744–1829) started over a priest's refusal to give his brother a Christian burial.",
+   "w": [
+    null,
+    "Silang's revolt was brief.",
+    "Hermano Pule's (Apolinario dela Cruz) revolt was religious, in 1840–1841.",
+    "Lakandula led a short revolt in 1574."
+   ],
+   "tip": "Dagohoy (Bohol) = longest revolt."
+  },
+  {
+   "id": "ss066",
+   "t": "Geography",
+   "d": "average",
+   "q": "The time zone of the Philippines is:",
+   "c": [
+    "UTC+7",
+    "UTC+8",
+    "UTC+9",
+    "UTC−8"
+   ],
+   "a": 1,
+   "r": "Philippine Standard Time is UTC+8.",
+   "w": [
+    "UTC+7 is used by Thailand and Vietnam.",
+    null,
+    "UTC+9 is used by Japan and Korea.",
+    "UTC−8 is US Pacific Standard Time."
+   ],
+   "tip": "PST (Philippines) = UTC+8."
+  },
+  {
+   "id": "ss067",
+   "t": "Geography",
+   "d": "average",
+   "q": "A map that shows elevation using contour lines is a:",
+   "c": [
+    "Thematic map of population",
+    "Political map",
+    "Topographic map",
+    "Road map"
+   ],
+   "a": 2,
+   "r": "Topographic maps show landforms and elevation with contour lines.",
+   "w": [
+    "Thematic maps show one topic, like population.",
+    "Political maps show boundaries.",
+    null,
+    "Road maps show routes."
+   ],
+   "tip": "Contour lines close together = steep slope."
+  },
+  {
+   "id": "ss068",
+   "t": "Geography",
+   "d": "average",
+   "q": "The Philippines is bounded on the east by the:",
+   "c": [
+    "Sulu Sea",
+    "West Philippine Sea",
+    "Celebes Sea",
+    "Philippine Sea (Pacific Ocean)"
+   ],
+   "a": 3,
+   "r": "The Philippine Sea, part of the Pacific, lies to the east.",
+   "w": [
+    "The Sulu Sea is in the southwest, inside the archipelago.",
+    "The West Philippine Sea is to the west.",
+    "The Celebes Sea is to the south.",
+    null
+   ],
+   "tip": "East: Philippine Sea; West: WPS; South: Celebes Sea; North: Bashi Channel."
+  },
+  {
+   "id": "ss069",
+   "t": "Contemporary issues",
+   "d": "average",
+   "q": "In 2016, the Permanent Court of Arbitration ruled in favor of the Philippines in its case against:",
+   "c": [
+    "China, over the South China Sea",
+    "Malaysia, over Sabah",
+    "Vietnam, over the Spratlys",
+    "Japan, over war reparations"
+   ],
+   "a": 0,
+   "r": "The 2016 arbitral award found that China's “nine-dash line” claim had no legal basis under UNCLOS.",
+   "w": [
+    null,
+    "The Sabah claim has not been decided by the PCA.",
+    "The case was not against Vietnam.",
+    "The case was not about Japan."
+   ],
+   "tip": "2016 arbitral award: Philippines v. China (UNCLOS)."
+  },
+  {
+   "id": "ss070",
+   "t": "Contemporary issues",
+   "d": "average",
+   "q": "The UN Sustainable Development Goals (SDGs) are to be achieved by the year:",
+   "c": [
+    "2025",
+    "2015",
+    "2030",
+    "2050"
+   ],
+   "a": 2,
+   "r": "The 17 SDGs were adopted in 2015 with a target year of 2030.",
+   "w": [
+    "2025 is not the target.",
+    "2015 was the end of the Millennium Development Goals.",
+    null,
+    "2050 is a common climate target, not the SDG deadline."
+   ],
+   "tip": "17 SDGs, 2015–2030."
+  },
+  {
+   "id": "ss071",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "Philippine citizenship under the 1987 Constitution follows mainly the principle of:",
+   "c": [
+    "Dual allegiance",
+    "Jus soli (by place of birth)",
+    "Naturalization only",
+    "Jus sanguinis (by blood)"
+   ],
+   "a": 3,
+   "r": "A person is a natural-born Filipino if either parent is a Filipino citizen, regardless of place of birth.",
+   "w": [
+    "The Constitution says dual allegiance is inimical to national interest.",
+    "Being born in the Philippines alone does not make one a citizen.",
+    "Naturalization is one way, but not the main principle.",
+    null
+   ],
+   "tip": "Philippines = jus sanguinis; USA = jus soli."
+  },
+  {
+   "id": "ss072",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "Which right protects a person from being forced to testify against himself or herself?",
+   "c": [
+    "Right to bail",
+    "Right against self-incrimination",
+    "Right to travel",
+    "Freedom of religion"
+   ],
+   "a": 1,
+   "r": "Article III, Section 17: no person shall be compelled to be a witness against himself.",
+   "w": [
+    "Bail is a right to temporary liberty.",
+    null,
+    "The right to travel is about movement.",
+    "Freedom of religion is about worship."
+   ],
+   "tip": "Miranda rights include the right to remain silent."
+  },
+  {
+   "id": "ss073",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "The writ that orders a person detaining another to bring the detainee before the court is:",
+   "c": [
+    "Mandamus",
+    "Habeas corpus",
+    "Certiorari",
+    "Amparo"
+   ],
+   "a": 1,
+   "r": "Habeas corpus protects against illegal detention.",
+   "w": [
+    "Mandamus compels an official to perform a duty.",
+    null,
+    "Certiorari reviews acts done with grave abuse of discretion.",
+    "Amparo protects the right to life, liberty and security against threats."
+   ],
+   "tip": "Habeas corpus = “produce the body.”"
+  },
+  {
+   "id": "ss074",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "The constitutional commission in charge of elections is the:",
+   "c": [
+    "Commission on Human Rights",
+    "Civil Service Commission",
+    "Commission on Audit",
+    "COMELEC"
+   ],
+   "a": 3,
+   "r": "COMELEC enforces election laws.",
+   "w": [
+    "CHR investigates human rights violations; it is not one of the three constitutional commissions in Art. IX.",
+    "The CSC handles government personnel.",
+    "COA audits government funds.",
+    null
+   ],
+   "tip": "Art. IX: CSC, COMELEC, COA."
+  },
+  {
+   "id": "ss075",
+   "t": "Philippine government",
+   "d": "average",
+   "q": "Suffrage in the Philippines may be exercised by citizens who are at least:",
+   "c": [
+    "15 years old",
+    "21 years old",
+    "18 years old",
+    "16 years old"
+   ],
+   "a": 2,
+   "r": "Article V requires voters to be at least 18 and residents for the required period.",
+   "w": [
+    "15 is the minimum for SK voting, not national elections.",
+    "21 was the old voting age.",
+    null,
+    "16 is not the national voting age."
+   ],
+   "tip": "Voter: 18+, resident of PH 1 year, of the place 6 months."
+  },
+  {
+   "id": "ss076",
+   "t": "Political science",
+   "d": "average",
+   "q": "Which thinker proposed the social contract theory in which people give up some freedoms to a ruler to escape a “nasty, brutish and short” life?",
+   "c": [
+    "Thomas Hobbes",
+    "John Locke",
+    "Jean-Jacques Rousseau",
+    "Niccolò Machiavelli"
+   ],
+   "a": 0,
+   "r": "Hobbes argued in Leviathan for a strong sovereign to maintain order.",
+   "w": [
+    null,
+    "Locke emphasized natural rights to life, liberty and property.",
+    "Rousseau emphasized the general will.",
+    "Machiavelli wrote The Prince about power politics."
+   ],
+   "tip": "Hobbes (Leviathan), Locke (natural rights), Rousseau (general will)."
+  },
+  {
+   "id": "ss077",
+   "t": "Political science",
+   "d": "average",
+   "q": "Montesquieu is best known for proposing:",
+   "c": [
+    "The divine right of kings",
+    "Separation of powers",
+    "Communism",
+    "Utilitarianism"
+   ],
+   "a": 1,
+   "r": "In The Spirit of the Laws, Montesquieu argued for separating executive, legislative and judicial powers.",
+   "w": [
+    "Divine right is associated with absolute monarchs.",
+    null,
+    "Communism is associated with Marx.",
+    "Utilitarianism is associated with Bentham and Mill."
+   ],
+   "tip": "Montesquieu = three branches."
+  },
+  {
+   "id": "ss078",
+   "t": "Political science",
+   "d": "average",
+   "q": "The four elements of a state are:",
+   "c": [
+    "People, territory, government, sovereignty",
+    "People, laws, religion, culture",
+    "Territory, economy, military, flag",
+    "Government, constitution, president, congress"
+   ],
+   "a": 0,
+   "r": "A state needs a population, a defined territory, an organized government and sovereignty (independence).",
+   "w": [
+    null,
+    "Religion and culture are not essential elements.",
+    "These are not the four elements.",
+    "These are parts of government, not elements of a state."
+   ],
+   "tip": "State = people + territory + government + sovereignty."
+  },
+  {
+   "id": "ss079",
+   "t": "Economics",
+   "d": "average",
+   "q": "Taxes in which the rate increases as income increases are called:",
+   "c": [
+    "Indirect taxes",
+    "Regressive taxes",
+    "Proportional taxes",
+    "Progressive taxes"
+   ],
+   "a": 3,
+   "r": "Progressive taxes take a larger percentage from higher incomes, like the Philippine income tax.",
+   "w": [
+    "Indirect taxes, like VAT, are passed on to consumers.",
+    "Regressive taxes take a larger share from lower incomes.",
+    "Proportional taxes use one fixed rate.",
+    null
+   ],
+   "tip": "Income tax = progressive; VAT = often regressive in effect."
+  },
+  {
+   "id": "ss080",
+   "t": "Economics",
+   "d": "average",
+   "q": "The value-added tax (VAT) rate in the Philippines is:",
+   "c": [
+    "5%",
+    "10%",
+    "12%",
+    "20%"
+   ],
+   "a": 2,
+   "r": "The standard VAT rate is 12%.",
+   "w": [
+    "5% is not the VAT rate.",
+    "VAT was 10% before 2006.",
+    null,
+    "20% is not the VAT rate."
+   ],
+   "tip": "VAT = 12%."
+  },
+  {
+   "id": "ss081",
+   "t": "Economics",
+   "d": "average",
+   "q": "The economist known as the Father of Modern Economics, author of The Wealth of Nations, is:",
+   "c": [
+    "John Maynard Keynes",
+    "Karl Marx",
+    "Adam Smith",
+    "David Ricardo"
+   ],
+   "a": 2,
+   "r": "Adam Smith (1776) described the “invisible hand” of the market.",
+   "w": [
+    "Keynes argued for government spending in recessions.",
+    "Marx wrote Das Kapital.",
+    null,
+    "Ricardo developed comparative advantage."
+   ],
+   "tip": "Smith = invisible hand; Keynes = government spending."
+  },
+  {
+   "id": "ss082",
+   "t": "Economics",
+   "d": "average",
+   "q": "A country should specialize in producing goods it can make at a lower opportunity cost than others. This is the principle of:",
+   "c": [
+    "Absolute advantage",
+    "Comparative advantage",
+    "Protectionism",
+    "Import substitution"
+   ],
+   "a": 1,
+   "r": "Ricardo's comparative advantage explains gains from trade even when one country is better at everything.",
+   "w": [
+    "Absolute advantage is producing more with the same resources.",
+    null,
+    "Protectionism restricts trade.",
+    "Import substitution replaces imports with local products."
+   ],
+   "tip": "Comparative = lower opportunity cost."
+  },
+  {
+   "id": "ss083",
+   "t": "Economics",
+   "d": "average",
+   "q": "Money sent home by Overseas Filipino Workers is called:",
+   "c": [
+    "Remittances",
+    "Tariffs",
+    "Subsidies",
+    "Dividends"
+   ],
+   "a": 0,
+   "r": "OFW remittances are a major source of foreign exchange and household income.",
+   "w": [
+    null,
+    "Tariffs are taxes on imports.",
+    "Subsidies are government payments to support producers or consumers.",
+    "Dividends are profits paid to shareholders."
+   ],
+   "tip": "Remittances support consumption and the peso."
+  },
+  {
+   "id": "ss084",
+   "t": "Economics",
+   "d": "average",
+   "q": "The agrarian reform law of 1988 that redistributed agricultural lands is the:",
+   "c": [
+    "Rice Tariffication Law",
+    "Land Reform Code (RA 3844)",
+    "PD 27",
+    "Comprehensive Agrarian Reform Law (RA 6657)"
+   ],
+   "a": 3,
+   "r": "RA 6657 created the Comprehensive Agrarian Reform Program (CARP) under Corazon Aquino.",
+   "w": [
+    "The Rice Tariffication Law (RA 11203) is from 2019.",
+    "RA 3844 (1963) was under Macapagal.",
+    "PD 27 (1972) covered rice and corn lands under Marcos.",
+    null
+   ],
+   "tip": "CARP = RA 6657 (1988)."
+  },
+  {
+   "id": "ss085",
+   "t": "Sociology",
+   "d": "average",
+   "q": "Moving from a lower to a higher social class within one's lifetime is:",
+   "c": [
+    "Downward mobility",
+    "Horizontal mobility",
+    "Upward social mobility",
+    "Social stratification"
+   ],
+   "a": 2,
+   "r": "Upward mobility is a rise in social status.",
+   "w": [
+    "Downward mobility is a drop in status.",
+    "Horizontal mobility is a change of position at the same level.",
+    null,
+    "Stratification is the ranking of groups, not movement."
+   ],
+   "tip": "Education is a major path to upward mobility."
+  },
+  {
+   "id": "ss086",
+   "t": "Sociology",
+   "d": "average",
+   "q": "A family consisting of parents, children, grandparents and other relatives living together is a(n):",
+   "c": [
+    "Blended family",
+    "Nuclear family",
+    "Single-parent family",
+    "Extended family"
+   ],
+   "a": 3,
+   "r": "Extended families include relatives beyond the parents and children.",
+   "w": [
+    "A blended family includes stepparents or step-siblings.",
+    "A nuclear family is parents and children only.",
+    "A single-parent family has one parent.",
+    null
+   ],
+   "tip": "Extended family is common in the Philippines."
+  },
+  {
+   "id": "ss087",
+   "t": "Philippine culture",
+   "d": "average",
+   "q": "The Banaue Rice Terraces were built by the:",
+   "c": [
+    "Ifugao",
+    "Ibaloi",
+    "Kankanaey",
+    "Bontoc"
+   ],
+   "a": 0,
+   "r": "The Ifugao carved the terraces over 2,000 years ago; they are a UNESCO World Heritage Site.",
+   "w": [
+    null,
+    "The Ibaloi live mainly in Benguet.",
+    "The Kankanaey live in Benguet and Mountain Province.",
+    "The Bontoc have their own terraces in Mountain Province."
+   ],
+   "tip": "Ifugao Rice Terraces = UNESCO World Heritage Site."
+  },
+  {
+   "id": "ss088",
+   "t": "Philippine culture",
+   "d": "average",
+   "q": "The Hudhud chants, recognized by UNESCO as Intangible Cultural Heritage, belong to the:",
+   "c": [
+    "Maranao",
+    "Ifugao",
+    "T'boli",
+    "Tausug"
+   ],
+   "a": 1,
+   "r": "The Hudhud are Ifugao narrative chants sung during harvest and funerals.",
+   "w": [
+    "The Maranao are known for the Darangen epic.",
+    null,
+    "The T'boli are known for t'nalak weaving.",
+    "The Tausug are from Sulu."
+   ],
+   "tip": "Hudhud = Ifugao; Darangen = Maranao (both UNESCO)."
+  },
+  {
+   "id": "ss089",
+   "t": "Philippine culture",
+   "d": "average",
+   "q": "The T'boli of Lake Sebu are known for weaving a cloth from abaca fibers called:",
+   "c": [
+    "Piña",
+    "Inabel",
+    "T'nalak",
+    "Malong"
+   ],
+   "a": 2,
+   "r": "T'nalak is woven from abaca, with designs said to come from dreams.",
+   "w": [
+    "Piña is from pineapple fibers (Aklan).",
+    "Inabel is Ilocano handloom weaving.",
+    null,
+    "The malong is a tubular garment of Mindanao."
+   ],
+   "tip": "T'nalak = T'boli, “dream weavers.”"
+  },
+  {
+   "id": "ss090",
+   "t": "Contemporary issues",
+   "d": "average",
+   "q": "Globalization refers to:",
+   "c": [
+    "The increasing interconnection of economies, cultures and societies worldwide",
+    "The isolation of countries from trade",
+    "The rule of one global government",
+    "The decline of technology"
+   ],
+   "a": 0,
+   "r": "Globalization involves flows of goods, people, information and ideas across borders.",
+   "w": [
+    null,
+    "This is the opposite of globalization.",
+    "There is no single global government.",
+    "Technology drives globalization."
+   ],
+   "tip": "Globalization drivers: trade, technology, migration, media."
+  },
+  {
+   "id": "ss091",
+   "t": "Contemporary issues",
+   "d": "average",
+   "q": "The international agreement adopted in 2015 to limit global warming to well below 2 °C is the:",
+   "c": [
+    "Geneva Convention",
+    "Kyoto Protocol",
+    "Montreal Protocol",
+    "Paris Agreement"
+   ],
+   "a": 3,
+   "r": "The Paris Agreement aims to limit warming to well below 2 °C, ideally 1.5 °C.",
+   "w": [
+    "The Geneva Conventions are about the conduct of war.",
+    "Kyoto (1997) set binding targets for developed countries.",
+    "Montreal (1987) protects the ozone layer.",
+    null
+   ],
+   "tip": "Paris 2015 = climate; Montreal 1987 = ozone."
+  },
+  {
+   "id": "ss092",
+   "t": "Contemporary issues",
+   "d": "average",
+   "q": "Human trafficking is penalized in the Philippines under:",
+   "c": [
+    "RA 9262",
+    "RA 9208 as amended by RA 10364 and RA 11862",
+    "RA 7877",
+    "RA 10175"
+   ],
+   "a": 1,
+   "r": "RA 9208 (Anti-Trafficking in Persons Act), expanded by RA 10364 and RA 11862.",
+   "w": [
+    "RA 9262 is the Anti-VAWC law.",
+    null,
+    "RA 7877 is the Anti-Sexual Harassment Act.",
+    "RA 10175 is the Cybercrime Prevention Act."
+   ],
+   "tip": "Trafficking 9208; VAWC 9262; harassment 7877; cybercrime 10175."
+  },
+  {
+   "id": "ss093",
+   "t": "Teaching social studies",
+   "d": "average",
+   "q": "Students act out the roles of senators debating a bill. This strategy is:",
+   "c": [
+    "Programmed instruction",
+    "Lecture",
+    "Drill",
+    "Role playing / simulation"
+   ],
+   "a": 3,
+   "r": "Role playing and simulation let students experience processes like lawmaking.",
+   "w": [
+    "Programmed instruction is self-paced, step-by-step material.",
+    "In a lecture, the teacher talks.",
+    "Drill is repetition.",
+    null
+   ],
+   "tip": "Simulations build understanding of civic processes."
+  },
+  {
+   "id": "ss094",
+   "t": "Teaching social studies",
+   "d": "average",
+   "q": "Which source is a PRIMARY source for studying the Philippine Revolution?",
+   "c": [
+    "A 2020 textbook on Philippine history",
+    "A letter written by Emilio Jacinto in 1896",
+    "A documentary made in 2015",
+    "An encyclopedia article"
+   ],
+   "a": 1,
+   "r": "Primary sources are created by participants or witnesses at the time of the event.",
+   "w": [
+    "A textbook is a secondary source.",
+    null,
+    "A modern documentary is a secondary source.",
+    "An encyclopedia is a tertiary or secondary source."
+   ],
+   "tip": "Primary = firsthand, from the time; secondary = interpretation later."
+  },
+  {
+   "id": "ss095",
+   "t": "Teaching social studies",
+   "d": "average",
+   "q": "Teaching students to examine evidence, detect bias and compare accounts of a historical event develops:",
+   "c": [
+    "Handwriting skills",
+    "Rote memorization",
+    "Historical thinking and critical thinking",
+    "Physical fitness"
+   ],
+   "a": 2,
+   "r": "Historical thinking includes sourcing, contextualizing and corroborating evidence.",
+   "w": [
+    "This is unrelated to handwriting.",
+    "This is not memorization.",
+    null,
+    "This is unrelated to fitness."
+   ],
+   "tip": "Sourcing, contextualizing, corroborating, close reading."
+  },
+  {
+   "id": "ss096",
+   "t": "World history",
+   "d": "average",
+   "q": "The French Revolution's slogan was:",
+   "c": [
+    "Liberty, Equality, Fraternity",
+    "Peace, Land, Bread",
+    "Life, Liberty, Property",
+    "Unity, Faith, Discipline"
+   ],
+   "a": 0,
+   "r": "“Liberté, égalité, fraternité” became the motto of France.",
+   "w": [
+    null,
+    "“Peace, Land, Bread” was a slogan of the Russian Revolution.",
+    "“Life, Liberty, Property” is from Locke.",
+    "“Unity, Faith, Discipline” is Pakistan's motto."
+   ],
+   "tip": "French Revolution 1789: Liberty, Equality, Fraternity."
+  },
+  {
+   "id": "ss097",
+   "t": "World history",
+   "d": "average",
+   "q": "The Meiji Restoration (1868) transformed which country into a modern industrial power?",
+   "c": [
+    "Thailand",
+    "China",
+    "Korea",
+    "Japan"
+   ],
+   "a": 3,
+   "r": "The Meiji era ended shogun rule and modernized Japan rapidly.",
+   "w": [
+    "Thailand (Siam) modernized under its own kings.",
+    "China experienced the end of the Qing dynasty later.",
+    "Korea was annexed by Japan in 1910.",
+    null
+   ],
+   "tip": "Meiji = Japan's modernization."
+  },
+  {
+   "id": "ss098",
+   "t": "World history",
+   "d": "average",
+   "q": "Mahatma Gandhi led India's independence movement using:",
+   "c": [
+    "Military coups",
+    "Armed revolution",
+    "Nonviolent civil disobedience",
+    "Foreign invasion"
+   ],
+   "a": 2,
+   "r": "Gandhi's satyagraha used nonviolent resistance, like the Salt March.",
+   "w": [
+    "He did not lead coups.",
+    "Gandhi rejected armed violence.",
+    null,
+    "He did not rely on invasion."
+   ],
+   "tip": "Gandhi = satyagraha; India independent 1947."
+  },
+  {
+   "id": "ss099",
+   "t": "Geography",
+   "d": "average",
+   "q": "Which climate type does the Philippines have?",
+   "c": [
+    "Temperate",
+    "Tropical",
+    "Polar",
+    "Arid"
+   ],
+   "a": 1,
+   "r": "The Philippines has a tropical maritime climate with wet and dry seasons.",
+   "w": [
+    "Temperate climates have four seasons.",
+    null,
+    "Polar climates are very cold.",
+    "Arid climates are very dry."
+   ],
+   "tip": "Habagat = southwest monsoon (wet); amihan = northeast monsoon."
+  },
+  {
+   "id": "ss100",
+   "t": "Geography",
+   "d": "average",
+   "q": "The southwest monsoon that brings heavy rains to the Philippines from about June to September is called:",
+   "c": [
+    "Habagat",
+    "Amihan",
+    "El Niño",
+    "La Niña"
+   ],
+   "a": 0,
+   "r": "The habagat is the warm, moist southwest monsoon.",
+   "w": [
+    null,
+    "Amihan is the cool, dry northeast monsoon (November–February).",
+    "El Niño brings drought conditions.",
+    "La Niña brings above-normal rainfall but is not a monsoon."
+   ],
+   "tip": "Habagat = rain; amihan = cool breeze."
+  }
+ ]
+}
