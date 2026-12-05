@@ -8,7 +8,8 @@ import { accessUntil, peso } from "@/lib/payments/format";
 import { createCheckoutSession, PaymentProviderError } from "@/lib/payments/paymongo";
 import { emailReceipt } from "@/lib/payments/receipt-data";
 import { alertAdminsOfManualPayment } from "@/lib/payments/alerts";
-import { isValidReference, isWallet, normalizeReference } from "@/lib/payments/manual";
+import { isValidReference, isWallet, normalizeReference, sniffImage } from "@/lib/payments/manual";
+import { PROOF_MAX_BYTES } from "@/lib/payments/proof-limits";
 
 export type QuoteState = { code?: string; total?: number; discount?: number; error?: string } | null;
 export type BuyState = { error?: string } | null;
@@ -66,8 +67,23 @@ export async function submitQrPayment(_prev: SubmitState, form: FormData): Promi
   if (!/^[0-9a-f-]{36}$/i.test(paymentId)) return { error: "Payment not found." };
   if (!isWallet(wallet)) return { error: "Choose GCash or PalawanPay." };
   if (!isValidReference(reference)) return { error: "Enter the reference number exactly as shown on your receipt." };
+  // The receipt screenshot (already shrunk in the browser), if one was attached.
+  let proof: { base64: string; mime: string } | null = null;
+  const file = form.get("proof");
+  if (file instanceof File && file.size > 0) {
+    if (file.size > PROOF_MAX_BYTES) return { error: "That picture is too big. Please attach a screenshot." };
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    const mime = sniffImage(bytes);
+    if (!mime) return { error: "That picture could not be read. Please attach a PNG or JPG screenshot." };
+    proof = { base64: Buffer.from(bytes).toString("base64"), mime };
+  }
+  const ocr = normalizeReference(typeof form.get("ocr") === "string" ? (form.get("ocr") as string).slice(0, 60) : "");
   const supabase = await createClient();
-  const { error } = await supabase.rpc("submit_manual_payment", { p_payment_id: paymentId, p_wallet: wallet, p_reference: reference, p_payer_name: payer || null });
+  const { error } = await supabase.rpc("submit_manual_payment", {
+    p_payment_id: paymentId, p_wallet: wallet, p_reference: reference, p_payer_name: payer || null,
+    p_proof_base64: proof?.base64 ?? null, p_proof_mime: proof?.mime ?? null,
+    p_ocr_reference: proof && isValidReference(ocr) ? ocr : null,
+  });
   if (error) return { error: friendly(error.message) };
   const base = await siteUrl();
   after(() => alertAdminsOfManualPayment(paymentId, base));

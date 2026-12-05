@@ -69,7 +69,7 @@ update public.profiles set role = 'admin' where email = 'you@example.com';
 | `npm run e2e:study` | Browser test of the study app as visitor, free member and paid member (app + local Supabase running) |
 | `npm run e2e:audio` | Browser test of Listen mode, read-aloud and Settings (uses a fake speech engine) |
 | `npm run e2e:payments` | Browser test of buying: promo codes, checkout + webhook (via `e2e/mock-paymongo.cjs`, never the real PayMongo), receipts, 100% promo, device limit |
-| `npm run e2e:qr` | Browser test of GCash / PalawanPay QR payments: QR upload, submit reference, duplicate refused, admin approve / reject |
+| `npm run e2e:qr` | Browser test of GCash / PalawanPay QR payments: QR upload, receipt screenshot read, submit reference, duplicate refused, admin approve / reject |
 | `npm run e2e:mock` | Browser test of the mock exam (resume, submit, review, time-up) and the stats page |
 
 ## Deploying the database to a hosted Supabase project
@@ -114,6 +114,12 @@ keys are set; with no PayMongo key only the QR option is shown.
   database: `submit_manual_payment()`, `approve_manual_payment()`, `reject_manual_payment()`.
 - Optional email alert for each new submission: `PAYMENT_ALERT_EMAIL` (plus the Resend settings above).
 - The review-time promise shown to buyers is `APP.manualReviewTime` in `src/config/app.ts`.
+- Receipt screenshot (optional): the buyer's browser shrinks it to a JPEG under 400 KB and reads the
+  reference number from it with Tesseract (`src/lib/payments/read-reference.ts`, unit-tested), then the
+  buyer checks it. Tesseract's files are served from our own site (`public/ocr`, copied from
+  node_modules by `scripts/copy-ocr-assets.cjs` on install/build; not committed). Screenshots are kept in
+  `payment_proofs` (buyer + admins only, via `/api/proof/<payment>`) and deleted 60 days after the
+  payment was checked. The admin page shows each one and whether its reference matches what was typed.
 - Tests: `supabase/tests/rls_test.sql` (manual payment section) and `npm run e2e:qr`.
 
 Promo codes and manual grants/refunds are SQL for now (`promo_codes` table; `grant_access()`,

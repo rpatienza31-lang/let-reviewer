@@ -408,6 +408,32 @@ select pg_temp.check((select count(*) = 1 from public.payments where user_id = a
   and wallet = 'palawanpay' and method = 'palawanpay'), 'a rejected reference number can be submitted again (PalawanPay)');
 reset role; select set_config('request.jwt.claim.sub', '', true);
 
+-- ── Proof of payment (receipt screenshot) ──
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c2');
+select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = auth.uid() and status = 'pending'), 'palawanpay', '5555555555555', null, 'PGh0bWw+', 'image/jpeg')$$, 'proof: a file that is not a picture is refused');
+select pg_temp.must_fail($$select public.submit_manual_payment((select id from public.payments where user_id = auth.uid() and status = 'pending'), 'palawanpay', '5555555555555', null, '/9j/4AAQ', 'image/gif')$$, 'proof: only PNG / JPG / WebP');
+select pg_temp.must_fail($$insert into public.payment_proofs (payment_id, user_id, image_base64, mime) values ((select id from public.payments where user_id = auth.uid() and status = 'pending'), auth.uid(), '/9j/4AAQ', 'image/jpeg')$$, 'proof: members cannot write proofs directly');
+select public.submit_manual_payment((select id from public.payments where user_id = auth.uid() and status = 'pending'), 'palawanpay', '5555555555555', null, '/9j/4AAQSkZJRgABAQ==', 'image/jpeg', 'ref 5555 555 555555');
+select pg_temp.check((select count(*) = 1 from public.payment_proofs where user_id = auth.uid() and mime = 'image/jpeg' and ocr_reference = 'REF5555555555555'), 'proof: buyer sees their own screenshot and what was read');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c1');
+select pg_temp.check((select count(*) = 0 from public.payment_proofs), 'proof: other members cannot see it');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as(null);
+select pg_temp.check((select count(*) = 0 from public.payment_proofs), 'proof: visitors cannot see it');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.act_as('00000000-0000-0000-0000-00000000000a');
+select pg_temp.check((select count(*) = 1 from public.payment_proofs), 'proof: admins see it');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+update public.payments set reviewed_at = now() - interval '61 days' where reference_no = '5555555555555' and status = 'pending';
+insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000c3', 'qrbuyer3@test');
+update public.profiles set exam_id = 'beed' where email = 'qrbuyer3@test';
+select pg_temp.act_as('00000000-0000-0000-0000-0000000000c3');
+select * from public.start_purchase('beed-full');
+select public.submit_manual_payment((select id from public.payments where user_id = auth.uid()), 'gcash', '7777777777777');
+reset role; select set_config('request.jwt.claim.sub', '', true);
+select pg_temp.check((select count(*) = 0 from public.payment_proofs), 'proof: screenshots are deleted 60 days after checking');
+
 rollback;
 \o
 \echo 'All RLS tests passed.'

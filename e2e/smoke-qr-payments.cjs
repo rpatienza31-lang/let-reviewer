@@ -129,7 +129,20 @@ const REF2 = rev(stamp + 7).padEnd(13, "8").slice(0, 13);
     ok("buyer: QR page shows ₱499, account name, the QR image and a Save button");
 
     const paymentId = new URL(buyer.url()).searchParams.get("payment");
-    await buyer.getByRole("textbox", { name: "Reference number" }).fill(`${REF.slice(0, 4)} ${REF.slice(4, 7)} ${REF.slice(7)}`);
+    // A made-up GCash-style receipt screenshot: the browser reads the reference number from it.
+    const receiptPage = await browser.newPage({ viewport: { width: 400, height: 640 }, deviceScaleFactor: 2 });
+    await receiptPage.setContent(`<body style="font-family:sans-serif;margin:0;padding:32px;background:#fff;color:#222">
+      <h2 style="color:#0a5bd3">Sent via GCash</h2><p>EV* M.<br>+63 917 *** 1234</p><p>Amount <b style="float:right">499.00</b></p>
+      <p>Total Amount <b style="float:right">₱499.00</b></p><hr><p>Ref No. ${REF.slice(0, 4)} ${REF.slice(4, 7)} ${REF.slice(7)}<br>Jun 5, 2026 3:04 PM</p></body>`);
+    const receiptFile = path.join(os.tmpdir(), `receipt-${stamp}.png`);
+    await receiptPage.screenshot({ path: receiptFile });
+    await receiptPage.close();
+    await buyer.locator('input[type="file"]').setInputFiles(receiptFile);
+    await buyer.getByRole("img", { name: "Your receipt screenshot" }).waitFor();
+    await buyer.getByText(`We read ${REF}`).waitFor({ timeout: 60000 });
+    expect((await buyer.getByRole("textbox", { name: "Reference number" }).inputValue()) === REF, "reference filled from the screenshot");
+    await buyer.screenshot({ path: `${SHOTS}/qr-proof-read.png`, fullPage: true });
+    ok("buyer: attaches a receipt screenshot; the reference number is read from it and filled in");
     await buyer.getByLabel(/Name on the account/).fill("Juan D.");
     await buyer.getByRole("button", { name: "I’ve paid: send for checking" }).click();
     await buyer.waitForURL("**/unlock/success?payment=*");
@@ -144,6 +157,10 @@ const REF2 = rev(stamp + 7).padEnd(13, "8").slice(0, 13);
     await buyer.goto(BASE + `/unlock/pay?payment=${paymentId}`);
     await buyer.waitForURL("**/unlock/success?payment=*");
     ok("buyer: reference sent → “Payment sent for checking”; still free sample; owner emailed; can't resubmit");
+    expect(sql(`select mime || ':' || ocr_reference || ':' || (length(image_base64) < 560000) from payment_proofs where payment_id = '${paymentId}'`) === `image/jpeg:${REF}:true`,
+      "screenshot stored shrunk, with what was read");
+    expect((await buyer.request.get(BASE + `/api/proof/${paymentId}`)).status() === 200, "buyer can open their own screenshot");
+    ok("screenshot stored (JPEG, under 400 KB) with the reference read from it");
 
     // ── Another buyer can't reuse the reference ──
     const b2Ctx = await browser.newContext({ ...devices["Pixel 7"] });
@@ -152,6 +169,9 @@ const REF2 = rev(stamp + 7).padEnd(13, "8").slice(0, 13);
     await b2.goto(BASE + "/unlock");
     await b2.getByRole("button", { name: "Pay ₱499 by GCash QR" }).click();
     await b2.waitForURL("**/unlock/pay?payment=*");
+    expect((await b2.request.get(BASE + `/api/proof/${paymentId}`)).status() === 404, "another member can't open the screenshot");
+    expect((await fetch(BASE + `/api/proof/${paymentId}`)).status === 404, "a visitor can't open the screenshot");
+    ok("other members and visitors can't open someone's screenshot");
     await b2.getByRole("textbox", { name: "Reference number" }).fill(REF);
     await b2.getByRole("button", { name: "I’ve paid: send for checking" }).click();
     await b2.getByText("This reference number was already submitted.").waitFor();
@@ -166,6 +186,10 @@ const REF2 = rev(stamp + 7).padEnd(13, "8").slice(0, 13);
     await admin.getByText(REF, { exact: true }).waitFor();
     await admin.screenshot({ path: `${SHOTS}/qr-admin-queue.png`, fullPage: true });
     const item1 = admin.getByRole("listitem").filter({ hasText: REF });
+    await item1.getByText("✓ The screenshot shows the same reference number.").waitFor();
+    await until(() => item1.getByRole("img", { name: "Buyer's receipt screenshot" }).evaluate((el) => el.complete && el.naturalWidth > 0));
+    await admin.getByRole("listitem").filter({ hasText: REF2 }).getByText("No screenshot attached.").waitFor();
+    ok("admin: sees the screenshot and that its reference number matches");
     admin.once("dialog", (d) => d.accept());
     await item1.getByRole("button", { name: /Approve/ }).click();
     await admin.getByText("Waiting for you (1)").waitFor();

@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/copy-ocr-assets.cjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -19,15 +20,18 @@
     "e2e:mock": "node e2e/smoke-mock.cjs",
     "e2e:audio": "node e2e/smoke-audio.cjs",
     "e2e:payments": "node e2e/smoke-payments.cjs",
-    "e2e:qr": "node e2e/smoke-qr-payments.cjs"
+    "e2e:qr": "node e2e/smoke-qr-payments.cjs",
+    "postinstall": "node scripts/copy-ocr-assets.cjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
+    "@tesseract.js-data/eng": "^1.0.0",
     "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "server-only": "^0.0.1",
+    "tesseract.js": "^7.0.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {

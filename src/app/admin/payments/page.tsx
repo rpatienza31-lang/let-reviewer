@@ -62,6 +62,14 @@ async function emailsFor(ids: string[]) {
   return new Map(((data ?? []) as { id: string; email: string | null }[]).map((p) => [p.id, p.email ?? "—"]));
 }
 
+/** Which waiting payments have a receipt screenshot, and the reference the buyer's browser read from it. */
+async function proofsFor(ids: string[]) {
+  if (!ids.length) return new Map<string, string | null>();
+  const supabase = await createClient();
+  const { data } = await supabase.from("payment_proofs").select("payment_id, ocr_reference").in("payment_id", ids);
+  return new Map(((data ?? []) as { payment_id: string; ocr_reference: string | null }[]).map((p) => [p.payment_id, p.ocr_reference]));
+}
+
 async function Queue() {
   const supabase = await createClient();
   const [{ data: waitingData }, { data: doneData }] = await Promise.all([
@@ -70,7 +78,7 @@ async function Queue() {
   ]);
   const waiting = (waitingData ?? []) as unknown as Row[];
   const done = (doneData ?? []) as unknown as Row[];
-  const emails = await emailsFor([...new Set([...waiting, ...done].map((r) => r.user_id))]);
+  const [emails, proofs] = await Promise.all([emailsFor([...new Set([...waiting, ...done].map((r) => r.user_id))]), proofsFor(waiting.map((r) => r.id))]);
 
   return (
     <>
@@ -99,6 +107,7 @@ async function Queue() {
                   <dt className="text-muted">Plan</dt><dd>{r.plans?.name ?? r.plan_id}{r.majors.length ? ` (${r.majors.join(", ")})` : ""}{r.promo_code ? ` · promo ${r.promo_code}` : ""}</dd>
                   <dt className="text-muted">Sent</dt><dd>{when(r.submitted_at)}</dd>
                 </dl>
+                <Proof paymentId={r.id} has={proofs.has(r.id)} read={proofs.get(r.id) ?? null} typed={r.reference_no} />
                 <ReviewForms paymentId={r.id} reference={r.reference_no ?? ""} />
               </li>
             ))}
@@ -158,5 +167,31 @@ async function QrCodes() {
         );
       })}
     </section>
+  );
+}
+
+/** The buyer's receipt screenshot, if they attached one. A help only: the wallet's history is the proof. */
+function Proof({ paymentId, has, read, typed }: { paymentId: string; has: boolean; read: string | null; typed: string | null }) {
+  if (!has) return <p className="text-sm text-muted">No screenshot attached.</p>;
+  return (
+    <div className="flex items-start gap-3">
+      <a href={`/api/proof/${paymentId}`} target="_blank" rel="noopener noreferrer" className="shrink-0">
+        {/* eslint-disable-next-line @next/next/no-img-element -- a private image from our own API */}
+        <img src={`/api/proof/${paymentId}`} alt="Buyer's receipt screenshot" loading="lazy" className="max-h-48 w-auto rounded-lg border border-border" />
+      </a>
+      <div className="flex flex-col gap-1 text-sm">
+        <a href={`/api/proof/${paymentId}`} target="_blank" rel="noopener noreferrer" className="underline">Open full size</a>
+        {read ? (
+          read === typed ? (
+            <p>✓ The screenshot shows the same reference number.</p>
+          ) : (
+            <p className="font-semibold">⚠ The screenshot seems to show <span className="font-mono">{read}</span>, not what the buyer typed. Look closely.</p>
+          )
+        ) : (
+          <p className="text-muted">The reference number couldn’t be read from the screenshot.</p>
+        )}
+        <p className="text-muted">Screenshots can be edited. Approve only if the payment is in your wallet history.</p>
+      </div>
+    </div>
   );
 }

@@ -14,6 +14,9 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Plain Node browser scripts (CommonJS), not app code.
     "e2e/**/*.cjs",
+    "scripts/**/*.cjs",
+    // Text reader files copied from node_modules.
+    "public/ocr/**",
   ]),
 ]);
 
